@@ -1,7 +1,3 @@
-name: wm3 documentation / help
-tags: black black black may30
-
-
 # Writemonkey 3
 
 ## Why wm3
