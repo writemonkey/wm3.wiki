@@ -1,1 +1,374 @@
+name: wm3 documentation / help
+tags: black black black may30
 
+
+# Writemonkey 3
+
+## Why wm3
+
+### Will wm3 still be free?
+
+## Current state & road map
+// report bugs
+
+## Setup / installation
+// file locations
+
+### Settings file
+
+## Markdown
+// standards, exceptions
+// links to md resources
+
+
+// Commenting as implemented in Writemonkey is a simple yet powerful (=elegant) concept known to all computer programmers. It is used for two main purposes: a) adding comments to code elements or b) for commenting out (disabling) certain parts of code with an option to easily enable them again later. Writing text is not that different process so I dare to argue that a writer should benefit too (from a and b). You can comment out meta data at the beginning of the document, mark parts that need further attention or some other kind of "note-to-myself" comments. … Or you can just comment out some parts of text – if you are over your word count limit, but still want to keep deleted parts in your original text document, for example. Or you can comment out alternative sections of your story. You may want to use them later.
+
+## Command palette
+
+Command palette is the substitution for classic drop down menus that wm3 lacks. It contains all wm commands and can be navigated with keyboard or mouse.
+
+Open command palette with `CTRL+SHIFT+P` on Windows and Linux or `CMD+SHIFT+P` on Mac.  With mouse you can open it by right clicking the top most edge of application window.
+
+If you want, for example, to change writemonkey theme, open command palette and type "the". Three letters are enough to get `View: Set Themes and UI Filters` as your first choice. Hit enter and you'll see all available themes. Use up/down arrow key to navigate to the item you want or, if the list is too long, start typing the name of the theme to filter the list. Select with enter.
+
+When in second level list, use `ESC` or `left arrow key` to go back to the first level.
+
+> Many command palette items are also tied to keyboard shortcuts, so if you remember what the key combo is, you don't need to use it at all. Some commands don't have keyboard shortcuts - in that case command palette is the only way to go. In any case, you'll be using `CTRL+SHIFT+P` a lot in wm3!
+
+
+
+## Viewport
+
+### Font size and text area width
+
+Fonts and font sizes are defined in a template css files for each theme separately. Wm3 comes with 3 preinstalled fonts - *Liberation Mono*, *Vera Mono* and *Hack*. Those are all mono space fonts, similar with subtle differences, especially suitable for screens. Of course you can use other fonts, you just need to adjust theme file(s) in themes folder. (See Themes section)
+
+Font zoom and text area width can be adjusted when wm is running.
+
+To set font zoom factor: Hold `ALT + scroll wheel`
+To set text area width: Hold `CTRL + scroll wheel`
+
+You can also hold both, `ALT` and `CTRL` to adjust both settings at the same time.
+
+#### Font zoom and text area width defaults
+
+Use `CTRL/CMD+0` shortcut to reset font zoom and text area width to their default values.
+
+Both values can be set for full screen mode and for window mode separately:
+
+Go to full screen (`ESC`) and adjust font zoom and text area width to your liking as described above. Then open command palette (*CTRL+SHIFT+P*) and select `Lock Current Zoom as default`. Repeat that for window mode. 
+
+### Distraction free mode
+
+`SHIFT+ESC` toggles between window mode and distraction free mode. In distraction free mode wm goes full screen, all panes are hidden and the font size and text area width are set to their default (predefined) values. Hit `SHIFT+ESC` again to exit distraction free mode - exit full screen, show panes and adjust font zoom and text area width accordingly.
+
+### Typewriter scrolling
+
+Typewriter scrolling is an ergonomic feature that will keep cursor fixed at certain vertical position of the screen. With traditional scrolling your text scrolls from top to bottom until it reaches lower edge of the screen. Eventually you will end up constantly looking down at the last line which is not most natural and neck friendly posture. Typewriter scrolling instead will keep your current writing line fixed, text will always scroll up so your eyes never have to stray too far from one spot. 
+
+You can adjust typewriter scrolling position to your liking:
+
+Put the cursor to desired vertical position on the screen, open command palette and select `Lock Typewriter Scrolling at Cursor Position`.
+
+### Info bar
+
+Info bar is located at the bottom of the screen and shows document name, word count and current time. For now info bar can't be customized.
+
+Info bar is either always visible or it will auto hide when writing and show after X seconds of inactivity. Set this is settings file by adjusting:
+
+	"infobar_autohide": true/false,
+	"infobar_autohide_delay": 2000, (in milliseconds)
+
+## Project & Document pane
+
+## Jumps
+
+Access jumps pane by clicking the compass icon in document pane on the left side of the screen. Jumps helps you navigating longer, more structured documents. Click jump item to instantly show it's location in the document (you can also use keyboard up/down keys). Jumps currently show the following items:
+
+**Headings**
+All paragraphs marked with #, ## ... Headings are represented in a tree structure and are numbered. A birds eye view to your entire document.
+
+**Bookmarks**
+All paragraphs that contain a bookmark previously added with `CTRL+F2` (`CMD+F2` on Mac). Bookmarks are represented with red bookmark icon.
+
+**Comments**
+All paragraphs that start with two forward slashes (blue balloon icon) and paragraphs that contain an inline comment (purple balloon icon).
+
+**Deletes / strikes**
+All paragraphs that contain deleted text (~~this is striked text~~). represented by red x icon.
+
+**Collapsed ranges**
+Parts of text that are folded / collapsed are represented by black "shrink" icon. (see Folding).
+
+**Tasks**
+Tasks / to-do items (`- [ ] to-do` and `- [x] done`) are represented with orange note icon.
+
+Jump list can be filtered using filter field at the top. Nothing fancy, just single word filter queries.
+
+> Jumps are not customizable at this point. In the future versions it will be possible to add custom jump masks.
+
+
+
+## Themes & Filters
+// we need new&better
+
+
+## Keyboard shortcuts
+
+### Editor related shortcuts
+
+## Context menus
+ // ?????
+## Repository
+
+Repository in wm3 is a mixture of old wm2 plain repository and corkboard plugin. It is very versatile and can be used any way you want. There is no right or wrong way. Use it as to-do list, for notes and comments, maybe for storing previous (backup) versions of main text or for storing parts that are not yet ready to go into main document ...
+
+Open repository by clicking right most edge of the application window, then select Repository by clicking little arrow at the top. Alternatively you can hit `F12` to toggle between all registered panes (repository is one of them).
+
+Every document has it's own repository that can host any number of text snippets of any length.
+
+
+### Create new repository item
+
+You can do that in many different ways:
+
+**From existing text in the document:**
+
+Select a block of text, right click it and choose `Move to repository` or `Copy to repository`. There are also shortcuts for that: `CTRL+SHIF+M` = move, `CTRL+SHIF+L` = copy. Mac users must use `Cmd` instead of `Ctrl`, like for everything else. If nothing is selected, those commands will act on current paragraph.
+
+Text can be freely dragged from repository to main text and vice versa. Select block of text in the document and drag it into repository window. Hold `CTRL` to copy on Windows and Linux or `ALT` on a Mac (default is always move). You can drop text on existing item or on empty space, it makes no difference, a new item will be created at the top of the list. When you drop snippet into the document it is shown as a placeholder for collapsed region (See Text folding). Click it to expand the text.
+
+**From other applications:**
+
+If you want to store text from other applications, the best way to go is via clipboard. Copy at source and use `New from clipboard` in repository (right click repository window). Alternatively you can also drag&drop selected text from other apps into repository.
+
+### Repository item types
+
+#### Snippets of text
+
+Repository can host text snippets of any length, it might be a short paragraph or a whole book. No limits here. Normal text snippets are represented with grey background color.
+
+If snippet starts with `#`, the first paragraph will be shown bolded. That way you can name your snippets if you want.
+
+#### Comments
+
+The only difference between normal text snippet and a comment is that the text, like in documents, starts with two forward slashes. In repository comments are represented with a light yellowish background color.
+
+#### Links
+
+Repository can also host links (URLs). When clicked, stored link opens in default browser.
+
+To store a link, copy any URL to the clipboard, right click repository window and select `New from clipboard`. The link will be stored in markdown format:
+
+	[](https://en.wikipedia.org/wiki/Monkey)
+
+If link name is provided later on:
+
+	[About monkeys](https://en.wikipedia.org/wiki/Monkey)
+
+it is used as the caption for the link item. If not, part of actual URL is shown.
+
+
+#### Images
+
+Repository can also hold local or remote image **links**. To store image in repository copy it's link (not the actual image!), right click repository window and select `New from clipboard`. Writemonkey will recognize the image link and show it.
+
+When added to repository the link is converted to markdown image link, so
+
+	http://domain.com/image_name.jpg
+
+will become
+
+	![](http://domain.com/image_name.jpg)
+	
+Like everything else in repository, you can drag image to the  main text.
+
+Links to local images must start with `file://`, for example:
+
+	file://c:/some_dir/photo.jpg
+
+will become:
+
+	![](file://c:/some_dir/photo.jpg)
+
+> Currently only images with extensions jpg, jpeg, gif or png are supported.
+
+#### Macros
+
+Macros are actually mini plugins that can reside in the repository. When clicked the content that is actually a javascript code is executed. Macro must start with:
+
+	/* Macro name */
+
+and must be followed by a valid code. For example:
+
+	/* Google lookup */
+	var e = _editor;
+	var r = "https://www.google.com/?#q=";
+	if (e.somethingSelected()) {
+		var q = e.getSelection();
+	} else {
+		var w = e.findWordAt(e.getCursor());
+		var q = e.getRange(w.from(), w.to());
+	}
+	q = q.replace(/ /g, "+").trim();
+	opener(r + q);
+
+This macro will, when clicked, fetch the word under the cursor (or selection) and show google search results in default browser. A lot like lookups in wm2.
+
+You can easily adapt it for other sources, just replace the first line with some other URL:
+
+	var r = "https://en.wikipedia.org/w/index.php?search=";
+
+> There is no plugins API documentation at this point (June 2016) but it will be available later on)
+
+// Anther example - selecting theme
+
+
+### Available snippet actions
+
+#### Reorder snippets 
+by dragging them with a mouse. Always drop 
+one item on existing one.
+
+#### Right click snippet
+to get context menu for that item. The options are:
+
+**Mark with color** - Choose one of predefined colors to mark the snippet. Assign meanings to colors however you like. If you don't like predefined colors, set your own in settings file by modifying  `repo_item_colors` field.
+
+**Toggle strikethrough** - You can use this to additionally mark the item. For example if snippet is a to-do item, mark it as done that way.
+
+**Make bigger.** - Show more text in bigger tile. Double clicking the snippet will have the same effect.
+
+**Set as global** - Global snippet is visible in every document, no matter where it was created. That way you can have links or macros always visible. You'll recognize global snippet by dark right edge. If you make global snippet local again it will be linked to the current document and not the one that was created in.
+
+**Copy text** - Put content of the snippet in clipboard. Content is always plain text.
+
+**Move to document** - Move snippet to the document (at current cursor position). Actually it is much better to just drag it there.
+
+**Edit** - Show complete snippet and make it editable. You can also `Ctrl/Cmd click` it. When done editing, right click and choose `Save&close`. Or `Ctrl/Cmd click` or hit `Ctrl/Cmd+Enter`.
+
+**Delete** - permanently remove snippet.
+
+### Repository filtering 
+
+By default you only see snippets that belong to the current document and global snippets. When using filter field at the top of the list, you are filtering all snippets in database, not just local ones. Use single asterisk `*` to actually show all stored snippets.
+
+> Filtering is very basic at this point, you can't use compound queries with operators etc., only simple single strings. 
+
+
+## Text folding
+
+Folding is all about temporarily hiding parts of text in your document. Hidden text remains a part of the document i.e. it affects word count but it is neatly packed and out of your sight.
+
+There are three kinds of folding in wm3: Headers folding, Collapsed ranges and Segment focus.
+
+### Folding headers 
+
+Markdown headers (paragraphs that start with #, ## ...) can be folded by clicking little arrow that appears next to them. That way you can hide the content of the whole section and only keep the header/title visible. Great for outlining and document structuring.
+
+You can also fold or unfold all headers in the document using `Fold All Headers` or `Unfold All Headers` in command palette.
+
+Folded headers are persistent i.e. saved as document meta data.
+
+> There is a theme `wm-outlining` that shows header levels in different colors so you can easily spot them out. To enable it, open command palette and find the theme in themes sublist.
+
+// add shortcuts for header folding
+
+### Collapsed ranges
+
+You can select a part of the text and use `F5` to replace that part of text with a placeholder. That way you can temporarily hide text in a document. If nothing is selected `F5` will affect current paragraph. You can also collapse regions using context menu (right click) or with command palette. You can unfold the placeholder by clicking on it or simply hit `F5` again (*toggling*).
+
+Collapsed ranges are persistent i.e. saved as document meta data.
+
+> You can see placeholder in action if you drag item from repository to the document.
+
+### Segment focus
+
+Segment focus will hide everything but selected text. Use `F6` to enter focus mode. If nothing is selected only current paragraph will remain visible. Hit `F6` again to exit focus mode. You can also click the 3 dots icon at the top of the wm window.
+
+Segment focus is great if you want to give full attention to a single snippet of text and temporarily forget about everything else in your document. It's a great psychological trick you can do on yourself.
+
+Segment focus is not persistent i.e. documents will always open with segment focus off even if it was on when document (or application) was closed. 
+
+
+
+## Document meta data
+
+You can add meta data to every document. Meta data must be placed at the top of the document (literally the first line) and can span multiple lines. Wm will recognize those lines and syntax highlight them according to the current theme. Each meta data field must have the following structure:
+
+	field_name: value
+
+At the moment following field names are supported:
+
+	name: This is document name
+
+If name field is present, it's value will be used for the document name. If absent, first heading (#) will be used. If there is no marked headings in the doc, the beginning of the first paragraph will be used.
+
+	tags: tag1 tag2 red blue
+
+You can mark your document with any number of tags that can later be used to filter your document list. Tags can be any word you like, but if you use one of the standard color names, the tag will be represented with a little color mark. See list of available colors: <http://www.w3schools.com/colors/colors_names.asp>.
+
+	goal: 10000
+
+Use goal name to set the word count limit for that document. If this meta data item is included, the progress bar will become visible under the info bar.
+
+	due: Jul 20 2016
+
+This will set the due date for the document. (*Current status: due date will be saved with your document, but it is not yet used anywhere at the moment.*)
+
+
+## Export templates
+
+## Search, replace
+
+Searching and replacing in wm3 is simple and straightforward. To get a list all available commands, filter for "search" in command palette.
+
+### Using regular expressions
+
+### Selection matches
+
+One quick way to search for text is using `Show Selection Matches` command. 
+
+Select a block of text and hit `Ctrl/Cmd+1`. If nothing is selected, word under the cursor is used. All matches in a document will be highlighted and their positions marked on the scrollbar. To hide matches hit `Ctrl/Cmd+1` again.
+
+> If part of a collapsed region text won't be shown as a selection match.
+
+## Spell checker
+
+Writemonkey 3 features simple spell checker based on Hunspell standard that is used by many big players like Open Office suite, Firefox, Google Chrome and others.
+
+To set the dictionary open command palette and select `Select Spelling Dictionary`. You'll be presented with a list of available dictionaries. Choose one.
+
+You can use `F7` or `Toggle Spelling on/off` via command palette to enable or disable spelling. When enabled misspelled words will appear underlined with a red line. If right clicked, the list of spelling suggestions pops up.
+
+> Adding words to custom dictionary is not yet supported in this preview version (June 2016)
+
+### Adding dictionaries
+
+Writemonkey 3 comes with English dictionary (en_US) preinstalled. To add dictionary for your language, do the following:
+
+- Download additional dictionaries pack via // link here // and unzip the file.
+- Find the files for your language. You need 2 files for each language - `.dic` and `.aff`. For German language for example, you'll need both `de_DE.dic` and `de_DE.aff` files.
+- Put the files into `lang` directory that resides in the main wm3 folder.
+- That's it, you can now select the language as described above.
+
+
+## Sounds
+
+There are 2 kind of sounds in wm3 - white noise sounds and typing sounds. 
+
+To play white noise sound, open command palette and select `Start/Stop White noise Loops`. You'll get the list of available sounds. Select one to start it. Choose `Stop all sounds` to disable.  
+
+> Use white noise sounds for loud environments and focused writing. Like white light, the conglomerate of all light frequencies, white noise is something we hear when there is a lot of background noise of various sources. Sound of the river, wind in the trees, sound of heavy rain ... The positive effects of those sounds on writing process can be two fold: a) they are very comforting and even have kind of hypnotic effect, b) they mask out all other sounds, especially spoken words, even when played in a very low volume. Imagine: you are writing in a café with your laptop and you don't want to be disturbed by conversations around you. Pop up the ear pieces, enable white sound feature and you are in the zone again :)
+
+There are also good old typing sounds available as the *Click Clack* plugin (see Plugins). To enable scheme, open command palette and select `Enable/Disable Typing Sounds`. Then select the scheme from the list. Disable with `Disable Typing Sounds`.
+
+
+## Plugins
+
+Wm3 plugins are premium feature only available to donors (the same as with wm2). Please donate via paypal, and you'll get a key that will unlock plugin functionality. (*See License*).
+
+There is no plugin API documentation at this point (June 2016). If you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for the guidance.
+
+## License
+## Resources
