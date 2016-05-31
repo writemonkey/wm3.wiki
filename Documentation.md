@@ -1,11 +1,37 @@
+name: wm3 documentation / help
+tags: black black black may30
+
+
 # Writemonkey 3
 
-## Why wm3
+## Why Writemonkey 3
 
-### Will wm3 still be free?
+
+
+
+// Will wm3 still be free?
 
 ## Current state & road map
-// report bugs
+
+At this stage Writemonkey 3 is totally usable but far from done. That is a good thing, it means it is evolving. I (the author) am using wm3 exclusively for all my writings and I don't look back at wm2 at all. But that's me - it's possible that you'll miss some wm2 feature that I don't care for any more. Let's find out ...
+
+Two very important modules are missing at the moment (June 2016): 
+
+- File system support (database support only at this point)
+- Some kind of project management
+
+Both will probably be available before the first regular release. Feedback on how to go with those two is highly appreciated.
+
+For bug reports, feature suggestions and general discussions, please use GitHub project page:
+
+`https://github.com/writemonkey/wm3/issues`
+
+**Major goals for first tests in June 2016:**
+
+- Detect and kill bugs
+- Find out which (currently missing) features should be part of the first regular release and which are not that important
+- Acquiring general feedback about usability and look&feel of the new incarnation
+
 
 ## Setup / installation
 // file locations
@@ -52,7 +78,7 @@ Use `CTRL/CMD+0` shortcut to reset font zoom and text area width to their defaul
 
 Both values can be set for full screen mode and for window mode separately:
 
-Go to full screen (`ESC`) and adjust font zoom and text area width to your liking as described above. Then open command palette (*CTRL+SHIFT+P*) and select `Lock Current Zoom as default`. Repeat that for window mode. 
+Go to full screen (`ESC`) and adjust font zoom and text area width to your liking as described above. Then open command palette (`CTRL+SHIFT+P`) and select `Lock Current Zoom as default`. Repeat that for window mode. 
 
 ### Distraction free mode
 
@@ -111,7 +137,106 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 
 ## Keyboard shortcuts
 
-### Editor related shortcuts
+> Keyboard shortcuts are not customizable at this point (June 2016).
+
+> Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key (⌘) instead of Ctrl!
+
+### General shortcuts
+
+- `ESC` - Toggle full screen
+- `Shift + ESC` - Toggle distraction free mode
+- `Ctrl + Shift + P` - Open command palette
+- `Ctrl + N` - New document
+- `Ctrl + S` - Save Document
+- `F7` - Toggle spell checking on / off
+- `F12` - Show or toggle right pane modules
+- `Ctrl + Q` - Quit / Close Writemonkey
+- `Alt + Shift + S` - Rotate sepia filter
+- `Alt + Shift + B` - Rotate brightness filter
+- `TAB` - Focus editor when not in focus
+- `Ctrl + 0` - Reset zoom
+
+### Navigation
+
+- `Ctrl + left / right` - Jump word left, right
+- `Ctrl + Shift + left / right` - Moving around and selecting
+- `Ctrl + K,C` - Scroll to selection / cursor
+- `Alt + Left/Right` - Jump to start / end line
+
+### Selecting with mouse
+
+- `Double click` - Select word
+- `Triple click` - Select paragraph
+- `Alt + drag` - Column select / add cursor for each line
+- `Ctrl + click` - Add another cursor
+- `Ctrl + drag` - Add another selection
+
+### Folding
+
+
+- `Ctrl + 9` - Toggle fold/unfold all headings (markdown)
+- `Ctrl + 8` - Toggle fold/unfold current heading (markdown)
+- `F5` - Toggle collapse range (paragraph or selection)
+- `F6` - Toggle segment focus (paragraph or selection)
+
+
+### Editing
+
+- `Ctrl + C` - Copy line / selection
+- `Ctrl + X` - Cut line / selection
+- `Ctrl + V` - Paste
+- `Ctrl + A` - Select all
+- `Ctrl + Enter` - Insert line after
+- `Ctrl + Shift + Enter` - Insert line before
+- `Ctrl + Shift + ↑` - Move line up
+- `Ctrl + Shift + ↓` - Move line down
+- `Ctrl + L` - Select line - Repeat to select next line
+- `Ctrl + Shift + K` - Delete Line
+- `Ctrl + K,K` - Delete from cursor to end of line
+- `Ctrl + K,Backspace` - Delete from cursor to start of line
+- `Ctrl + Shift + D` - Duplicate line / selection
+- `Ctrl + J` - Join line below to the end of the current line
+- `Ctrl + Z` - Undo
+- `Ctrl + U` - Soft undo
+- `Ctrl + Y` - Redo
+- `Ctrl + K,U` - To Uppercase
+- `Ctrl + K,L` - To Lowercase
+- `Ctrl + T` - Transpose (switch characters surrounding cursor)
+- `F9` - Comment / uncomment line or selection
+- `F8` - Strike / unstrike line or selection
+- `Ctrl + B` - Bold (markdown)
+- `Ctrl + I` - Italic (markdown)
+- `Ctrl + O` - Code (markdown)
+- `Ctrl + backspace` - delete word left
+- `Ctrl + delete` - delete word right
+
+### Find & Replace
+
+- `Ctrl + F` - Find
+- `Ctrl + H` - Find and replace
+- `F3` - Find next
+- `Ctrl + F3` - Find previous
+- `Alt + F3` - Quick find / select all
+- `Ctrl + 1` - Quick mark all
+
+
+### Bookmarks
+
+- `Ctrl + F2` - New  bookmark
+- `F2` - Go to next  bookmark
+- `Shift + F2` - Go to previous bookmark
+- `Shift + Ctrl + F2` - Clear all bookmarks
+
+### Repository
+
+- `Shift + Ctrl + M` - Move paragraph / selection to repository
+- `Shift + Ctrl + E` - Copy paragraph / selection to repository
+
+
+
+
+
+
 
 ## Context menus
  // ?????
