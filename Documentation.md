@@ -1,11 +1,10 @@
+name: wm3 documentation / help
+tags: black black black jun1
+
+
 # Writemonkey 3
 
 ## Why Writemonkey 3
-
-
-
-
-// Will wm3 still be free?
 
 ## Current state & road map
 
@@ -18,21 +17,24 @@ Two very important modules are missing at the moment (June 2016):
 
 Both will probably be available before the first regular release. Feedback on how to go with those two is highly appreciated.
 
-For bug reports, feature suggestions and general discussions, please use GitHub project page:
-
-`https://github.com/writemonkey/wm3/issues`
-
 **Major goals for first tests in June 2016:**
 
 - Detect and kill bugs
+- Evaluate existing features
 - Find out which (currently missing) features should be part of the first regular release and which are not that important
 - Acquiring general feedback about usability and look&feel of this new incarnation
+
+For bug reports, feature suggestions and general discussions, please use GitHub project page:
+
+<https://github.com/writemonkey/wm3/issues>
 
 
 ## Setup / installation
 // file locations
 
-### Settings file
+## Settings file
+
+
 
 ## Markdown
 // standards, exceptions
@@ -91,15 +93,16 @@ Put the cursor to desired vertical position on the screen, open command palette 
 
 Info bar is located at the bottom of the screen and shows document name, word count and current time. For now info bar can't be customized.
 
-Info bar is either always visible or it will auto hide when writing and show after X seconds of inactivity. Set this is settings file by adjusting:
+Info bar is either always visible or it can auto hide when writing and only show after X seconds of inactivity. Set this in settings file by adjusting:
 
 	"infobar_autohide": true/false,
 	"infobar_autohide_delay": 2000, (in milliseconds)
 
+> Info bar is not customizable at this point (June 2016).
 
 ## Themes & Filters
 
-Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is represented by a single .css file that contains definitions for colors, fonts, sizes etc. Themes only affect editor area, document pane, module pane + some other elements (like command palette) are not affected by them.
+Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is represented by a single .css file that contains definitions for colors, fonts, sizes etc. Themes only affect editor area. Document pane, module pane + some other elements (like command palette) are not affected by them.
 
 To change default theme, open command palette and select `Set Themes and UI filters` command. The list of available themes will pop-up. 
 
@@ -109,7 +112,7 @@ Basic knowledge of stylesheet language (CSS) is needed to edit existing or creat
 
 You want to change background and text color in default theme. Open `wm-default.css` file in any text editor and find `$wm-ui-general` and `$wm-editor` definitions.
 
-```
+```css
 $wm-ui-general {
 	background-color: #e7e7e7;
 	font-family: Arial, sans-serif;
@@ -129,21 +132,24 @@ Provide new color values for `background-color` property in `$wm-ui-general` sel
 
 ### Filters
 
-Filters affect everything in Writemonkey window not just editor area as themes do. They work very similar as filters in Photoshop. Filter `Inverse` for example will inverse colors for all elements, so your existing light theme will become dark and vice versa.
+Filters affect everything in Writemonkey window not just editor area as themes do. They work very similar as filters in Photoshop. Filter `Inverse` for example will inverse brightness for all elements, so your existing light theme will become dark and vice versa.
 
 To apply a filter, open command palette, find and select `Set Themes and UI filters` and select one from the list. Play around to see what you'll get by applying filters to different themes.
 
 Filter schemes are defined in `settings/settings_main.json` file. Find `ui_filter_schemes` definition to adjust them. 
 
-More info on filters: <html5-demos.appspot.com/static/css/filters/index.html>
+More info on filters: 
+<http://www.w3schools.com/cssref/css3_pr_filter.as>
 
 > **Caution:** On older systems extensive usage of filters may affect responsiveness and font rendering. You can always disable all filters with `Reset all Filters` command.
 
 **Brightness & Sepia**
 
-Those two filters can be adjusted separately via keyboard shortcut and are great for on-the-fly adjusting your viewport for different lighting environments. When the sun is down you shouldn't be staring at the immensely bright (blue) computer screen, whose intensity is made to emit as much light as possible and practically mimic sunlight. Instead, your displays lighting should become warmer and softer (yellow), mimicking the lighting in your room. 
+Those two filters can be adjusted separately via keyboard shortcut and are great for on-the-fly adjusting your viewport for different lighting environments. When the sun is down you shouldn't be staring at the immensely bright (blue) computer screen, instead, your displays lighting should become warmer and softer (yellow), mimicking the lighting in your room. 
 
 Use `Alt + Shift + S` to rotate sepia filter and `Alt + Shift + B` to adjust brightness.
+
+## Export & templates
 
 ## Project & Document pane
 
@@ -354,23 +360,27 @@ Macros are actually mini plugins that can reside in the repository. When clicked
 
 and must be followed by a valid code. For example:
 
-	/* Google lookup */
-	var e = _editor;
-	var r = "https://www.google.com/?#q=";
-	if (e.somethingSelected()) {
-		var q = e.getSelection();
-	} else {
-		var w = e.findWordAt(e.getCursor());
-		var q = e.getRange(w.from(), w.to());
-	}
-	q = q.replace(/ /g, "+").trim();
-	opener(r + q);
+```javascript
+/* Google lookup */
+var e = _editor;
+var r = "https://www.google.com/?#q=";
+if (e.somethingSelected()) {
+var q = e.getSelection();
+} else {
+var w = e.findWordAt(e.getCursor());
+var q = e.getRange(w.from(), w.to());
+}
+q = q.replace(/ /g, "+").trim();
+opener(r + q);
+```
 
 This macro will, when clicked, fetch the word under the cursor (or selection) and show google search results in default browser. A lot like lookups in wm2.
 
 You can easily adapt it for other sources, just replace the first line with some other URL:
 
-	var r = "https://en.wikipedia.org/w/index.php?search=";
+```javascript
+var r = "https://en.wikipedia.org/w/index.php?search=";
+```
 
 > There is no plugins API documentation at this point (June 2016) but it will be available later on)
 
@@ -470,7 +480,6 @@ Use goal name to set the word count limit for that document. If this meta data i
 This will set the due date for the document. (*Current status: due date will be saved with your document, but it is not yet used anywhere at the moment.*)
 
 
-## Export templates
 
 ## Search, replace
 
