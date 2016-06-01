@@ -365,10 +365,10 @@ and must be followed by a valid code. For example:
 var e = _editor;
 var r = "https://www.google.com/?#q=";
 if (e.somethingSelected()) {
-var q = e.getSelection();
+	var q = e.getSelection();
 } else {
-var w = e.findWordAt(e.getCursor());
-var q = e.getRange(w.from(), w.to());
+	var w = e.findWordAt(e.getCursor());
+	var q = e.getRange(w.from(), w.to());
 }
 q = q.replace(/ /g, "+").trim();
 opener(r + q);
