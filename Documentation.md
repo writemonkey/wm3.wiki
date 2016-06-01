@@ -1,7 +1,3 @@
-name: wm3 documentation / help
-tags: black black black may30
-
-
 # Writemonkey 3
 
 ## Why Writemonkey 3
@@ -30,7 +26,7 @@ For bug reports, feature suggestions and general discussions, please use GitHub 
 
 - Detect and kill bugs
 - Find out which (currently missing) features should be part of the first regular release and which are not that important
-- Acquiring general feedback about usability and look&feel of the new incarnation
+- Acquiring general feedback about usability and look&feel of this new incarnation
 
 
 ## Setup / installation
@@ -60,7 +56,6 @@ When in second level list, use `ESC` or `left arrow key` to go back to the first
 
 
 ## Viewport
-
 ### Font size and text area width
 
 Fonts and font sizes are defined in a template css files for each theme separately. Wm3 comes with 3 preinstalled fonts - *Liberation Mono*, *Vera Mono* and *Hack*. Those are all mono space fonts, similar with subtle differences, especially suitable for screens. Of course you can use other fonts, you just need to adjust theme file(s) in themes folder. (See Themes section)
@@ -101,6 +96,55 @@ Info bar is either always visible or it will auto hide when writing and show aft
 	"infobar_autohide": true/false,
 	"infobar_autohide_delay": 2000, (in milliseconds)
 
+
+## Themes & Filters
+
+Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is represented by a single .css file that contains definitions for colors, fonts, sizes etc. Themes only affect editor area, document pane, module pane + some other elements (like command palette) are not affected by them.
+
+To change default theme, open command palette and select `Set Themes and UI filters` command. The list of available themes will pop-up. 
+
+Basic knowledge of stylesheet language (CSS) is needed to edit existing or create new wm3 themes. See <www.w3schools.com/css/> for some info on that.
+
+**Quick example:**
+
+You want to change background and text color in default theme. Open `wm-default.css` file in any text editor and find `$wm-ui-general` and `$wm-editor` definitions.
+
+```
+$wm-ui-general {
+	background-color: #e7e7e7;
+	font-family: Arial, sans-serif;
+}
+
+$wm-editor {
+	font-family: 'Hack Mono Regular';
+	font-size: 16px;
+	line-height: 1.8em;
+	height: 100%;
+	background: transparent; 
+	color: #5f5f5f;
+}
+```
+
+Provide new color values for `background-color` property in `$wm-ui-general` selector and for `color` property in `$wm-editor` selector. Save theme and reload it via command palette.
+
+### Filters
+
+Filters affect everything in Writemonkey window not just editor area as themes do. They work very similar as filters in Photoshop. Filter `Inverse` for example will inverse colors for all elements, so your existing light theme will become dark and vice versa.
+
+To apply a filter, open command palette, find and select `Set Themes and UI filters` and select one from the list. Play around to see what you'll get by applying filters to different themes.
+
+Filter schemes are defined in `settings/settings_main.json` file. Find `ui_filter_schemes` definition to adjust them. 
+
+More info on filters: <html5-demos.appspot.com/static/css/filters/index.html>
+
+> **Caution:** On older systems extensive usage of filters may affect responsiveness and font rendering. You can always disable all filters with `Reset all Filters` command.
+
+**Brightness & Sepia**
+
+Those two filters can be adjusted separately via keyboard shortcut and are great for on-the-fly adjusting your viewport for different lighting environments. When the sun is down you shouldn't be staring at the immensely bright (blue) computer screen, whose intensity is made to emit as much light as possible and practically mimic sunlight. Instead, your displays lighting should become warmer and softer (yellow), mimicking the lighting in your room. 
+
+Use `Alt + Shift + S` to rotate sepia filter and `Alt + Shift + B` to adjust brightness.
+
 ## Project & Document pane
 
 ## Jumps
@@ -128,11 +172,6 @@ Tasks / to-do items (`- [ ] to-do` and `- [x] done`) are represented with orange
 Jump list can be filtered using filter field at the top. Nothing fancy, just single word filter queries.
 
 > Jumps are not customizable at this point. In the future versions it will be possible to add custom jump masks.
-
-
-
-## Themes & Filters
-// we need new&better
 
 
 ## Keyboard shortcuts
@@ -183,6 +222,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 ### Editing
 
 - `Ctrl + C` - Copy line / selection
+- `Ctrl + Shift + C` - Copy All
 - `Ctrl + X` - Cut line / selection
 - `Ctrl + V` - Paste
 - `Ctrl + A` - Select all
@@ -222,8 +262,8 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 
 ### Bookmarks
 
-- `Ctrl + F2` - New  bookmark
-- `F2` - Go to next  bookmark
+- `Ctrl + F2` - New bookmark
+- `F2` - Go to next bookmark
 - `Shift + F2` - Go to previous bookmark
 - `Shift + Ctrl + F2` - Clear all bookmarks
 
@@ -233,21 +273,13 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Shift + Ctrl + E` - Copy paragraph / selection to repository
 
 
-
-
-
-
-
-## Context menus
- // ?????
 ## Repository
 
-Repository in wm3 is a mixture of old wm2 plain repository and corkboard plugin. It is very versatile and can be used any way you want. There is no right or wrong way. Use it as to-do list, for notes and comments, maybe for storing previous (backup) versions of main text or for storing parts that are not yet ready to go into main document ...
+Repository in wm3 is a mixture of old wm2 plain text repository and corkboard plugin. It is very versatile and can be used any way you want. There is no right or wrong way. Use it as to-do list, for notes and comments, maybe for storing previous (backup) versions of main text or for storing parts that are not yet ready to go into main document ...
 
 Open repository by clicking right most edge of the application window, then select Repository by clicking little arrow at the top. Alternatively you can hit `F12` to toggle between all registered panes (repository is one of them).
 
 Every document has it's own repository that can host any number of text snippets of any length.
-
 
 ### Create new repository item
 
@@ -442,17 +474,23 @@ This will set the due date for the document. (*Current status: due date will be 
 
 ## Search, replace
 
-Searching and replacing in wm3 is simple and straightforward. To get a list all available commands, filter for "search" in command palette.
+Searching and replacing in wm3 is simple and straightforward. To get a list all available commands and their shortcuts, filter for "search" in command palette.
+
+Search matches will be highlighted and their positions marked on the scrollbar. To hide them just start another search and hit escape.
 
 ### Using regular expressions
+
+If you need to perform more complex searches, you can use regular expressions. Surround your search query with 2 forward slashes `/regex_query/` Example:
+
+	/^Mary/
+
+will only find Mary at the beginning of the paragraph.
 
 ### Selection matches
 
 One quick way to search for text is using `Show Selection Matches` command. 
 
 Select a block of text and hit `Ctrl/Cmd+1`. If nothing is selected, word under the cursor is used. All matches in a document will be highlighted and their positions marked on the scrollbar. To hide matches hit `Ctrl/Cmd+1` again.
-
-> If part of a collapsed region text won't be shown as a selection match.
 
 ## Spell checker
 
@@ -466,9 +504,9 @@ You can use `F7` or `Toggle Spelling on/off` via command palette to enable or di
 
 ### Adding dictionaries
 
-Writemonkey 3 comes with English dictionary (en_US) preinstalled. To add dictionary for your language, do the following:
+Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dictionary for your language, do the following:
 
-- Download additional dictionaries pack via // link here // and unzip the file.
+- Download additional dictionaries pack via <http://writemonkey.com/wm3/wm3-dictionaries-pack.zip> and unzip the file.
 - Find the files for your language. You need 2 files for each language - `.dic` and `.aff`. For German language for example, you'll need both `de_DE.dic` and `de_DE.aff` files.
 - Put the files into `lang` directory that resides in the main wm3 folder.
 - That's it, you can now select the language as described above.
