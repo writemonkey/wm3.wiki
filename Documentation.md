@@ -1,8 +1,6 @@
-name: wm3 documentation / help
-tags: black black black jun1
-
-
 # Writemonkey 3
+
+*This document is work in progress. Things may change ...*
 
 ## Why Writemonkey 3
 
@@ -10,12 +8,14 @@ tags: black black black jun1
 
 At this stage Writemonkey 3 is totally usable but far from done. That is a good thing, it means it is evolving. I (the author) am using wm3 exclusively for all my writings and I don't look back at wm2 at all. But that's me - it's possible that you'll miss some wm2 feature that I don't care for any more. Let's find out ...
 
-Two very important modules are missing at the moment (June 2016): 
+Some more or less important modules are missing at the moment (June 2016): 
 
 - File system support (database support only at this point)
 - Some kind of project management
+- Export & convert module
+- Some kind of cloud synchronization mechanism
 
-Both will probably be available before the first regular release. Feedback on how to go with those two is highly appreciated.
+All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated.
 
 **Major goals for first tests in June 2016:**
 
@@ -30,70 +30,92 @@ For bug reports, feature suggestions and general discussions, please use GitHub 
 
 
 ## Setup / installation
-// file locations
+
+Currently (June 2016) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run wm3:
+
+- on Windows run `writemonkey3/nw.exe` file
+- on OSX run `writemonkey3/nw.app` file
+- on Linux run `writemonkey3/nw` file
+
+Icon files are included in installation but you must create a shortcut by hand.
+
+> Final release will feature proper installer for each platform.
+
+### Storage
+
+Your documents are stored in single database file in the default local application data directory.
+
+- Windows: `c:\Users\[user]\AppData\Local\Writemonkey 3\writemonkey3_sheets` 
+- OSX: `/Users/[user]/Library/Application Support/Writemonkey 3/writemonkey3_sheets`
+- Linux: `/var/local/Writemonkey 3/writemonkey3_sheets` // ?????
 
 ## Settings file
 
 
 
 ## Markdown
-// standards, exceptions
-// links to md resources
 
+Writemonkey 3 is fully markdown compliant. For now it supports GitHub flavor that features some additional goodies. Short guide is available here:
 
-// Commenting as implemented in Writemonkey is a simple yet powerful (=elegant) concept known to all computer programmers. It is used for two main purposes: a) adding comments to code elements or b) for commenting out (disabling) certain parts of code with an option to easily enable them again later. Writing text is not that different process so I dare to argue that a writer should benefit too (from a and b). You can comment out meta data at the beginning of the document, mark parts that need further attention or some other kind of "note-to-myself" comments. … Or you can just comment out some parts of text – if you are over your word count limit, but still want to keep deleted parts in your original text document, for example. Or you can comment out alternative sections of your story. You may want to use them later.
+<https://guides.github.com/features/mastering-markdown/>
+
+There are two additional syntax rules you can use in wm3:
+
+**Comments** - commenting as implemented in Writemonkey is a simple yet powerful concept known to all computer programmers. It is used for two main purposes: a) adding comments to code elements or b) for commenting out (disabling) certain parts of code with an option to easily enable them again later. Writing text is not that different process so I dare to argue that a writer should benefit too (from a and b). You can mark parts that need further attention or some other kind of "note-to-myself" comments. Or you can comment out some parts of text – if you are over your word count limit, but still want to keep deleted parts in your original text document, for example. Or you can comment out alternative sections of your story. You may want to use them later.
+
+To comment out whole paragraph, prepend it with two forward slashes. For parts within paragraphs (inline comments), surround part of text with two slashes at both ends. You can also use `F9` shortcut to toggle comment (paragraph or selection).
+
+**Meta data** - wm3 also supports document meta data, part of multimarkdown standard (See Document meta data)
 
 ## Command palette
 
 Command palette is the substitution for classic drop down menus that wm3 lacks. It contains all wm commands and can be navigated with keyboard or mouse.
 
-Open command palette with `CTRL+SHIFT+P` on Windows and Linux or `CMD+SHIFT+P` on Mac.  With mouse you can open it by right clicking the top most edge of application window.
+Open command palette with `Ctrl+Shift+P` on Windows and Linux or `Cmd+Shift+P` on Mac. With mouse you can open it by right clicking the top most edge of application window.
 
-If you want, for example, to change writemonkey theme, open command palette and type "the". Three letters are enough to get `View: Set Themes and UI Filters` as your first choice. Hit enter and you'll see all available themes. Use up/down arrow key to navigate to the item you want or, if the list is too long, start typing the name of the theme to filter the list. Select with enter.
+If you want, for example, to change writemonkey theme, open command palette and type `the`. Three letters are enough to get `View: Set Themes and UI Filters` as your first choice. Hit enter and you'll see all available themes. Use up/down arrow key to navigate to the item you want or, if the list is too long, start typing the name of the theme to filter the list. Select with enter.
 
 When in second level list, use `ESC` or `left arrow key` to go back to the first level.
 
-> Many command palette items are also tied to keyboard shortcuts, so if you remember what the key combo is, you don't need to use it at all. Some commands don't have keyboard shortcuts - in that case command palette is the only way to go. In any case, you'll be using `CTRL+SHIFT+P` a lot in wm3!
+> Many command palette items are also tied to keyboard shortcuts, so if you remember what the key combo is, you don't need to use it at all. Some commands don't have keyboard shortcuts - in that case command palette is the only way to go. In any case, you'll be using `Ctrl+Shift+P` a lot in wm3!
 
 
+## Font size and text area width
 
-## Viewport
-### Font size and text area width
-
-Fonts and font sizes are defined in a template css files for each theme separately. Wm3 comes with 3 preinstalled fonts - *Liberation Mono*, *Vera Mono* and *Hack*. Those are all mono space fonts, similar with subtle differences, especially suitable for screens. Of course you can use other fonts, you just need to adjust theme file(s) in themes folder. (See Themes section)
+Fonts and font sizes are defined in a template css files for each theme separately. Wm3 comes with 3 bundled fonts - *Liberation Mono*, *Vera Mono* and *Hack*. Those are all mono space fonts, similar with subtle differences, especially suitable for screens. Of course you can use other fonts, you just need to adjust theme file(s) in themes folder. (See Themes section)
 
 Font zoom and text area width can be adjusted when wm is running.
 
-To set font zoom factor: Hold `ALT + scroll wheel`
-To set text area width: Hold `CTRL + scroll wheel`
+To set font zoom factor: Hold `Alt + scroll wheel`
+To set text area width: Hold `Ctrl + scroll wheel`
 
-You can also hold both, `ALT` and `CTRL` to adjust both settings at the same time.
+You can also hold both, `Alt` and `Ctrl` to adjust both settings at the same time.
 
-#### Font zoom and text area width defaults
+### Font zoom and text area width defaults
 
-Use `CTRL/CMD+0` shortcut to reset font zoom and text area width to their default values.
+Use `Ctrl+0` shortcut to reset font zoom and text area width to their default values.
 
 Both values can be set for full screen mode and for window mode separately:
 
-Go to full screen (`ESC`) and adjust font zoom and text area width to your liking as described above. Then open command palette (`CTRL+SHIFT+P`) and select `Lock Current Zoom as default`. Repeat that for window mode. 
+Go to full screen (`ESC`) and adjust font zoom and text area width to your liking as described above. Then open command palette (`Ctrl+Shift+P`) and select `Lock Current Zoom as default`. Repeat that for window mode.
 
-### Distraction free mode
+## Distraction free mode
 
-`SHIFT+ESC` toggles between window mode and distraction free mode. In distraction free mode wm goes full screen, all panes are hidden and the font size and text area width are set to their default (predefined) values. Hit `SHIFT+ESC` again to exit distraction free mode - exit full screen, show panes and adjust font zoom and text area width accordingly.
+`Shift+ESC` toggles between window mode and distraction free mode. In distraction free mode wm goes full screen, all panes are hidden and the font size and text area width are set to their default (predefined) values. Hit `Shift+ESC` again to exit distraction free mode - exit full screen, show panes and adjust font zoom and text area width accordingly.
 
-### Typewriter scrolling
+## Typewriter scrolling
 
-Typewriter scrolling is an ergonomic feature that will keep cursor fixed at certain vertical position of the screen. With traditional scrolling your text scrolls from top to bottom until it reaches lower edge of the screen. Eventually you will end up constantly looking down at the last line which is not most natural and neck friendly posture. Typewriter scrolling instead will keep your current writing line fixed, text will always scroll up so your eyes never have to stray too far from one spot. 
+Typewriter scrolling is an ergonomic feature that will keep cursor fixed at certain vertical position of the screen. With traditional scrolling your text scrolls from top to bottom until it reaches lower edge of the screen. Eventually you will end up constantly looking down at the last line which is not most natural and neck friendly posture. Typewriter scrolling instead will keep your current writing line fixed, text will always scroll up so your eyes never have to stray too far from one spot.
 
 You can adjust typewriter scrolling position to your liking:
 
 Put the cursor to desired vertical position on the screen, open command palette and select `Lock Typewriter Scrolling at Cursor Position`.
 
-### Info bar
+## Info bar
 
-Info bar is located at the bottom of the screen and shows document name, word count and current time. For now info bar can't be customized.
+Info bar is located at the bottom of the screen and shows document name, word / character count and current time. For now info bar can't be customized.
 
-Info bar is either always visible or it can auto hide when writing and only show after X seconds of inactivity. Set this in settings file by adjusting:
+Info bar can be either always visible or auto hidden when writing and only shown after N seconds of inactivity. Set this in settings file by adjusting:
 
 	"infobar_autohide": true/false,
 	"infobar_autohide_delay": 2000, (in milliseconds)
@@ -132,7 +154,7 @@ Provide new color values for `background-color` property in `$wm-ui-general` sel
 
 ### Filters
 
-Filters affect everything in Writemonkey window not just editor area as themes do. They work very similar as filters in Photoshop. Filter `Inverse` for example will inverse brightness for all elements, so your existing light theme will become dark and vice versa.
+Filters affect everything in Writemonkey window not just editor area as themes do. They work very similar as filters in Photoshop. Filter `Inverse` for example will inverse brightness of all elements, so your existing light theme will become dark and vice versa.
 
 To apply a filter, open command palette, find and select `Set Themes and UI filters` and select one from the list. Play around to see what you'll get by applying filters to different themes.
 
@@ -153,6 +175,36 @@ Use `Alt + Shift + S` to rotate sepia filter and `Alt + Shift + B` to adjust bri
 
 ## Project & Document pane
 
+Toggle document/project pane by clicking left most edge of the window. Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
+
+At this point (June 2016) project pane only sports basic stuff as project management is not yet implemented in this beta release. 
+
+Document pane features chronologically ordered document list with last modified documents at the top of the list. Each document tile shows:
+
+- Document name
+- Relative time (last saved)
+- Word count
+- Tags & colors (if provided in meta data)
+- Little progress bar (if meta data contain `goal` element)
+- Number of open tasks (if document contains unchecked to-do items)
+
+### Document filtering
+
+Document filtering is very basic at this point. There is no full text search, you can only filter by document name and tags.
+
+To filter by tags, prepend tags with a hashtag (`#`). For example:
+
+	#draft
+
+will only show documents that contain `draft` tag. To filter by color, use `#color_name`, for example:
+
+	#red
+
+will only show documents marked with a tag `red`.
+
+> Use `rainbow` tag to quickly mark document with a full specter of colors. I don't know why one should use that, but it's there :)
+
+
 ## Jumps
 
 Access jumps pane by clicking the compass icon in document pane on the left side of the screen. Jumps helps you navigating longer, more structured documents. Click jump item to instantly show it's location in the document (you can also use keyboard up/down keys). Jumps currently show the following items:
@@ -161,7 +213,7 @@ Access jumps pane by clicking the compass icon in document pane on the left side
 All paragraphs marked with #, ## ... Headings are represented in a tree structure and are numbered. A birds eye view to your entire document.
 
 **Bookmarks**
-All paragraphs that contain a bookmark previously added with `CTRL+F2` (`CMD+F2` on Mac). Bookmarks are represented with red bookmark icon.
+All paragraphs that contain a bookmark previously added with `Ctrl+F2`. Bookmarks are represented with red bookmark icon.
 
 **Comments**
 All paragraphs that start with two forward slashes (blue balloon icon) and paragraphs that contain an inline comment (purple balloon icon).
@@ -184,7 +236,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 
 > Keyboard shortcuts are not customizable at this point (June 2016).
 
-> Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key (⌘) instead of Ctrl!
+> Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
 ### General shortcuts
 
@@ -217,7 +269,6 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Ctrl + drag` - Add another selection
 
 ### Folding
-
 
 - `Ctrl + 9` - Toggle fold/unfold all headings (markdown)
 - `Ctrl + 8` - Toggle fold/unfold current heading (markdown)
@@ -265,6 +316,10 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Alt + F3` - Quick find / select all
 - `Ctrl + 1` - Quick mark all
 
+### Repository
+
+- `Shift + Ctrl + M` - Move paragraph / selection to repository
+- `Shift + Ctrl + E` - Copy paragraph / selection to repository
 
 ### Bookmarks
 
@@ -272,11 +327,6 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `F2` - Go to next bookmark
 - `Shift + F2` - Go to previous bookmark
 - `Shift + Ctrl + F2` - Clear all bookmarks
-
-### Repository
-
-- `Shift + Ctrl + M` - Move paragraph / selection to repository
-- `Shift + Ctrl + E` - Copy paragraph / selection to repository
 
 
 ## Repository
@@ -293,9 +343,9 @@ You can do that in many different ways:
 
 **From existing text in the document:**
 
-Select a block of text, right click it and choose `Move to repository` or `Copy to repository`. There are also shortcuts for that: `CTRL+SHIF+M` = move, `CTRL+SHIF+L` = copy. Mac users must use `Cmd` instead of `Ctrl`, like for everything else. If nothing is selected, those commands will act on current paragraph.
+Select a block of text, right click it and choose `Move to repository` or `Copy to repository`. There are also shortcuts for that: `Ctrl+Shift+M` = move, `Ctrl+Shift+L` = copy. Mac users must use `Cmd` instead of `Ctrl`, like for everything else. If nothing is selected, those commands will act on current paragraph.
 
-Text can be freely dragged from repository to main text and vice versa. Select block of text in the document and drag it into repository window. Hold `CTRL` to copy on Windows and Linux or `ALT` on a Mac (default is always move). You can drop text on existing item or on empty space, it makes no difference, a new item will be created at the top of the list. When you drop snippet into the document it is shown as a placeholder for collapsed region (See Text folding). Click it to expand the text.
+Text can be freely dragged from repository to main text and vice versa. Select block of text in the document and drag it into repository window. Hold `Ctrl` to copy on Windows and Linux or `Alt` on a Mac (default is always move). You can drop text on existing item or on empty space, it makes no difference, a new item will be created at the top of the list. When you drop snippet into the document it is shown as a placeholder for collapsed region (See Text folding). Click it to expand the text.
 
 **From other applications:**
 
@@ -408,7 +458,7 @@ to get context menu for that item. The options are:
 
 **Move to document** - Move snippet to the document (at current cursor position). Actually it is much better to just drag it there.
 
-**Edit** - Show complete snippet and make it editable. You can also `Ctrl/Cmd click` it. When done editing, right click and choose `Save&close`. Or `Ctrl/Cmd click` or hit `Ctrl/Cmd+Enter`.
+**Edit** - Show complete snippet and make it editable. You can also `Ctrl click` it. When done editing, right click and choose `Save&close`. Or `Ctrl click` or hit `Ctrl+Enter`.
 
 **Delete** - permanently remove snippet.
 
@@ -429,7 +479,9 @@ There are three kinds of folding in wm3: Headers folding, Collapsed ranges and S
 
 Markdown headers (paragraphs that start with #, ## ...) can be folded by clicking little arrow that appears next to them. That way you can hide the content of the whole section and only keep the header/title visible. Great for outlining and document structuring.
 
-You can also fold or unfold all headers in the document using `Fold All Headers` or `Unfold All Headers` in command palette.
+To fold or unfold header under the cursor use `Toggle Fold/Unfold Heading` from command palette or via `Ctrl+8`.
+
+You can also fold or unfold all headers in the document at once using `Toggle Fold/Unfold All Headings` or just by `Ctrl+9`.
 
 Folded headers are persistent i.e. saved as document meta data.
 
@@ -483,9 +535,9 @@ This will set the due date for the document. (*Current status: due date will be 
 
 ## Search, replace
 
-Searching and replacing in wm3 is simple and straightforward. To get a list all available commands and their shortcuts, filter for "search" in command palette.
+Searching and replacing in wm3 is simple and straightforward. To get a list all available commands and their shortcuts, filter for `search` in command palette.
 
-Search matches will be highlighted and their positions marked on the scrollbar. To hide them just start another search and hit escape.
+All search matches will be highlighted and their positions marked on the scrollbar. To hide them just start another search and hit escape.
 
 ### Using regular expressions
 
@@ -507,7 +559,7 @@ Writemonkey 3 features simple spell checker based on Hunspell standard that is u
 
 To set the dictionary open command palette and select `Select Spelling Dictionary`. You'll be presented with a list of available dictionaries. Choose one.
 
-You can use `F7` or `Toggle Spelling on/off` via command palette to enable or disable spelling. When enabled misspelled words will appear underlined with a red line. If right clicked, the list of spelling suggestions pops up.
+You can use `F7` or `Toggle Spelling on/off` via command palette to enable / disable spelling. When enabled misspelled words will appear underlined with a red line. If right clicked, the list of spelling suggestions pops up.
 
 > Adding words to custom dictionary is not yet supported in this preview version (June 2016)
 
@@ -517,7 +569,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 
 - Download additional dictionaries pack via <http://writemonkey.com/wm3/wm3-dictionaries-pack.zip> and unzip the file.
 - Find the files for your language. You need 2 files for each language - `.dic` and `.aff`. For German language for example, you'll need both `de_DE.dic` and `de_DE.aff` files.
-- Put the files into `lang` directory that resides in the main wm3 folder.
+- Put those files into `lang` directory that resides in the main wm3 folder.
 - That's it, you can now select the language as described above.
 
 
