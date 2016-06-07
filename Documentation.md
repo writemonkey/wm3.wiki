@@ -43,7 +43,7 @@ Currently (June 2016) there is no special installation procedure available. All 
 - on OSX run `writemonkey3/nw.app` file
 - on Linux run `writemonkey3/nw` file
 
-Icon files are included in installation but you must create a shortcut by hand.
+> Icon files are included but you must (on Windows) create a shortcut to nw.exe and then assign the included `.ico` file to it.
 
 > Final release will feature proper installer for each platform.
 
@@ -115,7 +115,7 @@ When in second level list, use `ESC` or `left arrow key` to go back to the first
 
 ## Font size and text area width
 
-Fonts and font sizes are defined in a template css files for each theme separately. Wm3 comes with 3 bundled fonts - *Liberation Mono*, *Vera Mono* and *Hack*. Those are all mono space fonts, similar with subtle differences, especially suitable for screens. Of course you can use other fonts, you just need to adjust theme file(s) in themes folder. (See Themes section)
+Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with 3 bundled fonts - *Liberation Mono*, *Vera Mono* and *Hack*. These are all mono space fonts, similar but with subtle differences, especially suitable for screens. Of course you can use other (installed) fonts, you just need to adjust theme file(s) in themes folder. (See Themes section)
 
 Font zoom and text area width can be adjusted when wm is running.
 
@@ -208,6 +208,12 @@ Use `Alt + Shift + S` to rotate sepia filter and `Alt + Shift + B` to adjust bri
 
 ## Export & templates
 
+Exporting your documents to other formats is currently not part of wm's core features, but there is a Preview plugin that offers basic markdown previewing and exporting. Open command palette and search for `Export` to see available options.
+
+Export templates are available in `templates` directory as regular CSS files.
+
+> At this time (June 2016) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+
 ## Project & Document pane
 
 Toggle document/project pane by clicking left most edge of the window. Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
@@ -260,7 +266,14 @@ All paragraphs that contain deleted text (~~this is striked text~~). represented
 Parts of text that are folded / collapsed are represented by black "shrink" icon. (see Folding).
 
 **Tasks**
-Tasks / to-do items (`- [ ] to-do` and `- [x] done`) are represented with orange note icon.
+Tasks / to-do items: 
+
+```
+- [ ] to-do
+- [x] done
+```
+
+are represented with orange note icon.
 
 Jump list can be filtered using filter field at the top. Nothing fancy, just single word filter queries.
 
@@ -287,6 +300,11 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Alt + Shift + B` - Rotate brightness filter
 - `TAB` - Focus editor when not in focus
 - `Ctrl + 0` - Reset zoom
+
+
+- `Alt + scroll wheel` - Set text zoom factor
+- `Ctrl + scroll wheel` - Set text area width
+- `Ctrl + Alt + scroll wheel` - Zoom in / out
 
 ### Navigation
 
@@ -479,7 +497,7 @@ one item on existing one.
 #### Right click snippet
 to get context menu for that item. The options are:
 
-**Mark with color** - Choose one of predefined colors to mark the snippet. Assign meanings to colors however you like. If you don't like predefined colors, set your own in settings file by modifying  `repo_item_colors` field.
+**Mark with color** - Choose one of predefined colors to mark the snippet. Assign meanings to colors however you like. If you don't like predefined colors, set your own in settings file by modifying `repo_item_colors` field.
 
 **Toggle strikethrough** - You can use this to additionally mark the item. For example if snippet is a to-do item, mark it as done that way.
 
