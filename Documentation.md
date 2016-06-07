@@ -77,10 +77,8 @@ Be careful when editing settings file - it must be a valid json file:
 
 ```json
 {
-	...
 	"propertie1": "value",
 	"propertie2": "value",
-	...
 }
 ```
 
