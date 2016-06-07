@@ -301,6 +301,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `TAB` - Focus editor when not in focus
 - `Ctrl + 0` - Reset zoom
 
+Mouse related:
 
 - `Alt + scroll wheel` - Set text zoom factor
 - `Ctrl + scroll wheel` - Set text area width
