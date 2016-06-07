@@ -1,16 +1,22 @@
 # Writemonkey 3
 
-*This document is work in progress. Things may change ...*
+*This document is work in progress. Things may change!*
 
 ## Why Writemonkey 3
 
+Writemonkey 3 is a new incarnation of original Windows only WM that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first general use text editor with full markdown support (do prove me wrong if not true). It was also among first distraction free editors out there. WM2 will continue to be available for download, but won't be developed any further.
+
+WM3 is available for all three major OS platforms - Windows, OSX and Linux and this is something that couldn't be done with the old code base. Also, hi-res displays are becoming main stream an WM2, without unreasonable makeover, just isn't ready for that. 
+
+WM3 still serves the same purpose - no-nonsense, no-hassle, plain text, minimal interface, distraction free word processor for writers. Although it has some editing (and publishing) capabilities it's primary function is writing. Not editing, not publishing and not sharing on social networks.
+
 ## Current state & road map
 
-At this stage Writemonkey 3 is totally usable but far from done. That is a good thing, it means it is evolving. I (the author) am using wm3 exclusively for all my writings and I don't look back at wm2 at all. But that's me - it's possible that you'll miss some wm2 feature that I don't care for any more. Let's find out ...
+At this stage Writemonkey 3 is totally usable but far from done. That is a good thing, it means it is evolving. I (the author) am using wm3 exclusively for all my writings and I don't look back at wm2 at all. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
 Some more or less important modules are missing at the moment (June 2016): 
 
-- File system support (database support only at this point)
+- File system support (database support only at this point!)
 - Some kind of project management
 - Export & convert module
 - Some kind of cloud synchronization mechanism
@@ -21,10 +27,10 @@ All or at least some of these will be available for the first regular release. F
 
 - Detect and kill bugs
 - Evaluate existing features
-- Find out which (currently missing) features should be part of the first regular release and which are not that important
-- Acquiring general feedback about usability and look&feel of this new incarnation
+- Find out which (currently missing) features are indispensable and which are not that important
+- Acquiring general feedback about usability and look&feel of new incarnation
 
-For bug reports, feature suggestions and general discussions, please use GitHub project page:
+For bug reports, feature suggestions and general discussions, please use project's GitHub issues page:
 
 <https://github.com/writemonkey/wm3/issues>
 
@@ -47,10 +53,39 @@ Your documents are stored in single database file in the default local applicati
 
 - Windows: `c:\Users\[user]\AppData\Local\Writemonkey 3\writemonkey3_sheets` 
 - OSX: `/Users/[user]/Library/Application Support/Writemonkey 3/writemonkey3_sheets`
-- Linux: `/var/local/Writemonkey 3/writemonkey3_sheets` // ?????
+- Linux: `/var/local/Writemonkey 3/writemonkey3_sheets`
 
 ## Settings file
 
+General settings are stored in plain text file `settings_main.json` (JSON format) in `setting` directory. It is recommended that you don't modify this file, but copy your changes in `settings_main_user.json` that resides in the same directory.
+
+**Example:** If you want to change font for plain text printing, copy from `settings_main.json`:
+
+```json
+"plain_text_print_font": "Courier New, monospace",
+"plain_text_print_font_size": "1em",
+```
+
+and save changes in `settings_main_user.json`:
+
+```json
+"plain_text_print_font": "Arial",
+"plain_text_print_font_size": "0.8em",
+```
+
+Be careful when editing settings file - it must be a valid json file:
+
+```json
+{
+	...
+	"propertie1": "value",
+	"propertie2": "value",
+	...
+}
+```
+
+> Each property (except last one) in the file must end with a coma.
+> Restart Writemonkey after you modified the settings file.
 
 
 ## Markdown
@@ -151,6 +186,8 @@ $wm-editor {
 ```
 
 Provide new color values for `background-color` property in `$wm-ui-general` selector and for `color` property in `$wm-editor` selector. Save theme and reload it via command palette.
+
+> At this time (June 2016) existing themes need a lot of refining. Please fell free to make modifications or create new ones. Best themes will be bundled with WM3 regular release.
 
 ### Filters
 
@@ -304,8 +341,8 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Ctrl + B` - Bold (markdown)
 - `Ctrl + I` - Italic (markdown)
 - `Ctrl + O` - Code (markdown)
-- `Ctrl + backspace` - delete word left
-- `Ctrl + delete` - delete word right
+- `Ctrl + backspace` - Delete word left
+- `Ctrl + delete` - Delete word right
 
 ### Find & Replace
 
@@ -426,15 +463,13 @@ opener(r + q);
 
 This macro will, when clicked, fetch the word under the cursor (or selection) and show google search results in default browser. A lot like lookups in wm2.
 
-You can easily adapt it for other sources, just replace the first line with some other URL:
+You can easily adapt it for other sources, just replace the first line with some other URL mask:
 
 ```javascript
 var r = "https://en.wikipedia.org/w/index.php?search=";
 ```
 
 > There is no plugins API documentation at this point (June 2016) but it will be available later on)
-
-// Anther example - selecting theme
 
 
 ### Available snippet actions
@@ -487,7 +522,6 @@ Folded headers are persistent i.e. saved as document meta data.
 
 > There is a theme `wm-outlining` that shows header levels in different colors so you can easily spot them out. To enable it, open command palette and find the theme in themes sublist.
 
-// add shortcuts for header folding
 
 ### Collapsed ranges
 
@@ -589,6 +623,8 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 Wm3 plugins are premium feature only available to donors (the same as with wm2). Please donate via paypal, and you'll get a key that will unlock plugin functionality. (*See License*).
 
 There is no plugin API documentation at this point (June 2016). If you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for the guidance.
+
+> WM2 plugins are not compatible with WM3!
 
 ## License
 ## Resources
