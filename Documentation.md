@@ -147,7 +147,7 @@ Put the cursor to desired vertical position on the screen, open command palette 
 
 ## Info bar
 
-Info bar is located at the bottom of the screen and shows document name, word / character count and current time. For now info bar can't be customized.
+Info bar is located at the bottom of the screen and shows document name, word / character count and current time.
 
 Info bar can be either always visible or auto hidden when writing and only shown after N seconds of inactivity. Set this in settings file by adjusting:
 
