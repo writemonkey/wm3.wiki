@@ -249,7 +249,7 @@ will only show documents marked with a tag `red`.
 
 ## Jumps
 
-Access jumps pane by clicking the compass icon in document pane on the left side of the screen. Jumps helps you navigating longer, more structured documents. Click jump item to instantly show it's location in the document (you can also use keyboard up/down keys). Jumps currently show the following items:
+Access jumps pane by clicking the compass icon in document pane on the left side of the screen. Jumps help you navigate longer, more structured documents. Click jump item to instantly show it's location in the document (you can also use keyboard up/down keys). Jumps currently show the following items:
 
 **Headings**
 All paragraphs marked with #, ## ... Headings are represented in a tree structure and are numbered. A birds eye view to your entire document.
