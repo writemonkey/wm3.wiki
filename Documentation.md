@@ -543,7 +543,7 @@ Folded headers are persistent i.e. saved as document meta data.
 
 ### Collapsed ranges
 
-You can select a part of the text and use `F5` to replace that part of text with a placeholder. That way you can temporarily hide text in a document. If nothing is selected `F5` will affect current paragraph. You can also collapse regions using context menu (right click) or with command palette. You can unfold the placeholder by clicking on it or simply hit `F5` again (*toggling*).
+You can select a part of the text and use `F5` to replace that part of text with a placeholder. That way you can temporarily hide text in a document. If nothing is selected `F5` will affect current paragraph. You can also collapse regions using context menu (right click) or with command palette. You can unfold the placeholder by clicking on it or simply by hitting `F5` again (*toggling*).
 
 Collapsed ranges are persistent i.e. saved as document meta data.
 
