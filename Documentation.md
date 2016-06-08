@@ -1,6 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
+*Last updated: June 8, 2016*
 
 ## Why Writemonkey 3
 
@@ -12,7 +13,7 @@ WM3 still serves the same purpose - no-nonsense, no-hassle, plain text, minimal 
 
 ## Current state & road map
 
-At this stage Writemonkey 3 is totally usable but far from done. That is a good thing, it means it is evolving. I (the author) am using wm3 exclusively for all my writings and I don't look back at wm2 at all. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
+At this stage Writemonkey 3 is totally usable but far from done. That is a good thing, it means it is evolving. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
 Some more or less important modules are missing at the moment (June 2016): 
 
@@ -21,14 +22,14 @@ Some more or less important modules are missing at the moment (June 2016):
 - Export & convert module
 - Some kind of cloud synchronization mechanism
 
-All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated.
+All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
 **Major goals for first tests in June 2016:**
 
 - Detect and kill bugs
 - Evaluate existing features
 - Find out which (currently missing) features are indispensable and which are not that important
-- Acquiring general feedback about usability and look&feel of new incarnation
+- Acquire general feedback about usability and look&feel of new incarnation
 
 For bug reports, feature suggestions and general discussions, please use project's GitHub issues page:
 
@@ -639,7 +640,9 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 Wm3 plugins are premium feature only available to donors (the same as with wm2). Please donate via paypal, and you'll get a key that will unlock plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (June 2016). If you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for the guidance.
+There is no plugin API documentation at this point (June 2016).
+
+> If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
 > WM2 plugins are not compatible with WM3!
 
