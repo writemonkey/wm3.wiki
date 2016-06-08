@@ -102,7 +102,7 @@ To comment out whole paragraph, prepend it with two forward slashes. For parts w
 
 ## Command palette
 
-Command palette is the substitution for classic drop down menus that wm3 lacks. It contains all wm commands and can be navigated with keyboard or mouse.
+Command palette is substitution for classic drop down menus that wm3 lacks. It contains all wm commands and can be used with keyboard or mouse.
 
 Open command palette with `Ctrl+Shift+P` on Windows and Linux or `Cmd+Shift+P` on Mac. With mouse you can open it by right clicking the top most edge of application window.
 
