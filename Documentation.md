@@ -338,6 +338,7 @@ Mouse related:
 - `Ctrl + X` - Cut line / selection
 - `Ctrl + V` - Paste
 - `Ctrl + A` - Select all
+- `Ctrl + D` - Select next occurance
 - `Ctrl + Enter` - Insert line after
 - `Ctrl + Shift + Enter` - Insert line before
 - `Ctrl + Shift + ↑` - Move line up
@@ -367,7 +368,8 @@ Mouse related:
 - `Ctrl + F` - Find
 - `Ctrl + H` - Find and replace
 - `F3` - Find next
-- `Ctrl + F3` - Find previous
+- `Ctrl + F3` - Find under
+- `Shift + Ctrl + F3` - Find under previous
 - `Alt + F3` - Quick find / select all
 - `Ctrl + 1` - Quick mark all
 
