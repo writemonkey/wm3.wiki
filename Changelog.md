@@ -2,7 +2,6 @@
 
 ## Version 3.0.1 (no ETA)
 
-- `Added:` Bookmarks are represented on scrollbar as red dots
 
 - `Added:` Mark repository snippet as expandable and then use trigger word to expand the snippet with `Ctrl+Shift+E`
 
