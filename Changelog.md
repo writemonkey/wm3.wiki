@@ -11,6 +11,8 @@
 
 - `Added:` Mark repository snippet as expandable and then use trigger word to expand the snippet with `Ctrl+Shift+E`
 
+- `Fixed:` Better font rendering in panes and other UI elements
+
 - `Fixed:` Subpixel antialiasing is off even with no filters enabled. (with filters on, antialiasing is always greyscale)
 
 - `Fixed:` Jumpy command palette list when navigating up and down with keyboard
