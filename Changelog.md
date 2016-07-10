@@ -5,6 +5,8 @@
 
 - `Changed / improved:` Jumping through bookmarks with `F2` or `Shift+F2` will not stop when the last / first bookmark is found but will cycle
 
+- `Added:` Choose predefined repository filter characters from context menu
+
 - `Added:` Filter all repository snippets by type (`$` - expandable snippets, `!` - pictures, `@` - links and macros)
 
 - `Added:` Mark repository snippet as expandable and then use trigger word to expand the snippet with `Ctrl+Shift+E`
