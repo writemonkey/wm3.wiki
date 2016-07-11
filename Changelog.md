@@ -19,4 +19,4 @@
 
 - `Added:` *Toggle typewriter scrolling on / off* command. `Ctrl+T`
 
-- `Added:` *Paste collapsed* command. Will paste text into wm as a collapsed region. Accessible via context menu and ???? shortcut.
+- `Added:` *Paste collapsed* command. Will paste text into wm as a collapsed region. Accessible via context menu and `Ctrl+Shift+V` shortcut.
