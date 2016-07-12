@@ -2,7 +2,7 @@
 
 ## Version 3.0.1 (no ETA)
 
-- `Added:` Toggle panes on/off with `F9`, Toggle Documents/Jumps with `F10`
+- `Added:` Toggle panes on/off with `F9`, Focus and toggle documents / jumps
 
 - `Changed:` Shortcuts for strikethrough and comment moved to `Ctrl+T` and `Ctrl+R`
 
