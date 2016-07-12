@@ -17,6 +17,6 @@
 
 - `Fixed:` Jumpy command palette list when navigating up and down with keyboard
 
-- `Added:` *Toggle typewriter scrolling on / off* command. `Ctrl+T`
+- `Added:` *Toggle typewriter scrolling on / off* command. `Ctrl+Shift+T`
 
 - `Added:` *Paste collapsed* command. Will paste text into wm as a collapsed region. Accessible via context menu and `Ctrl+Shift+V` shortcut.
