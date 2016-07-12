@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Toggle panes on/off with `F9`, Toggle Documents/Jumps with `F10`
+
 - `Changed:` Shortcuts for strikethrough and comment moved to `Ctrl+T` and `Ctrl+R`
 
 - `Changed / improved:` Jumping through bookmarks with `F2` or `Shift+F2` will not stop when the last / first bookmark is found but will cycle
