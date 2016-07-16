@@ -2,6 +2,9 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Set stats to show on info bar - `settings file / infobar_show_stats`. Choose between characters with spaces, characters without spaces, words, paragraphs, pages, reading time
+
+- `Improved:` Overwrite mode (`Ins` key) is represented with slanted cursor, although I don't know why would one actually use that thing :)
 
 - `Added:` Toggle panes on/off with `F9`, focus and toggle documents / jumps with `F10`
 
