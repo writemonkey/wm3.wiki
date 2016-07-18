@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Show image thumbnails under markdown image links - `![](link)`
+
 - `Added:` Toggle syntax highlighting on / off with `Ctrl+Shift+H`
 
 - `Added:` Set stats to show on info bar - `settings file / infobar_show_stats`. Choose between characters with spaces, characters without spaces, words, paragraphs, pages, reading time
