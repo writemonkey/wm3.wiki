@@ -2,7 +2,7 @@
 
 ## Version 3.0.1 (no ETA)
 
-- `Added:` Show image thumbnails under markdown image links - `![](link)`
+- `Added:` Click image link (`![](link)`) to preview image
 
 - `Added:` Toggle syntax highlighting on / off with `Ctrl+Shift+H`
 
