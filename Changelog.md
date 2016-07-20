@@ -2,6 +2,10 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Improved:` Documents load faster
+
+- `Fixed:` Document list failed to show in some cases
+
 - `Added:` Click image link (`![](link)`) to preview image
 
 - `Added:` Toggle syntax highlighting on / off with `Ctrl+Shift+H`
