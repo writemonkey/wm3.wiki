@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Fixed:` When compacting db on demand, repository collection is not reinitialised
+
 - `Added:` Document's undo history is saved and then restored on reopen
 
 - `Improved:` Documents load faster
