@@ -6,7 +6,7 @@
 
 - `Fixed:` Document list failed to show in some cases
 
-- `Added:` Click image link (`![](link)`) to preview image
+- `Added:` Click markdown image link (`![](link)`) to preview image
 
 - `Added:` Toggle syntax highlighting on / off with `Ctrl+Shift+H`
 
