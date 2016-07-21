@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Document's undo history is saved and then restored on reopen
+
 - `Improved:` Documents load faster
 
 - `Fixed:` Document list failed to show in some cases
