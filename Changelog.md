@@ -4,6 +4,8 @@
 
 - `Added:` Images on jumps list (markdown links)
 
+- `Improved:` Simplified theme handling
+
 - `Added:` Themable panes
 
 - `Fixed:` When compacting db on demand, repository collection is not reinitialised
