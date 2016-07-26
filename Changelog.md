@@ -2,7 +2,7 @@
 
 ## Version 3.0.1 (no ETA)
 
-- `Added:` Images in jumps list (markdown links)
+- `Added:` Images on jumps list (markdown links)
 
 - `Added:` Themable panes
 
