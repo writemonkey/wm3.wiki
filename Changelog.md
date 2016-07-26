@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Images in jumps list (markdown links)
+
 - `Added:` Themable panes
 
 - `Fixed:` When compacting db on demand, repository collection is not reinitialised
