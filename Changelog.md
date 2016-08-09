@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Improved:` Many additions and improvements in Preview plugin
+
 - `Added:` Images on jumps list (markdown links)
 
 - `Improved:` Simplified theme handling
