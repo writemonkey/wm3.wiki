@@ -20,8 +20,6 @@
 
 - `Added:` Click markdown image link (`![](link)`) to preview image
 
-- `Added:` Toggle syntax highlighting on / off with `Ctrl+Shift+H`
-
 - `Added:` Set stats to show on info bar - `settings file / infobar_show_stats`. Choose between characters with spaces, characters without spaces, words, paragraphs, pages, reading time
 
 - `Improved:` Overwrite mode (`Ins` key) is represented with slanted cursor, although I don't know why would one actually use that thing :)
