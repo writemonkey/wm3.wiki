@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Shortcut to toggle Show whitespaces on / off with `F8`
+
 - `Improved:` Many additions and improvements in Preview plugin
 
 - `Added:` Images on jumps list (markdown links)
