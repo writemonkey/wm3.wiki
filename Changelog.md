@@ -10,9 +10,9 @@
 
 - `Added:` Images on jumps list (markdown links)
 
-- `Improved:` Simplified theme handling
+- `Improved:` Refined themes
 
-- `Improved:` Better themes
+- `Improved:` Simplified theme handling
 
 - `Added:` Background images support for themes
 
