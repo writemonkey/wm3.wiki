@@ -12,6 +12,8 @@
 
 - `Improved:` Simplified theme handling
 
+- `Added:` Background images support for themes
+
 - `Added:` Themable panes
 
 - `Fixed:` When compacting db on demand, repository collection is not reinitialised
