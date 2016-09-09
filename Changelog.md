@@ -12,6 +12,8 @@
 
 - `Improved:` Simplified theme handling
 
+- `Improved:` Better themes
+
 - `Added:` Background images support for themes
 
 - `Added:` Themable panes
