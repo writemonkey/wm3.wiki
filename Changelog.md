@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Keyboard shortcuts for increasing / decreasing font zoom
+
 - `Added:` Ability to add custom javascript to export templates (affects Preview plugin)
 
 - `Added:` Shortcut to toggle Show whitespaces on / off with `F8`
