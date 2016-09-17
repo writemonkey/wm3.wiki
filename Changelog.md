@@ -2,6 +2,9 @@
 
 ## Version 3.0.1 (no ETA)
 
+
+- `Added:` Show session time and session word count on info bar
+
 - `Added:` Keyboard shortcuts for increasing / decreasing font zoom
 
 - `Added:` Ability to add custom javascript to export templates (affects Preview plugin)
