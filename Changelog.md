@@ -23,7 +23,7 @@
 
 - `Added:` Themable panes
 
-- `Fixed:` When compacting db on demand, repository collection is not reinitialised
+- `Fixed:` When compacting db on demand, repository collection has not been reinitialised
 
 - `Added:` Document's undo history is saved and then restored on reopen
 
