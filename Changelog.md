@@ -53,6 +53,8 @@
 
 - `Fixed:` Subpixel antialiasing is off even with no filters enabled. (with filters on, antialiasing is always greyscale)
 
+- `Improved:` Better fuzzy search in command palette 
+
 - `Fixed:` Jumpy command palette list when navigating up and down with keyboard
 
 - `Added:` *Toggle typewriter scrolling on / off* command. `Ctrl+Shift+T`
