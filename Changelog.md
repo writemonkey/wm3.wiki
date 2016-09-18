@@ -2,6 +2,7 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Additional hotkey for command palette - `Ctrl+Space`
 
 - `Added:` Show session time and session word count on the info bar
 
