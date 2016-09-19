@@ -4,7 +4,7 @@
 
 - `Added:` Additional hotkey for command palette - `Ctrl+Space`
 
-- `Added:` Show session time and session word count on the info bar
+- `Added:` Show session time, session word count and words-per-minute indicator on the info bar
 
 - `Added:` Keyboard shortcuts for increasing / decreasing font zoom
 
