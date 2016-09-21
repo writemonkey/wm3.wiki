@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Add misspelled word to the custom dictionary
+
 - `Added:` Additional hotkey for command palette - `Ctrl+Space`
 
 - `Added:` Show session time, session word count and words-per-minute indicator on the info bar
