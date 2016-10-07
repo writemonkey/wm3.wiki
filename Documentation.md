@@ -1,17 +1,19 @@
+
 # Writemonkey 3
+
 
 *This document is work in progress. Things may change!*
 *Last updated: October 2016 (for WM 3.0.1 Beta 2 - Curious George)*
 
 ## Why Writemonkey 3
 
-Writemonkey 3 is a new incarnation of the original Windows only application that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first text editor for writers with full markdown support. It was also among first distraction free editors out there. Writemonkey 2 will still available for download, but won't be developed any further.
+Writemonkey 3 is a new incarnation of the original Windows only application that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first text editor for writers with full markdown support. It was also among first distraction free editors out there. Writemonkey 2 will still be available for download, but won't be developed any further.
 
 WM3 is available for all three major OS platforms - Windows, OSX and Linux and this is something that couldn't be done with the old code base. Also, hi-res displays are becoming main stream an WM2, without unreasonable makeover, just isn't ready for that.
 
-WM3 still serves the same purpose - no-nonsense, no-hassle, plain text, minimal interface, distraction free text editor for writers. Although it has some more advanced organizational and publishing capabilities it's primary function is providing simple, engaging, hopefully even lovable environment for writing.
+WM3 is different but still serves the same purpose - *no-nonsense, no-hassle, plain text, minimal interface, distraction free* text editor for writers. Although it has some more advanced organizational and publishing capabilities it's primary function is providing simple, engaging, hopefully even lovable environment for writing.
 
-## Current state & road map 
+## Current state & road map
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
@@ -767,7 +769,7 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 ## Plugins
 
-Wm3 plugins are premium feature only available to donors (the same as with wm2). Please donate via Paypal, and you'll get a key that unlocks plugin functionality. (*See License*).
+Wm3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
 There is no plugin API documentation at this point (October 2016).
 
@@ -799,7 +801,7 @@ To enable sound scheme, open Command palette and select `Enable/Disable Typing S
 
 ## License
 
-Writemonkey 3 is a freemium software. That means that it is free to download and use on as many machines as needed. There are, though, some goodies, namely plugins, that are only available to donors. Donors are those who supported the project (via PayPal) with any amount, excluding infinitesimal amounts as 0,001 EUR. Your donation goes straight to the sole developer that keeps this project alive. Thanks!
+Writemonkey 3 is a freemium software. That means that it is free to download and use on as many machines as needed. There are, though, some goodies, namely plugins, that are only available to donors. Donors are those who supported the project (via PayPal) with any amount, excluding infinitesimal amounts as 0,001 EUR and such. Your donation goes straight to the sole developer that keeps this project alive. Thanks!
 
 To donate, find PayPal link on <writemonkey.com> or open Command palette and search for `Support Writemonkey via PayPal` command. PayPal accepts all major credit cards and payment is possible even without PayPal membership.
 
