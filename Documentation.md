@@ -1,7 +1,6 @@
 
 # Writemonkey 3
 
-
 *This document is work in progress. Things may change!*
 *Last updated: October 2016 (for WM 3.0.1 Beta 2 - Curious George)*
 
@@ -11,7 +10,7 @@ Writemonkey 3 is a new incarnation of the original Windows only application that
 
 WM3 is available for all three major OS platforms - Windows, OSX and Linux and this is something that couldn't be done with the old code base. Also, hi-res displays are becoming main stream an WM2, without unreasonable makeover, just isn't ready for that.
 
-WM3 is different but still serves the same purpose - *no-nonsense, no-hassle, plain text, minimal interface, distraction free* text editor for writers. Although it has some more advanced organizational and publishing capabilities it's primary function is providing simple, engaging, hopefully even lovable environment for writing.
+Although different WM3 still serves the same purpose - *no-nonsense, no-hassle, plain text only, minimal interface, distraction free and markdown enabled* text editor for writers. Although it has some more advanced organizational and publishing capabilities it's primary function is to provide simple, engaging, hopefully even lovable writing environment.
 
 ## Current state & road map
 
@@ -20,6 +19,7 @@ At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the
 Some more or less important modules are missing at the moment (October 2016):
 
 - File system support (database support only at this point!)
+- Backup / History module
 - A project management of some kind
 - Export & convert module
 - Some kind of cloud synchronization mechanism
@@ -167,6 +167,10 @@ Go to full screen (`ESC`) and adjust font zoom and text area width to your likin
 ## Distraction free mode
 
 `Shift+ESC` toggles between window mode and distraction free mode. In distraction free mode wm goes full screen, all panes are hidden and the font size and text area width are set to their default (predefined) values. Hit `Shift+ESC` again to exit distraction free mode - exit full screen, show panes and adjust font zoom and text area width accordingly.
+
+## Whitespaces
+
+To keep your texts tidy and well formated, use `F8` to toggle visibility of whitespace characters - line breaks, tabs and redundant spaces (2 or more). Also handy when pasting text from other sources and source formatting is not exactly what you wanted.
 
 ## Typewriter scrolling
 
@@ -805,7 +809,9 @@ Writemonkey 3 is a freemium software. That means that it is free to download and
 
 To donate, find PayPal link on <writemonkey.com> or open Command palette and search for `Support Writemonkey via PayPal` command. PayPal accepts all major credit cards and payment is possible even without PayPal membership.
 
-> Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (October 2016).
+> **WM3 is not open source**, as mistakingly stated many times, but anyone can add to wm by developing 3rd party plugins.
+
+Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (October 2016).
 
 ## Resources
 [empty]
