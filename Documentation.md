@@ -465,6 +465,9 @@ Mouse related:
 - `Shift + F2` - Go to previous bookmark
 - `Shift + Ctrl + F2` - Clear all bookmarks
 
+> WM3 bookmarks are not part of document's text. They are saved as document's meta data.
+
+> Remove individual bookmarks by clicking on them.
 
 ## Repository
 
