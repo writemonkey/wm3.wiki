@@ -108,6 +108,7 @@ Be careful when editing settings file - it must be a valid JSON file:
 ```
 
 > Each property (except last one) in the file must end with a coma.
+
 > Restart Writemonkey after you modified the settings file.
 
 
@@ -797,7 +798,12 @@ To enable sound scheme, open Command palette and select `Enable/Disable Typing S
 
 
 ## License
-[empty]
+
+Writemonkey 3 is a freemium software. That means that it is free to download and use on as many machines as needed. There are, though, some goodies, namely plugins, that are only available to donors. Donors are those who supported the project (via PayPal) with any amount, excluding infinitesimal amounts as 0,001 EUR. Your donation goes straight to the sole developer that keeps this project alive. Thanks!
+
+To donate, find PayPal link on <writemonkey.com> or open Command palette and search for `Support Writemonkey via PayPal` command. PayPal accepts all major credit cards and payment is possible even without PayPal membership.
+
+> Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (October 2016).
 
 ## Resources
 [empty]
