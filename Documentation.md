@@ -18,7 +18,7 @@ At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the
 
 Some more or less important modules are missing at the moment (October 2016):
 
-- File system support (database support only at this point!)
+- File system support (database support only at this time!)
 - Backup / History module
 - A project management of some kind
 - Export & convert module
@@ -156,7 +156,7 @@ Font zoom and text area width can be adjusted when wm is running.
 
 You can also hold both, `Alt` and `Ctrl` to adjust both settings at the same time.
 
-> If you use tracking pad on your laptop, pinching with two fingers (if supported) can also be used for setting font zoom factor and text area width.
+> If you are using touchpad on your laptop, pinching with two fingers (if supported) can also be used for setting font zoom factor and text area width.
 
 ### Font zoom and text area width defaults
 
@@ -477,6 +477,41 @@ Mouse related:
 > WM3 bookmarks are not part of document's text. They are saved as document's meta data.
 
 > Remove individual bookmarks by clicking on them.
+
+## Smart characters
+
+If enabled (on by default) some characters that usually come in pairs, like brackets and quotes, will auto close.
+
+Pairs:
+
+	" "
+	' '
+	` `
+	* *
+	_ _
+	< >  (very smart)
+	( )  (very smart)
+	[ ]  (very smart)
+	{ }  (very smart)
+	/ /
+
+Select a word and type `(` - the selected word will be enclosed in brackets on both sides - `(word)`. 
+
+To make a selection italic you can always press `Ctrl+I` but you can also simply select something and type `*` - you'll get enclosed `*some selection*`. Type `*` twice and you'll get bolded selection - `**selection**`.
+
+Pairs marked as *very smart* will expand automatically after the first character is typed even without selection.
+
+> Disable smart characters in settings file - `enable_smart_characters` setting.
+
+
+## Multiple cursors and selections
+
+WM3 supports both, multiple selections and multiple cursors. Hold `Ctrl` (`Cmd` on Mac) and start selecting different parts of text. For example: select multiple words and then hit `Ctrl+B` to bold all of them at once.
+
+To get multiple cursors - do not select, but just click different parts of text while holding `Ctrl` or `Cmd` key.
+
+> **Trick:** You have 5 lines of text and you want to make a list from them i.e. adding `-` in front of each. Hold `Alt` key and start dragging the mouse just left of those lines. The mouse pointer should change to `+` sign. You'll get 5 cursors, one at the beginning of each line. Now type dash and space ... you have a nice bullet list.
+
 
 ## Repository
 
