@@ -4,9 +4,9 @@
 *This document is work in progress. Things may change!*
 *Last updated: October 2016 (for WM 3.0.1 Beta 2 - Curious George)*
 
-![Writemonkey](http://writemonkey.com/wm3/screenshots/wm3-1.png)
+![Writemonkey 3](http://writemonkey.com/wm3/screenshots/wm3-1.png)
 
-![Writemonkey](http://writemonkey.com/wm3/screenshots/wm3-2.png)
+![Writemonkey 3](http://writemonkey.com/wm3/screenshots/wm3-2.png)
 
 
 ## Why Writemonkey 3
