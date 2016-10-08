@@ -4,6 +4,11 @@
 *This document is work in progress. Things may change!*
 *Last updated: October 2016 (for WM 3.0.1 Beta 2 - Curious George)*
 
+![Writemonkey](http://writemonkey.com/wm3/screenshots/wm3-1.png)
+
+![Writemonkey](http://writemonkey.com/wm3/screenshots/wm3-2.png)
+
+
 ## Why Writemonkey 3
 
 Writemonkey 3 is a new incarnation of the original Windows only application that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first text editor for writers with full markdown support. It was also among first distraction free editors out there. Writemonkey 2 will still be available for download, but won't be developed any further.
@@ -848,9 +853,5 @@ To donate, find PayPal link on <writemonkey.com> or open Command palette and sea
 > **WM3 is not open source**, as mistakingly stated many times, but anyone can add to wm by developing 3rd party plugins.
 
 Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (October 2016).
-
-## Resources
-[empty]
-
 
 ❤️
