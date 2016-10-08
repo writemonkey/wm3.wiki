@@ -1,1 +1,69 @@
-l
+# WM3 Changelog
+
+## Version 3.0.1 (no ETA)
+
+- `Added:` Smart characters - auto close brackets and quotes
+
+- `Added:` Optionally highlight active paragraph - `Toggle Highlight Active Paragraph` in command palette
+
+- `Added:` Add misspelled word to the custom dictionary
+
+- `Added:` Additional hotkey for command palette - `Ctrl+Space`
+
+- `Added:` Show session time, session word count and words-per-minute indicator on the info bar
+
+- `Added:` Keyboard shortcuts for increasing / decreasing font zoom
+
+- `Added:` Ability to add custom javascript to export templates (affects Preview plugin)
+
+- `Added:` Shortcut to toggle Show whitespaces on / off with `F8`
+
+- `Improved:` Many additions and improvements in Preview plugin
+
+- `Added:` Images on jumps list (markdown links)
+
+- `Improved:` Refined themes
+
+- `Improved:` Simplified theme handling
+
+- `Added:` Background image support for themes
+
+- `Added:` Themable panes
+
+- `Fixed:` When compacting db on demand, repository collection has not been reinitialised
+
+- `Added:` Document's undo history is saved and then restored on reopen
+
+- `Improved:` Documents load faster & smoother
+
+- `Fixed:` Document list failed to show in some cases
+
+- `Added:` Click markdown image link (`![](link)`) to preview image
+
+- `Added:` Set stats to show on info bar - `settings file / infobar_show_stats`. Choose between characters with spaces, characters without spaces, words, paragraphs, pages, reading time
+
+- `Improved:` Overwrite mode (`Ins` key) is represented with slanted cursor, although I don't know why would one actually use that thing :)
+
+- `Added:` Toggle panes on/off with `F9`, focus and toggle documents / jumps with `F10`
+
+- `Changed:` Shortcuts for strikethrough and comment moved to `Ctrl+T` and `Ctrl+R`
+
+- `Changed / improved:` Jumping through bookmarks with `F2` or `Shift+F2` will not stop when the last / first bookmark is found but will cycle
+
+- `Added:` Choose predefined repository filter characters from a repository context menu
+
+- `Added:` Filter all repository snippets by type (`$` - expandable snippets, `!` - pictures, `@` - links and macros)
+
+- `Added:` Mark repository snippet as expandable and then use trigger word to expand the snippet with `Ctrl+Shift+E`
+
+- `Fixed:` Better font rendering in panes and other UI elements
+
+- `Fixed:` Subpixel antialiasing is off even with no filters enabled. (with filters on, antialiasing is always greyscale)
+
+- `Improved:` Better fuzzy search in command palette 
+
+- `Fixed:` Jumpy command palette list when navigating up and down with keyboard
+
+- `Added:` *Toggle typewriter scrolling on / off* command. `Ctrl+Shift+T`
+
+- `Added:` *Paste collapsed* command. Will paste text into wm as a collapsed region. Accessible via context menu and `Ctrl+Shift+V` shortcut.
