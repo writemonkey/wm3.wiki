@@ -156,6 +156,8 @@ Font zoom and text area width can be adjusted when wm is running.
 
 You can also hold both, `Alt` and `Ctrl` to adjust both settings at the same time.
 
+> If you use tracking pad on your laptop, pinching with two fingers (if supported) can also be used for setting font zoom factor and text area width.
+
 ### Font zoom and text area width defaults
 
 Use `Ctrl+0` shortcut to reset font zoom and text area width to their default values.
@@ -210,7 +212,7 @@ Following info will show at the top right corner of the wm window:
 
 - Partial word count, always starting from 0
 - Simple timer to show you the duration of the session
-- Words-per-minute (wpm) indicator to show how productive day you have
+- Words-per-minute (WPM) indicator to show how productive day you have
 
 > Session indicators are document based - each document has it's own set of data, including timer. Maximum session time is 12 hours, after that timer and wpm won't be shown any more as wm will consider last session finished.
 
@@ -793,7 +795,7 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick:** Select a block of text in editor, then open preview's context menu and select `Update`. Only selected text will be shown in the preview. Useful if you only want to print / export a part of the document.
 
-> **Trick:** You can resize preview pane by clicking and dragging topmost left edge of the pane.
+> **Trick:** You can resize preview pane by clicking and dragging **topmost** left edge of the pane.
 
 
 ### Click Clack plugin
