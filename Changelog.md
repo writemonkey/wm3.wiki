@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.1 (no ETA)
+## Version 3.0.1 (October 2016)
 
 - `Added:` Smart characters - auto close brackets and quotes
 
