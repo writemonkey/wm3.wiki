@@ -126,17 +126,18 @@ There are two additional non-standard syntax rules you can use in WM3:
 
 To comment out whole paragraph, prepend it with two forward slashes. For parts within paragraphs (inline comments), surround part of text with two slashes at both ends. You can also use `Ctrl+R` shortcut to toggle comment on / off (paragraph or selection).
 
-**Meta data** - wm3 also supports document meta data, part of multimarkdown standard (See Document meta data)
+**Meta data** - wm3 also supports document meta data, part of multimarkdown standard (See Document meta data).
+
 
 ## Command palette
 
 Command palette is substitution for classic drop down menus that wm3 lacks. It contains all commands and can be used with keyboard or mouse.
 
-**Open Command palette with `Ctrl+Shift+P` / `Ctrl+Space` on Windows and Linux or `Cmd+Shift+P` / `Ctrl+Space` on Mac. **
+**Open Command palette with `Ctrl+Shift+P` / `Ctrl+Space` on Windows and Linux or `Cmd+Shift+P` / `Ctrl+Space` on Mac.**
 
 With mouse you can open it by right clicking the top most edge of application window.
 
-For example, if you want to change the current ui theme, open Command palette and start typing `the`. Three letters are enough to get `View: Set Themes and UI Filters` as your first choice. Hit enter and you'll get a list of all available themes. Use up/down arrow keys to navigate to the item you want or, if the list is too long, start typing the name of the theme to filter the list. Again select with enter.
+For example, if you want to change the current UI theme, open Command palette and start typing `the`. Three letters are enough to get `View: Set Themes and UI Filters` as your first choice. Hit enter and you'll get a list of all available themes. Use up/down arrow keys to navigate to the item you want or, if the list is too long, start typing the name of the theme to filter the list. Again select with enter.
 
 When in second level list, use `ESC` or `left arrow key` to go back to the first level.
 
@@ -172,7 +173,7 @@ Go to full screen (`ESC`) and adjust font zoom and text area width to your likin
 
 ## Whitespaces
 
-To keep your texts tidy and well formated, use `F8` to toggle visibility of whitespace characters - line breaks, tabs and redundant spaces (2 or more). Also handy when pasting text from other sources and source formatting is not exactly what you wanted.
+To keep your texts tidy and well formated, use `F8` to toggle visibility of whitespace characters - line breaks, tabs and redundant spaces (2 or more). Also handy when pasting text from other sources like web sites and source formatting is not exactly what you wanted.
 
 ## Typewriter scrolling
 
@@ -689,11 +690,11 @@ Alternatively you can type special character into the repository filter field to
 
 ## Text folding
 
-Folding is all about temporarily hiding parts of text in your document. Hidden text remains a part of the document i.e. it affects word count but it is neatly packed and out of your sight.
+Folding is all about temporarily hiding parts of text in your document. Hidden text remains part of the document i.e. it affects word count but it is neatly packed and out of your sight.
 
-There are three kinds of folding in wm3: Headers folding, Collapsed ranges and Segment focus.
+There are three kinds of folding in WM3: Header folding, Collapsed ranges and Segment focus.
 
-### Folding headers 
+### Header folding
 
 Markdown headers (paragraphs that start with #, ## ...) can be folded by clicking little arrow that appears next to them. That way you can hide the content of the whole section and only keep the header/title visible. Great for outlining and document structuring.
 
@@ -702,8 +703,6 @@ To fold or unfold header under the cursor use `Toggle Fold/Unfold Heading` from 
 You can also fold or unfold all headers in the document at once using `Toggle Fold/Unfold All Headings` or just by `Ctrl+9`.
 
 Folded headers are persistent i.e. saved as document meta data.
-
-> There is a theme `wm-outlining` that shows header levels in different colors so you can easily spot them out. To enable it, open Command palette and find the theme in themes sublist.
 
 
 ### Collapsed ranges
@@ -852,3 +851,6 @@ Since WM3 is a complete rewrite, donations that were made for WM2 in the past wo
 
 ## Resources
 [empty]
+
+
+❤️
