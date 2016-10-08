@@ -2,6 +2,8 @@
 
 ## Version 3.0.1 (no ETA)
 
+- `Added:` Smart characters - auto close brackets and quotes
+
 - `Added:` Optionally highlight active paragraph - `Toggle Highlight Active Paragraph` in command palette
 
 - `Added:` Add misspelled word to the custom dictionary
