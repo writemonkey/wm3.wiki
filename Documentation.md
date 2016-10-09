@@ -4,7 +4,6 @@
 *This document is work in progress. Things may change!*
 *Last updated: October 2016 (for WM 3.0.1 Beta 2 - Curious George)*
 
-
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png)
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-2.png)
 
@@ -507,7 +506,9 @@ To make a selection italic you can always press `Ctrl+I` but you can also simply
 
 Pairs marked as *very smart* will expand automatically after the first character is typed even without selection.
 
-> Disable smart characters in settings file - `enable_smart_characters` setting.
+Disable or reconfigure smart characters in settings file - `smart_characters` setting. To disable, give it an empty string:
+
+	"smart_characters": ""
 
 
 ## Multiple cursors and selections
