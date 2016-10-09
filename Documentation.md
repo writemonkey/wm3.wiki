@@ -7,7 +7,6 @@
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png)
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-2.png)
 
-
 ## Why Writemonkey 3
 
 Writemonkey 3 is a new incarnation of the original Windows only application that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first text editor for writers with full markdown support. It was also among first distraction free editors out there. Writemonkey 2 will still be available for download, but won't be developed any further.
@@ -50,7 +49,7 @@ for latest features, improvements and fixes.
 
 ## Setup / installation (for wm Beta 2)
 
-Currently (v 3.0.1. / October 2016) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run wm3:
+Currently (v 3.0.1. / October 2016) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/nw.app` file
@@ -130,12 +129,12 @@ There are two additional non-standard syntax rules you can use in WM3:
 
 To comment out whole paragraph, prepend it with two forward slashes. For parts within paragraphs (inline comments), surround part of text with two slashes at both ends. You can also use `Ctrl+R` shortcut to toggle comment on / off (paragraph or selection).
 
-**Meta data** - wm3 also supports document meta data, part of multimarkdown standard (See Document meta data).
+**Meta data** - WM3 also supports document meta data, part of multimarkdown standard (See Document meta data).
 
 
 ## Command palette
 
-Command palette is substitution for classic drop down menus that wm3 lacks. It contains all commands and can be used with keyboard or mouse.
+Command palette is substitution for classic drop down menus that WM3 lacks. It contains all commands and can be used with keyboard or mouse.
 
 **Open Command palette with `Ctrl+Shift+P` / `Ctrl+Space` on Windows and Linux or `Cmd+Shift+P` / `Ctrl+Space` on Mac.**
 
@@ -147,7 +146,7 @@ When in second level list, use `ESC` or `left arrow key` to go back to the first
 
 After you select a command, the palette sometimes closes automatically but sometimes it stays opened. That depends on the context of the command - when choosing themes, for example, the palette stays opened so you can test multiple themes without reopening it.
 
-> Many Command palette items are also tied to keyboard shortcuts, so if you remember what the key combo is, you don't need to use it at all. Some commands don't have keyboard shortcuts - in that case Command palette is the only way to go. In any case, you'll be using Command palette a lot in wm3!
+> Many Command palette items are also tied to keyboard shortcuts, so if you remember what the key combo is, you don't need to use it at all. Some commands don't have keyboard shortcuts - in that case Command palette is the only way to go. In any case, you'll be using Command palette a lot in WM3!
 
 
 ## Font size and text area width
@@ -232,7 +231,7 @@ Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is
 
 To change default theme, open Command palette and select `Set Themes and UI filters` command. The list of available themes pops up.
 
-Basic knowledge of style sheet language (CSS) is needed to edit existing or create new wm3 themes. See <http://www.w3schools.com/css/> for some info on that.
+Basic knowledge of style sheet language (CSS) is needed to edit existing or create new WM3 themes. See <http://www.w3schools.com/css/> for some info on that.
 
 **Quick example:**
 
@@ -407,6 +406,7 @@ Mouse related:
 - `Ctrl + left / right` - Jump word left, right
 - `Ctrl + Shift + left / right` - Moving around and selecting
 - `Ctrl + K,C` - Scroll to selection / cursor
+- `F4` - Jump to the position of last change
 - `Alt + Left/Right` - Jump to start / end line
 
 ### Selecting with mouse
@@ -419,8 +419,8 @@ Mouse related:
 
 ### Folding
 
-- `Ctrl + 9` - Toggle fold/unfold all headings (markdown)
-- `Ctrl + 8` - Toggle fold/unfold current heading (markdown)
+- `Ctrl + 9` - Toggle fold / unfold all headings (markdown)
+- `Ctrl + 8` - Toggle fold / unfold current heading (markdown)
 - `F5` - Toggle collapse range (paragraph or selection)
 - `F6` - Toggle segment focus (paragraph or selection)
 
@@ -522,7 +522,7 @@ To get multiple cursors - do not select, but just click different parts of text 
 
 ## Repository
 
-Repository in wm3 is a mixture of old wm2 plain text repository and corkboard plugin. It is very versatile and can be used any way you want. There is no right or wrong way. Use it as a to-do list, for notes and comments, maybe for storing previous (backup) versions of main text or for storing parts that are not yet ready to go into the main document ...
+Repository in WM3 is a mixture of old wm2 plain text repository and corkboard plugin. It is very versatile and can be used any way you want. There is no right or wrong way. Use it as a to-do list, for notes and comments, maybe for storing previous (backup) versions of main text or for storing parts that are not yet ready to go into the main document ...
 
 Open repository by clicking right most edge of the application window, then select Repository by clicking little arrow at the top. Alternatively you can hit `F12` to toggle between all registered panes (repository is one of them).
 
@@ -729,8 +729,6 @@ Segment focus is great if you want to give full attention to a single snippet of
 
 Segment focus is not persistent i.e. documents always open with segment focus off even if it was on when document (or application) was closed. 
 
-
-
 ## Document meta data
 
 You can add meta data to every document. Meta data must be placed at the top of the document (literally the first line) and can span multiple lines. Wm recognizes those lines and syntax highlight them according to the current theme. Each meta data field must have the following structure:
@@ -758,7 +756,7 @@ This sets the due date for the document. (*Current status: due date is saved wit
 
 ## Search, replace
 
-Searching and replacing in wm3 is simple and straightforward. To get a list all available commands and their shortcuts, filter for `search` in Command palette.
+Searching and replacing in WM3 is simple and straightforward. To get a list all available commands and their shortcuts, filter for `search` in Command palette.
 
 All search matches are highlighted and their positions marked on the scrollbar. To hide them just start another search and hit escape.
 
@@ -796,7 +794,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 
 - Download additional dictionaries pack via <http://writemonkey.com/wm3/wm3-dictionaries-pack.zip> and unzip the file.
 - Find the files for your language. You need 2 files for each language - `.dic` and `.aff`. For German language for example, you'll need both `de_DE.dic` and `de_DE.aff` files.
-- Put those files into `lang` directory that resides in the main wm3 folder.
+- Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
 > **FOR VERSION 3.01** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
@@ -804,7 +802,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 
 ## Sounds
 
-There are 2 kind of sounds in wm3 - white noise sounds and typing sounds (as a plugin). 
+There are 2 kind of sounds in WM3 - white noise sounds and typing sounds (as a plugin). 
 
 To play white noise sound, open Command palette and select `Start/Stop White noise Loops`. You'll get the list of available sounds. Select one to start it. Choose `Stop all sounds` to disable.
 
@@ -815,7 +813,7 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 ## Plugins
 
-Wm3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
+WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
 There is no plugin API documentation at this point (October 2016).
 
