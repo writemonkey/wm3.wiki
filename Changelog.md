@@ -2,7 +2,7 @@
 
 ## Version 3.0.1 (October 2016)
 
-- `Added:` Jump to the position of last change command (`F4`)
+- `Added:` Jump to the position of last change command - `F4`
 
 - `Added:` Smart characters - auto close brackets and quotes
 
