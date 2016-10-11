@@ -40,7 +40,7 @@
 
 - `Fixed:` Document list failed to show in some cases
 
-- `Added:` Click markdown image link (`![](link)`) to preview image
+- `Added:` Hover markdown image link (`![](link)`) to preview image
 
 - `Added:` Set stats to show on info bar - `settings file / infobar_show_stats`. Choose between characters with spaces, characters without spaces, words, paragraphs, pages, reading time
 
