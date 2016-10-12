@@ -151,7 +151,7 @@ After you select a command, the palette sometimes closes automatically but somet
 
 ## Font size and text area width
 
-Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with 3 bundled fonts - *Liberation Mono*, *Vera Mono*, *Hack* and Courier Prime. These are all mono space fonts, similar but with subtle differences, especially suitable for screens. Of course you can use other installed or web fonts, you just need to adjust theme file(s) in themes folder. (See Themes section)
+Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with some bundled fonts - Liberation Mono, Vera Mono, Hack Mono and Courier Prime. These are all mono space fonts, similar but with subtle differences and especially suitable for screens. Of course you can use other installed or web fonts, you just need to adjust theme file in themes folder. (See Themes section)
 
 Font zoom and text area width can be adjusted when wm is running.
 
@@ -254,6 +254,14 @@ $wm-editor {
 ```
 
 Provide new color values for `background-color` property in `$wm-ui-general` selector and for `color` property in `$wm-editor` selector. Save theme and reload it via Command palette.
+
+To change theme font find:
+
+	:root {
+	--editor-font: 'Courier Prime';
+	...
+
+at the beginning of the theme file and provide some other font family name. You can use any font installed on your computer or those provided with WM3.
 
 > WM3 beta2 (October 2016) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Beige, Old typewriter, Blackboard and Industrial black. WM3 beta2 also supports background images.
 
