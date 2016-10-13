@@ -65,7 +65,6 @@ To upgrade from previous version (like from Beta 1 to Beta 2) replace all Writem
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files. Be careful with that!
 
-
 ### Storage
 
 Your documents are stored in single database file in the default local application data directory.
@@ -151,7 +150,7 @@ After you select a command, the palette sometimes closes automatically but somet
 
 ## Font size and text area width
 
-Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with some bundled fonts - Liberation Mono, Vera Mono, Hack Mono and Courier Prime. These are all mono space fonts, similar but with subtle differences and especially suitable for screens. Of course you can use other installed or web fonts, you just need to adjust theme file in themes folder. (See Themes section)
+Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with some bundled fonts - Liberation Mono, Vera Mono, Hack Mono, Luxi Mono and Courier Prime. These are all mono space fonts, similar but with subtle differences and especially suitable for screens. Of course you can use other installed or web fonts, you just need to adjust theme file in themes folder. (See Themes section)
 
 Font zoom and text area width can be adjusted when wm is running.
 
@@ -176,7 +175,7 @@ Go to full screen (`ESC`) and adjust font zoom and text area width to your likin
 
 ## Whitespaces
 
-To keep your texts tidy and well formated, use `F8` to toggle visibility of whitespace characters - line breaks, tabs and redundant spaces (2 or more). Also handy when pasting text from other sources like web sites and source formatting is not exactly what you wanted.
+To keep your texts tidy and well formated, use `F8` to toggle visibility of whitespace characters - line breaks, tabs and redundant spaces (2 or more). Also handy when pasting text from other sources like web sites and formatting is not exactly what you wanted.
 
 ## Typewriter scrolling
 
@@ -258,12 +257,21 @@ Provide new color values for `background-color` property in `$wm-ui-general` sel
 To change theme font find:
 
 	:root {
-	--editor-font: 'Courier Prime';
+		--editor-font: 'Courier Prime';
 	...
 
 at the beginning of the theme file and provide some other font family name. You can use any font installed on your computer or those provided with WM3.
 
-> WM3 beta2 (October 2016) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Beige, Old typewriter, Blackboard and Industrial black. WM3 beta2 also supports background images.
+To change line spacing find:
+
+	$wm-editor {
+		line-height: 1.8em;
+		...
+		
+and set the value to anything you like - `2em` means double spaced for example.
+
+
+> WM3 beta2 (October 2016) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Beige, Old typewriter, Stars and Industrial black. WM3 beta2 also supports background images.
 
 ### Filters
 
