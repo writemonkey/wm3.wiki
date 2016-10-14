@@ -254,7 +254,7 @@ $wm-editor {
 
 Provide new color values for `background-color` property in `$wm-ui-general` selector and for `color` property in `$wm-editor` selector. Save theme and reload it via Command palette.
 
-To change theme font find:
+**To change font find:**
 
 	:root {
 		--editor-font: 'Courier Prime';
@@ -262,7 +262,7 @@ To change theme font find:
 
 at the beginning of the theme file and provide some other font family name. You can use any font installed on your computer or those provided with WM3.
 
-To change line spacing find:
+**To change line spacing find:**
 
 	$wm-editor {
 		line-height: 1.8em;
@@ -270,6 +270,13 @@ To change line spacing find:
 		
 and set the value to anything you like - `2em` means double spaced for example.
 
+**To change background image find:**
+
+	$wm-ui-general {
+		background-image: url(themes/space.jpg);
+		...
+
+and point to the image file you saved in themes folder. Use hi-res images for best results.
 
 > WM3 beta2 (October 2016) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Beige, Old typewriter, Stars and Industrial black. WM3 beta2 also supports background images.
 
@@ -858,7 +865,6 @@ This plugin brings you typewriter sounds as already seen in WM2.
 
 To enable sound scheme, open Command palette and select `Enable/Disable Typing Sounds`. Then select the scheme from the list. Disable with `Disable Typing Sounds`.
 
-
 ## License
 
 Writemonkey 3 is a freemium software. That means that it is free to download and use on as many machines as needed. There are, though, some goodies, namely plugins, that are only available to donors. Donors are those who supported the project (via PayPal) with any amount, excluding infinitesimal amounts as 0,001 EUR and such. Your donation goes straight to the sole developer that keeps this project alive. Thanks!
@@ -869,4 +875,4 @@ To donate, find PayPal link on <writemonkey.com> or open Command palette and sea
 
 Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (October 2016).
 
-❤️
+💓🐒
