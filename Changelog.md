@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.1 (October 2016)
+## Version 3.0.1 Beta 2 (October 2016)
 
 - `Added:` Jump to the position of last change command - `F4`
 
