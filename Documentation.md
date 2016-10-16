@@ -4,8 +4,10 @@
 *This document is work in progress. Things may change!*
 *Last updated: October 2016 (for WM 3.0.1 Beta 2 - Curious George)*
 
-![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png)
-![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-2.png)
+![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png?raw=true)
+
+![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-2.png?raw=true)
+
 
 ## Why Writemonkey 3
 
@@ -13,7 +15,16 @@ Writemonkey 3 is a new incarnation of the original Windows only application that
 
 WM3 is available for all three major OS platforms - Windows, OSX and Linux and this is something that couldn't be done with the old code base. Also, hi-res displays are becoming main stream an WM2, without unreasonable makeover, just isn't ready for that.
 
-Although different WM3 still serves the same purpose - *no-nonsense, no-hassle, plain text only, minimal interface, distraction free and markdown enabled* text editor for writers. Although it has some more advanced organizational and publishing capabilities it's primary function is to provide simple, engaging, hopefully even lovable writing environment.
+Although different WM3 still serves the same purpose. It is:
+
+- no-nonsense,
+- plain text only,
+- minimal interface,
+- distraction free,
+- keyboard friendly and
+- markdown enabled
+
+text editor for writers. Although it has some organizational and publishing capabilities it's primary function is to provide simple, engaging, hopefully even lovable writing environment.
 
 ## Current state & road map
 
@@ -150,7 +161,7 @@ After you select a command, the palette sometimes closes automatically but somet
 
 ## Font size and text area width
 
-Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with some bundled fonts - Liberation Mono, Vera Mono, Hack Mono, Luxi Mono and Courier Prime. These are all mono space fonts, similar but with subtle differences and especially suitable for screens. Of course you can use other installed or web fonts, you just need to adjust theme file in themes folder. (See Themes section)
+Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with some bundled fonts - Liberation Mono, Vera Mono, Hack Mono and Courier Prime. These are all mono space fonts, similar but with subtle differences and especially suitable for screens. Of course you can use other installed or web fonts, you just need to adjust theme file in themes folder. (See Themes section)
 
 Font zoom and text area width can be adjusted when wm is running.
 
@@ -234,25 +245,15 @@ Basic knowledge of style sheet language (CSS) is needed to edit existing or crea
 
 **Quick example:**
 
-You want to change background and text color in default theme. Open `wm-default.css` file in any text editor and find `$wm-ui-general` and `$wm-editor` definitions.
+You want to change background and text color in default theme. Open `wm-default.css` file in any text editor and find:
 
-```css
-$wm-ui-general {
-	background-color: #e7e7e7;
-	font-family: Arial, sans-serif;
-}
 
-$wm-editor {
-	font-family: 'Hack Mono Regular';
-	font-size: 16px;
-	line-height: 1.8em;
-	height: 100%;
-	background: transparent; 
-	color: #5f5f5f;
-}
-```
+	:root {
+	  --main-background-color: #000000;
+	  --main-text-color: #C0C0C0;
+	  ...
 
-Provide new color values for `background-color` property in `$wm-ui-general` selector and for `color` property in `$wm-editor` selector. Save theme and reload it via Command palette.
+Provide new color values. Save theme and reload it via Command palette.
 
 **To change font find:**
 
