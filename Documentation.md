@@ -63,7 +63,7 @@ for latest features, improvements and fixes.
 Currently (v 3.0.1. / October 2016) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
-- on OSX run `writemonkey3/nw.app` file
+- on OSX run `writemonkey3/nwjs.app` file
 - on Linux run `writemonkey3/nw` file
 
 > Icon files are included with installation but you must (on Windows) create a shortcut to `nw.exe` and then assign the included `.ico` file to it.
