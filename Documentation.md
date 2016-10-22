@@ -91,7 +91,7 @@ There are 2 additional files at the same location:
 - `writemonkey3_sheets_repository` file containing repository data (database file)
 - `writemonkey3_custom_dictionary` file containing custom dictionary (plain text file)
 
-You can optionally change storage location. Open settings file (see: Settings file chapter below), search for `data_directory` setting and provide absolute path to the desired folder. This can be, for example, used for storing data into **Dropbox** folder to automatically sync documents between multiple computers with WM3 installed. Dropbox uses "Delta Encoding technology" for syncing files, so only changes are sent via network, so this trick can be used even with large database files containing millions of words.
+You can optionally change storage location. Open settings file (see: Settings file chapter below), search for `data_directory` setting and provide absolute path (even on Windows systems, use forward slashes `/` in paths, not `\`!) to the desired folder. This can be, for example, used for storing data into **Dropbox** folder to automatically sync documents between multiple computers with WM3 installed. Dropbox uses "Delta Encoding technology" for syncing files, so only changes are sent via network, so this trick can be used even with large database files containing millions of words.
 
 > Database maintains itself, but you can also compact database files manually via `Command palette / Application: Database: Compact` (The database file may grow big, especially if you are working on very large documents.)
 
