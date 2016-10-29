@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-Version 3.0.2 Beta 3 (TBA)
+## Version 3.0.2 Beta 3 (TBA)
 
 - `Added:` New plugin - English synonym finder / Thesaurus service provided by <words.bighugelabs.com>
 
