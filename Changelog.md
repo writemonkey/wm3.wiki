@@ -1,5 +1,19 @@
 # WM3 Changelog
 
+Version 3.0.2 Beta 3 (TBA)
+
+- `Added:` New plugin - English synonym finder / Thesaurus service provided by <words.bighugelabs.com>
+
+- `Fixed:` Typing sounds (Click Clack plugin) didn't work on Linux machines
+
+- `Fixed / Changed:` With `Show white spaces` option on, spaces at the beginning of the paragraph are now also highlighted
+
+- `Improved:` Shortcut for command palette (`Ctrl+Enter, Ctrl+Shift+P`) now toggles it on / off
+
+- `Fixed:` Go to next bookmark (`F2`) broke wm if there were no bookmarks in the document
+
+- `Added:` Continue list after enter for tasks (- [ ] to do)
+
 ## Version 3.0.1 Beta 2 (October 2016)
 
 - `Added:` Jump to the position of last change command - `F4`
