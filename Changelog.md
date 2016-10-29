@@ -2,7 +2,7 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
-- `Added:` New plugin - English synonym finder / Thesaurus service provided by <words.bighugelabs.com>
+- `Added:` New plugin - English synonym finder / Thesaurus service provided by *words.bighugelabs.com*
 
 - `Fixed:` Typing sounds (Click Clack plugin) didn't work on Linux machines
 
