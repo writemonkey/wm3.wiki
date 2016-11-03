@@ -2,7 +2,7 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
-- `Added:` Css files suport for plugins
+- `Added:` CSS files suport for plugins
 
 - `Added:` Internal check if plugin version is compatible with installed wm version
 
