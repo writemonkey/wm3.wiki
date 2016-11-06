@@ -2,7 +2,9 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
-- `Added:` CSS files suport for plugins
+- `Fixed:` Smart list functionality was to smart with cursor at the beginning of the line
+
+- `Added:` CSS files support for plugins
 
 - `Added:` Internal check if plugin version is compatible with installed wm version
 
