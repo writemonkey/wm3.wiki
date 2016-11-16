@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+- `Added:` Configurable auto save functionality (default is every 5 minutes)
+
 - `Fixed:` Smart list functionality was to smart with cursor at the beginning of the line
 
 - `Added:` CSS files support for plugins
