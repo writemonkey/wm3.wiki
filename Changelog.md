@@ -2,6 +2,9 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+
+- `Changed:` `Ctrl/Cmd + mouse wheel` = change font size, `Alt + mouse wheel` = change text column width and not the other way around as before
+
 - `Improved:` Document list pane is now resizable
 
 - `Added:` Configurable auto save functionality (default is every 5 minutes)
