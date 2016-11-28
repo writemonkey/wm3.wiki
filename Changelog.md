@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+- `Improved:` Jump list now mirrors current cursor position - nearest item on the list is highlighted
+
 - `Added:` Productivity booster: optionally enable visual inactivity signal when a writing session is in progress. Also set inactivity grace period
 
 - `Changed:` `Ctrl/Cmd + mouse wheel` = change font size, `Alt + mouse wheel` = change text column width and not the other way around as before
