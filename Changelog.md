@@ -2,6 +2,9 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+
+- `Fixed:` Default text zoom didn't persist after wm restart
+
 - `Improved:` Jump list now mirrors current cursor position - nearest item on the list is highlighted
 
 - `Added:` Productivity booster: optionally enable visual inactivity signal when a writing session is in progress. Also set inactivity grace period
