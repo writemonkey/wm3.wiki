@@ -3,6 +3,8 @@
 ## Version 3.0.2 Beta 3 (TBA)
 
 
+- `Changed:` New simplified icon
+
 - `Fixed:` Lock Current Zoom didn't work as intended after restart
 
 - `Improved:` Jump list now mirrors current cursor position - nearest heading on the list is highlighted
