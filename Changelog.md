@@ -5,7 +5,7 @@
 
 - `Fixed:` Lock Current Zoom didn't work as intended after restart
 
-- `Improved:` Jump list now mirrors current cursor position - nearest item on the list is highlighted
+- `Improved:` Jump list now mirrors current cursor position - nearest heading on the list is highlighted
 
 - `Added:` Productivity booster: optionally enable visual inactivity signal when a writing session is in progress. Also set inactivity grace period
 
