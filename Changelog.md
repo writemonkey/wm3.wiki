@@ -2,6 +2,7 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+- `Added:` Drag text files to repository
 
 - `Changed:` New simplified icon
 
