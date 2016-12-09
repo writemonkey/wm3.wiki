@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+- `Added:` Basic support for text files
+
 - `Added:` Drag text files to repository
 
 - `Changed:` New simplified icon
