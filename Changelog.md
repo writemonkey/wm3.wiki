@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+- `Added:` Optionally show compact document list
+
 - `Added:` Basic support for text files
 
 - `Added:` Drag text files to repository
