@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (TBA)
 
+- `Added:` Pomodoro timer plugin
+
 - `Added:` Keyboard shortcuts for adjusting text area width (`Ctrl/Cmd+4, Ctrl/Cmd+5`)
 
 - `Added:` Optionally show compact document list
