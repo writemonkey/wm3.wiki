@@ -1,6 +1,8 @@
 # WM3 Changelog
 
-## Version 3.0.2 Beta 3 (TBA)
+## Version 3.0.2 Beta 3 (to be released in January 2017)
+
+- `Added:` Keep document history and show available restore points in command palette
 
 - `Added:` Pomodoro timer plugin
 
