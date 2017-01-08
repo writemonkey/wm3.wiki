@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (to be released in January 2017)
 
+- `Added:` Automatically fade out ui elements (open panes, info bar) when writing and then fade in after X seconds of inactivity
+
 - `Added:` Mark document as favourite
 
 - `Added:` Keep document history and show available restore points in command palette
