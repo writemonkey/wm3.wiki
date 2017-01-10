@@ -2,7 +2,7 @@
 
 ## Version 3.0.2 Beta 3 (to be released in January 2017)
 
-- `Added:` Fade Inactive Paragraphs to a predefined value
+- `Added:` Fade Inactive Paragraphs to a predefined value `Ctrl/Cmd+F6`
 
 - `Added:` Automatically fade out ui elements (open panes, info bar) when writing and then fade in after X seconds of inactivity
 
