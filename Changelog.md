@@ -2,7 +2,7 @@
 
 ## Version 3.0.2 Beta 3 (to be released in January 2017)
 
-- `Added (experimental):` Highlight current sentence (sentence under the cursor) 
+- `Added:` Live sentence highlighting 
 
 - `Added:` Fade Inactive Paragraphs to a predefined value `Ctrl/Cmd+F6`
 
