@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (to be released in January 2017)
 
+- `Added:` Support for text to speech readers
+
 - `Added:` Live sentence highlighting 
 
 - `Added:` Fade Inactive Paragraphs to a predefined value `Ctrl/Cmd+F6`
