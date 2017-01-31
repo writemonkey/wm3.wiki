@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.2 Beta 3 (to be released in January 2017)
+## Version 3.0.2 Beta 3 (to be released in February 2017)
 
 - `Added:` Live sentence highlighting 
 
