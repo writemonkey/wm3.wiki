@@ -42,7 +42,7 @@
 
 - `Added:` Internal check if plugin version is compatible with installed wm version
 
-- `Added:` New plugin - English synonym finder / Thesaurus service provided by *words.bighugelabs.com*
+- `Added:` New plugin - Wordnik (thesaurus) / service provided by *wordnik.com*
 
 - `Fixed:` Typing sounds (Click Clack plugin) didn't work on Linux machines
 
