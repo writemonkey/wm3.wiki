@@ -48,7 +48,7 @@
 
 - `Fixed / Changed:` With `Show white spaces` option on, spaces at the beginning of the paragraph are now also highlighted
 
-- `Improved:` Shortcut for command palette (`Ctrl+Enter, Ctrl+Shift+P`) now toggles it on / off
+- `Improved:` Shortcut for command palette (`Ctrl+Space, Ctrl+Shift+P`) now toggles it on / off
 
 - `Fixed:` Go to next bookmark (`F2`) broke wm if there were no bookmarks in the document
 
