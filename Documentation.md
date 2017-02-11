@@ -1,9 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: February 2017 (for WM 3.0.2 Beta 3 - Grape Ape)*
-
-![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3icon.png?raw=true)
+*Last updated: February 2017 (for WM 3.0.3 Beta - Grape Ape)*
 
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png?raw=true)
 
@@ -36,6 +34,7 @@ Some more or less important modules are missing at the moment (February 2017):
 - A project management of some kind
 - Export & convert module
 - Some kind of cloud synchronization mechanism
+- Proper installation mechanism
 
 All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
@@ -59,7 +58,7 @@ for latest features, improvements and fixes.
 
 ## Setup / installation (for wm Beta 3)
 
-Currently (v 3.0.2. / February 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run WM3:
+Currently (v 3.0.3. / February 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/nwjs.app` file
@@ -106,7 +105,7 @@ You can optionally change storage location. Open settings file (see: Settings fi
 
 ## Working with text files
 
-Writemonkey 3.0.2 (February 2017) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.0.3 (February 2017) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -869,7 +868,7 @@ You can mark your document with any number of tags that can later be used to fil
 
 Use goal name to set the word count limit for that document. If this item is included, the progress bar becomes visible under the info bar.
 
-	due: Jul 20 2016
+	due: Jul 20 2017
 
 This sets the due date for the document. (*Current status: due date is saved with your document, but it is not yet used anywhere at the moment.*)
 
@@ -917,7 +916,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.01** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.0.3** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -1017,5 +1016,6 @@ To donate, find PayPal link on <writemonkey.com> or open Command palette and sea
 > **WM3 is not open source**, as mistakenly stated many times, but anyone can add to wm by developing 3rd party plugins.
 
 Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (February 2017).
+
 
 💓🐒
