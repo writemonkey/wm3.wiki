@@ -1,8 +1,9 @@
-
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: October 2016 (for WM 3.0.1 Beta 2 - Curious George)*
+*Last updated: February 2017 (for WM 3.0.2 Beta 3 - Grape Ape)*
+
+![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3icon.png?raw=true)
 
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png?raw=true)
 
@@ -17,7 +18,7 @@ WM3 is available for all three major OS platforms - Windows, OSX and Linux and t
 
 Although different WM3 still serves the same purpose. It is:
 
-- no-nonsense,
+- simple yet powerful,
 - plain text only,
 - minimal interface,
 - distraction free,
@@ -30,17 +31,15 @@ text editor for writers. Although it has some organizational and publishing capa
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (October 2016):
+Some more or less important modules are missing at the moment (February 2017):
 
-- File system support (database support only at this time!)
-- Backup / History module
 - A project management of some kind
 - Export & convert module
 - Some kind of cloud synchronization mechanism
 
 All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
-**Major goals for tests in October 2016:**
+**Major goals for tests in February 2017:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -58,9 +57,9 @@ Also see:
 for latest features, improvements and fixes. 
 
 
-## Setup / installation (for wm Beta 2)
+## Setup / installation (for wm Beta 3)
 
-Currently (v 3.0.1. / October 2016) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run WM3:
+Currently (v 3.0.2. / February 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/nwjs.app` file
@@ -70,13 +69,22 @@ Currently (v 3.0.1. / October 2016) there is no special installation procedure a
 
 > Final release will feature proper installer for each platform.
 
-### Upgrade from previous version (for wm Beta 2)
+### Installation on Apple OSX Sierra 
+(February 2017, beta3)
 
-To upgrade from previous version (like from Beta 1 to Beta 2) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+Since wm3 beta still lacks proper installer, setup on OSX Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running.
+
+To deal with this problem, do not unzip `Writemonkey3-OSX-beta3-feb2017` file via OSX Finder. Instead use 3rd party program (like Forklift for example) and unzip Writemonkey3 folder with it. Also do not unzip to `download` folder, use some other location. Writemonkey should run now.
+
+If that doesn't do the trick, download and unzip the file on some other computer, put unzipped files on an USB stick and transfer them to your Sierra machine that way.
+
+### Upgrade from previous version (for wm Beta 3)
+
+To upgrade from previous version (like from Beta 2 to Beta 3) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files. Be careful with that!
 
-### Storage
+## Storage
 
 Your documents are stored in single database file in the default local application data directory.
 
@@ -86,14 +94,63 @@ Your documents are stored in single database file in the default local applicati
 
 > Use `Open Folder with Database file` from Command palette to open folder containing database files.
 
-There are 2 additional files at the same location:
+There are 3 additional files at the same location:
 
 - `writemonkey3_sheets_repository` file containing repository data (database file)
+- `writemonkey3_sheets_history` file contains history (restore points) data (database file)
 - `writemonkey3_custom_dictionary` file containing custom dictionary (plain text file)
 
 You can optionally change storage location. Open settings file (see: Settings file chapter below), search for `data_directory` setting and provide absolute path (even on Windows systems, use forward slashes `/` in paths, not `\`!) to the desired folder. This can be, for example, used for storing data into **Dropbox** folder to automatically sync documents between multiple computers with WM3 installed. Dropbox uses "Delta Encoding technology" for syncing files, so only changes are sent via network, so this trick can be used even with large database files containing millions of words.
 
 > Database maintains itself, but you can also compact database files manually via `Command palette / Application: Database: Compact` (The database file may grow big, especially if you are working on very large documents.)
+
+## Working with text files
+
+Writemonkey 3.0.2 (February 2017) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+
+### Bind existing document to a text file
+
+Right click existing document name in document pane and select `Bind to file` from a context menu. You'll be presented with a regular Save As dialog, where you can choose a target directory and a file name. (WM will suggest the file name based on current document name, but you can change it to anything you want.)
+
+Alternatively, you can select `Document: Bind to File` from a command palette.
+
+Writemonkey will create a new file and keep it's content in sync with a database document. If you later open that file with some other text editor and change it's content, Writemonkey will show an alert and ask you which version of the text you want to keep.
+
+Documents with a file bound to them are marked with a link icon in front of the document name.
+
+Choose `Unbind file` from a context menu if you want to unlink the file from a document. Note that unlinked file won't be deleted from a disk, but it's content will no longer be in sync with a wm document.
+
+### Open existing text file in Writemonkey
+
+When you have an existing text file and you want to open it with Writemonkey, you can:
+
+- Drag the text file into Writemonkey text area (not the document list). New document will be created and dragged file will be bound to it. Or ...
+- right click existing document on a document list and select `Open file`. You'll be presented with a regular `Open file` dialog. Navigate to a folder and select a file. Or ...
+- select `Document: Open file` from a Command palette.
+
+> Text files can also be dragged into repository. New item with file's text is created but there is no link between the file and repository item.
+
+### File related settings
+
+`settings_main.json` file contains the following file related options:
+
+- **files_default_extension** - select a default extension for newly created text files. Default is `txt`, but you can change that to `md`, `mdown` or anything you like.
+- **files_force_CRLF_line_breaks_on_windows** - if this is set to true and the OS is Windows, files will be saved with Windows line breaks i.e. `CR + LF` and will show correctly in Windows Notepad. This is not recommended though, as all modern text editors on Windows support CR only (Unix) line breaks. If you don't need Notepad (and you shouldn't), leave this option set to false.
+- **files_allow_drop_types** - contains a list of file types that can be dropped into Writemonkey. By default `.txt` and `.md` files are valid.
+
+> **IMPORTANT:** Writemonkey can currently only handle **UTF-8** files. If you happen to have files saved with some other encoding, you are out of luck. Note that nowadays all text files should use UTF-8 encoding as this is the standard & best choice.
+
+
+
+
+## Auto save & document history
+
+Auto save function is on by default and set to fire every 5 minutes. Change that in settings file (`auto_save_interval` property). Set it to 0 to disable auto save functionality. Auto save fires only if document has been changed since the last save.
+
+Writemonkey can keep complete history of your documents (on by default). To see restore points for a given document, open it, then select `Document: Show Restore Points (Saved History)`. You'll be presented with all available restore points for that document.
+
+> Document history is stored in `writemonkey3_sheets_history` file. See *Storage* section for more info on that.
+
 
 ## Settings file
 
@@ -146,7 +203,7 @@ To comment out whole paragraph, prepend it with two forward slashes. For parts w
 
 Command palette is substitution for classic drop down menus that WM3 lacks. It contains all commands and can be used with keyboard or mouse.
 
-**Open Command palette with `Ctrl+Shift+P` / `Ctrl+Space` on Windows and Linux or `Cmd+Shift+P` / `Ctrl+Space` on Mac.**
+**Open / Close Command palette with `Ctrl+Shift+P` / `Ctrl+Space` on Windows and Linux or `Cmd+Shift+P` / `Ctrl+Space` on Mac.**
 
 With mouse you can open it by right clicking the top most edge of application window.
 
@@ -166,7 +223,7 @@ Fonts and font sizes are defined in a css files for each theme separately. WM3 c
 Font zoom and text area width can be adjusted when wm is running.
 
 - To set font zoom factor: Hold `Alt + scroll wheel` or use `Ctrl+6` / `Ctrl+7`
-- To set text area width: Hold `Ctrl + scroll wheel`
+- To set text area width: Hold `Ctrl + scroll wheel` or use `Ctrl+4` / `Ctrl+5`
 
 You can also hold both, `Alt` and `Ctrl` to adjust both settings at the same time.
 
@@ -183,6 +240,30 @@ Go to full screen (`ESC`) and adjust font zoom and text area width to your likin
 ## Distraction free mode
 
 `Shift+ESC` toggles between window mode and distraction free mode. In distraction free mode wm goes full screen, all panes are hidden and the font size and text area width are set to their default (predefined) values. Hit `Shift+ESC` again to exit distraction free mode - exit full screen, show panes and adjust font zoom and text area width accordingly.
+
+## Sentence/paragraph highlighting & inactive paragraphs fading
+
+Select `View: Focus: Toggle Fade Inactive Paragraphs` from Command palette or hit `Ctrl+F6` to fade all but current paragraph. Another goody for distraction free writing. To set how much inactive paragraphs are faded, open settings file and search for:
+
+	fade_inactive_paragraps_amount
+
+Select `View: Focus: Toggle Highlight Current Sentence` from Command palette or hit `Ctrl+F7` to highlight a sentence under the cursor. Nice feature to focus on a current sentence.
+
+You can customize the looks of the current sentence in a theme file, search for:
+
+~~~
+$wm-active-sentence {
+	...
+}
+~~~
+
+You can also highlight current paragraph if you prefer so. Use `View: Focus: Toggle Highlight Active Paragraph` from the Command palette. Customize active paragraph look in a theme file. Search for:
+
+~~~
+$wm-active-line {
+	...
+}
+~~~
 
 ## Whitespaces
 
@@ -213,14 +294,11 @@ You can set which count units to show in info bar in settings file. Find and mod
 
 > Having word count in info bar is mandatory! You can add other units, but don't remove words.
 
-Info bar can be either always visible or auto hidden when writing and only shown after N seconds of inactivity. Set this in settings file by adjusting:
 
-	"infobar_autohide": true/false,
-	"infobar_autohide_delay": 2000, (in milliseconds)
 
 ## Session indicators
 
-If you are already working on an existing document and you'd like to reset the word count for a new session, open Command palette and select `Start New Session`.
+If you are already working on an existing document and you'd like to reset the word count for a new session, open Command palette and select `Start New Session`. To stop the session, select `Stop New Session`.
 
 Following info will show at the top right corner of the wm window:
 
@@ -228,12 +306,13 @@ Following info will show at the top right corner of the wm window:
 - Simple timer to show you the duration of the session
 - Words-per-minute (WPM) indicator to show how productive day you have
 
-> Session indicators are document based - each document has it's own set of data, including timer. Maximum session time is 12 hours, after that timer and wpm won't be shown any more as wm will consider last session finished.
+> Session indicators are document based - each document has it's own set of data, including timer.
 
 If `goal` tag is set in meta data header, session count is also shown on the progress bar (bottom of the screen) as a proportion of the total count.
 
 > For now partial count can only be presented as words. You can't have chars or pages ...
 
+**Productivity booster:** you can optionally enable visual inactivity signal - session line (right-top corner) will start blinking if you stop writing for a certain period of time. This feature is off by default, enable it in settings file, properties: `session_inactivity_signal` and `session_inactivity_grace_seconds`.
 
 ## Themes & Filters
 
@@ -279,7 +358,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 beta2 (October 2016) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Beige, Old typewriter, Stars and Industrial black. WM3 beta2 also supports background images.
+> WM3 beta3 (February 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Beige, Old typewriter, Stars and Industrial black. WM3 beta3 also supports background images.
 
 ### Filters
 
@@ -318,13 +397,13 @@ When `Gotham.css` is chosen as a template, `Gotham.js` is automatically included
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (October 2016) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (February 2017) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
 ## Project & Document pane
 
 Toggle document/project pane by clicking left most edge of the window (the same goes for the right side module pane). Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
 
-At this point (October 2016) project pane only sports basic stuff as project management is not yet implemented in this beta release.
+At this point (February 2017) project pane only sports basic stuff as project management is not yet implemented in this beta release.
 
 Document pane features chronologically ordered document list with last modified documents at the top of the list. Each document tile shows:
 
@@ -334,6 +413,19 @@ Document pane features chronologically ordered document list with last modified 
 - Tags & colors (if provided in meta data)
 - Little progress bar (if meta data contain `goal` element)
 - Number of open tasks (if document contains unchecked to-do items)
+
+> If you prefer simplified / compact document list, right click any document on the list and enable `Show compact document list`.
+
+> It is possible to auto fade all visible panes (+ infobar) when you start writing and then show them again after X seconds of inactivity. Set this in settings file, search for:
+
+~~~
+ui_autofade_amount_panes
+ui_autofade_amount_infobar
+ui_autofadein_delay
+ui_autofadeout_actions_before_trigger
+ui_autofadeout_animation_time
+ui_autofadein_animation_time
+~~~
 
 
 ### Document filtering
@@ -393,7 +485,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (October 2016).
+> Keyboard shortcuts are not customizable at this point (February 2017).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
@@ -408,6 +500,8 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Ctrl + S` - Save Document
 - `F7` - Toggle spell checking on / off
 - `F8` - Toggle show whitespace characters on / off
+- `Ctrl + F6` - Toggle inactive paragraphs fading on / off
+- `Ctrl + F7` - Toggle active sentence highlighting on / off
 - `Ctrl+Shift+T` - Toggle typewriter scrolling on / off
 - `F12` - Show / Toggle / Hide right pane modules
 - `Ctrl + Q` - Quit / Close Writemonkey
@@ -418,11 +512,13 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Ctrl + Shift + E` - Trigger expandable snippet
 - `Ctrl + 6` - Decrease font zoom
 - `Ctrl + 7` - Increase font zoom
+- `Ctrl + 4` - Decrease text area width
+- `Ctrl + 5` - Increase text area width
 
 Mouse related:
 
-- `Alt + scroll wheel` - Set text zoom factor
-- `Ctrl + scroll wheel` - Set text area width
+- `Alt + scroll wheel` - Set text area width
+- `Ctrl + scroll wheel` - Set text zoom factor
 - `Ctrl + Alt + scroll wheel` - Zoom in / out
 
 ### Navigation
@@ -647,7 +743,7 @@ You can easily adapt it for other sources, just replace the first line with some
 var r = "https://en.wikipedia.org/w/index.php?search=";
 ```
 
-> There is no plugins API documentation at this point (October 2016) but it will be available later on)
+> There is no plugins API documentation at this point (February 2017) but it will be available later on)
 
 #### Expandable snippets
 
@@ -839,11 +935,11 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (October 2016).
+There is no plugin API documentation at this point (February 2017).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
-> WM2 plugins are not compatible with WM3!
+**WM2 plugins are not compatible with WM3!**
 
 ### Preview plugin
 
@@ -857,7 +953,7 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick:** Select a block of text in editor, then open preview's context menu and select `Update`. Only selected text will be shown in the preview. Useful if you only want to print / export a part of the document.
 
-> **Trick:** You can resize preview pane by clicking and dragging **topmost** left edge of the pane.
+> **Bug workaround:** (February 2017) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
 ### Click Clack plugin
@@ -866,14 +962,60 @@ This plugin brings you typewriter sounds as already seen in WM2.
 
 To enable sound scheme, open Command palette and select `Enable/Disable Typing Sounds`. Then select the scheme from the list. Disable with `Disable Typing Sounds`.
 
+### Wordnik plugin
+
+Wordnik plugin (if installed) lives in the module pane on the right side of the wm window. It shows:
+
+- Related words (synonyms, antonyms, reverse dictionary entries ...)
+- Definitions
+- Sample photos
+
+for the currently selected text or (if nothing is selected) for the word under the cursor.
+
+To lookup a word, select a word or a phrase, then hit `Ctrl+Alt+T` (`Command+Alt+T` on Mac). If you prefer mouse, click reload icon at the bottom of the plugin pane.
+
+> Wordnik plugin uses great and free APIs from <wordnik.com>. To use the plugin, your computer must be connected to the internet.
+
+Some tips & tricks:
+
+- Click a word in Wordnik plugin pane to substitute currently selected word.
+- Hold Control key and click a word in Wordnik plugin pane to lookup that word.
+- Hold Shift key and click a word to open Wikipedia entry for that word.
+- Click little camera icon at the top to get sample pictures for a word. Click right or left of the picture to get next / previous picture. Shift + click picture to open Google images search page for the given word. Click camera icon again to hide picture section.
+- Click right or left at the top of the Wordnik pane to toggle available definitions for a word. Words in definition section are clickable too, so you can easily make a lookup for a given word.
+- `package.json` file contains some general plugin options. Explore.
+
+### Pomodoro timer plugin
+
+The Pomodoro Technique is a popular time management method. See: <http://cirillocompany.de/pages/pomodoro-technique> for more info.
+
+Pomodoro plugin (if installed) shows info at the top left corner of the wm window, **but only when writing session is in progress** (see: Session indicators section). It will show the following data:
+
+- Number of pomodoros completed
+- Red dots for all completed pomodoros (the size of the dot shows you how productive you were relative to other pomodoros; mouse over the dot will show you the exact number of words written for that pomodoro)
+- Number of words written for a current pomodoro
+- Minutes left for a current pomodoro
+
+Default duration sequence:
+
+- 25 minutes - work
+- 5 minutes - short break
+- repeat 3x ...
+- 30 minutes - long break after 4th finished pomodoro
+
+You can customize the sequence in `package.json` file, `pomodoro_sequence` setting.
+
+To stop pomodoro timer, open Command palette and select `Progress: Stop Current Session`.
+
+
 ## License
 
 Writemonkey 3 is a freemium software. That means that it is free to download and use on as many machines as needed. There are, though, some goodies, namely plugins, that are only available to donors. Donors are those who supported the project (via PayPal) with any amount, excluding infinitesimal amounts as 0,001 EUR and such. Your donation goes straight to the sole developer that keeps this project alive. Thanks!
 
 To donate, find PayPal link on <writemonkey.com> or open Command palette and search for `Support Writemonkey via PayPal` command. PayPal accepts all major credit cards and payment is possible even without PayPal membership.
 
-> **WM3 is not open source**, as mistakingly stated many times, but anyone can add to wm by developing 3rd party plugins.
+> **WM3 is not open source**, as mistakenly stated many times, but anyone can add to wm by developing 3rd party plugins.
 
-Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (October 2016).
+Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (February 2017).
 
 💓🐒
