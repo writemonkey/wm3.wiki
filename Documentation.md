@@ -12,7 +12,7 @@
 
 Writemonkey 3 is a new incarnation of the original Windows only application that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first text editor for writers with full markdown support. It was also among first distraction free editors out there. Writemonkey 2 will still be available for download, but won't be developed any further.
 
-WM3 is available for all three major OS platforms - Windows, OSX and Linux and this is something that couldn't be done with the old code base. Also, hi-res displays are becoming main stream an WM2, without unreasonable makeover, just isn't ready for that.
+WM3 is available for all three major OS platforms - Windows, OSX and Linux and this is something that couldn't be done with the old code base. Also, hi-res displays are becoming popular and WM2, without unreasonable makeover, just isn't ready for that.
 
 Although different WM3 still serves the same purpose. It is:
 
