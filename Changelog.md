@@ -2,6 +2,8 @@
 
 ## Version 3.0.2 Beta 3 (to be released in February 2017)
 
+- `Improved:` Faster spelling suggestions for longer misspelled words.
+
 - `Added:` Live sentence highlighting 
 
 - `Added:` Fade Inactive Paragraphs to a predefined value `Ctrl/Cmd+F6`
