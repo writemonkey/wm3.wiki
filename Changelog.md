@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.2 Beta 3 (to be released in February 2017)
+## Version 3.0.3 Beta 3 (to be released in February 2017)
 
 - `Improved:` Faster spelling suggestions for longer misspelled words.
 
@@ -10,7 +10,7 @@
 
 - `Added:` Automatically fade out ui elements (open panes, info bar) when writing and then fade in after X seconds of inactivity
 
-- `Added:` Mark document as favourite
+- `Added:` Mark document as favorite
 
 - `Added:` Keep document history and show available restore points in command palette
 
