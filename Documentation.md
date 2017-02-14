@@ -139,14 +139,11 @@ When you have an existing text file and you want to open it with Writemonkey, yo
 
 > **IMPORTANT:** Writemonkey can currently only handle **UTF-8** files. If you happen to have files saved with some other encoding, you are out of luck. Note that nowadays all text files should use UTF-8 encoding as this is the standard & best choice.
 
-
-
-
 ## Auto save & document history
 
 Auto save function is on by default and set to fire every 5 minutes. Change that in settings file (`auto_save_interval` property). Set it to 0 to disable auto save functionality. Auto save fires only if document has been changed since the last save.
 
-Writemonkey can keep complete history of your documents (on by default). To see restore points for a given document, open it, then select `Document: Show Restore Points (Saved History)`. You'll be presented with all available restore points for that document.
+Writemonkey can keep complete history of your documents (on by default). To see restore points for a given document, open it, then select `Document: Show Restore Points (Saved History)` from the command palette. You'll be presented with all available restore points for that document.
 
 > Document history is stored in `writemonkey3_sheets_history` file. See *Storage* section for more info on that.
 
