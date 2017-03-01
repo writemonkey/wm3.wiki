@@ -4,7 +4,7 @@
 
 - `Added:` New theme - Blue
 
-- `Improved:` Faster spelling suggestions for longer misspelled words.
+- `Improved:` Faster spelling suggestions for longer misspelled words
 
 - `Added:` Live sentence highlighting 
 
