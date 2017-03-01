@@ -71,11 +71,15 @@ Currently (v 3.0.3. / February 2017) there is no special installation procedure 
 ### Installation on Apple OSX Sierra 
 (February 2017, beta3)
 
-Since wm3 beta still lacks proper installer, setup on OSX Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running.
+Since wm3 beta still lacks proper installer, setup on OSX Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
-To deal with this problem, do not unzip `Writemonkey3-OSX-beta3-feb2017` file via OSX Finder. Instead use 3rd party program (like Forklift for example) and unzip Writemonkey3 folder with it. Also do not unzip to `download` folder, use some other location. Writemonkey should run now.
+To deal with this problem, do the following:
 
-If that doesn't do the trick, download and unzip the file on some other computer, put unzipped files on an USB stick and transfer them to your Sierra machine that way.
+- Download and unzip the file on some other **non Sierra** computer, put unzipped files on an USB stick and transfer them to your Sierra machine.
+
+OR
+
+- Unzip `Writemonkey3-OSX-beta3-mar2017` using some 3rd party archiving program (like Forklift for example). Do not unzip to `download` folder, use some other location.
 
 ### Upgrade from previous version (for wm Beta 3)
 
