@@ -2,6 +2,8 @@
 
 ## Version 3.0.3 Beta 3 (to be released in February 2017)
 
+- `Added:` New theme - Blue
+
 - `Improved:` Faster spelling suggestions for longer misspelled words.
 
 - `Added:` Live sentence highlighting 
