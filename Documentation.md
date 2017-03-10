@@ -528,6 +528,8 @@ Mouse related:
 - `Ctrl + K,C` - Scroll to selection / cursor
 - `F4` - Jump to the position of last change
 - `Alt + Left/Right` - Jump to start / end line
+- `Ctrl + Home/End (Win)` - Jump to start / end document
+- `Cmd + Up/Down (OSX)` - Jump to start / end document
 
 ### Selecting with mouse
 
