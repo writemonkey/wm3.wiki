@@ -298,7 +298,7 @@ You can set which count units to show in info bar in settings file. Find and mod
 
 ## Session indicators
 
-If you are already working on an existing document and you'd like to reset the word count for a new session, open Command palette and select `Start New Session`. To stop the session, select `Stop New Session`.
+If you are already working on an existing document and you'd like to reset the word count for a new session, open Command palette and select `Start New Session`. To stop the session, select `Stop Current Session`.
 
 Following info will show at the top right corner of the wm window:
 
