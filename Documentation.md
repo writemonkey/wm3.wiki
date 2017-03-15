@@ -914,7 +914,7 @@ You'll also be presented with 2 other options:
 
 Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dictionary for your language, do the following:
 
-- Download additional dictionaries pack via <http://writemonkey.com/wm3/wm3-dictionaries-pack.zip> and unzip the file.
+- Download additional dictionary packs via <https://github.com/wooorm/dictionaries> and unzip the file.
 - Find the files for your language. You need 2 files for each language - `.dic` and `.aff`. For German language for example, you'll need both `de_DE.dic` and `de_DE.aff` files.
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
