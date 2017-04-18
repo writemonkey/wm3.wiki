@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.1.0 Beta 4 (TBA)
+## Version 3.0.4 Beta 4 (TBA)
 
 - `Changed / fixed:` Larger UI fonts for better readability on high DPI displays
 
