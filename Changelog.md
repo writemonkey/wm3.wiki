@@ -1,5 +1,21 @@
 # WM3 Changelog
 
+## Version 3.1.0 Beta 4 (TBA)
+
+- `Changed / fixed:` Larger UI fonts for better readability on high DPI displays
+
+- `Added:` Ability to lock WM window on top of all other windows
+
+- `Fixed:` Preview plugin - comments were not rendered properly in some cases
+
+- `Improved:` Markdown syntax highlighting
+
+- `Added:` Ability to scroll (expanded) repository item
+
+- `Changed:` Home / End keys move cursor to the left / right edge of the on-screen line (not the paragraph as in previous versions; use `Alt+Left/Right` to do that)
+
+- `Added:` [clipboard] placeholder for expandable snippets
+
 ## Version 3.0.3 Beta 3 (February 2017)
 
 - `Added:` New theme - Blue
