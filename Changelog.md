@@ -2,6 +2,8 @@
 
 ## Version 3.0.4 Beta 4 (TBA)
 
+- `Fixed:` Buggy behaviour when attempting to select folded markdown chapter
+
 - `Changed / fixed:` Larger UI fonts for better readability on high DPI displays
 
 - `Added:` Ability to lock WM window on top of all other windows
