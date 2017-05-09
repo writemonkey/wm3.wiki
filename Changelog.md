@@ -2,7 +2,7 @@
 
 ## Version 3.0.4 Beta 4 (TBA)
 
-- `Added:` *Typewriter Scrolling Plus plugin* for immersive writing
+- `Added:` *Typewriter Scrolling Plus* plugin for immersive writing
 
 - `Fixed:` Buggy behaviour when attempting to select folded markdown chapter
 
