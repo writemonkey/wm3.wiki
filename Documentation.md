@@ -58,7 +58,7 @@ for latest features, improvements and fixes.
 
 ## Setup / installation (for wm Beta 3)
 
-Currently (v 3.0.3. / February 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. To run WM3:
+Currently (v 3.0.3. / February 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/nwjs.app` file
