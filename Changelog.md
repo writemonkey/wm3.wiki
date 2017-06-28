@@ -2,6 +2,8 @@
 
 ## Version 3.0.4 Beta 4 (TBA)
 
+- `Improved:` Preview plugin - preview zoom value is now locked to the pane width (wider pane = more zoom). Doesn't affect printed document.
+
 - `Improved:` Some command palette entries now include a badge that indicates current state (ON or OFF, value ...)
 
 - `Added:` *Typewriter Scrolling Plus* plugin for immersive writing
