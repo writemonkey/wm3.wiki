@@ -18,6 +18,8 @@
 
 - `Improved:` Markdown syntax highlighting
 
+- `Added:` New theme - Grey
+
 - `Added:` Ability to scroll (expanded) repository item
 
 - `Changed:` Home / End keys move cursor to the left / right edge of the on-screen line (not the paragraph as in previous versions; use `Alt+Left/Right` to do that)
