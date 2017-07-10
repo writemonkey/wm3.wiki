@@ -605,6 +605,17 @@ Mouse related:
 
 > Remove individual bookmarks by clicking on them.
 
+## Context menus
+
+WM3's GUI lacks, with a few exceptions, buttons and always present menus but there are practical context menus assigned to many GUI elements. You can for example **right click:**
+
+- `Writing area (anywhere)` - main menu
+- `Top edge of the window` - open command palette
+- `Document name` - document menu
+- `Tile in repository` - repository options
+- `Preview window` - preview and export options
+- `Misspelled words` - spelling options
+
 ## Smart characters
 
 If enabled (on by default) some characters that usually come in pairs, like brackets and quotes, will auto close.
