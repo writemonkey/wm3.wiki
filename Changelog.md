@@ -2,6 +2,8 @@
 
 ## Version 3.0.4 Beta 4 (TBA)
 
+- `Added:` Auto replace plugin. You can set trigger/replacement pairs and substitutions will happen on the fly after SPACE is pressed.
+
 - `Improved:` Preview plugin - optionally lock preview zoom to the pane width (wider pane = more zoom). Doesn't affect printed document.
 
 - `Improved:` Some command palette entries now include a badge that indicates current state (ON or OFF, value ...)
