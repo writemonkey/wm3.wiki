@@ -358,7 +358,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 beta3 (February 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Beige, Old typewriter, Stars and Industrial black. WM3 beta3 also supports background images.
+> WM3 beta3 (February 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 beta3 also supports background images.
 
 ### Filters
 
@@ -527,6 +527,7 @@ Mouse related:
 - `Ctrl + Shift + left / right` - Moving around and selecting
 - `Ctrl + K,C` - Scroll to selection / cursor
 - `F4` - Jump to the position of last change
+- `Home/End` - Jump to the left / right edge of the on-screen line
 - `Alt + Left/Right` - Jump to start / end line
 - `Ctrl + Home/End (Win)` - Jump to start / end document
 - `Cmd + Up/Down (OSX)` - Jump to start / end document
@@ -774,7 +775,7 @@ The string between curly brackets (mandatory!) is the trigger and everything els
 
 To use this replacement, simply type `sig` and then hit `Ctr+Shift+E`. `sig` is replaced by your name and address.
 
-If you use `[date]` placeholder in replacement part, it is replaced by an actual date&time. Change default format in settings file (`expand_datetime_format`).
+If you use `[date]` placeholder in replacement part, it is replaced by an actual date&time. Change default format in settings file (`expand_datetime_format`). `[clipboard]` placeholder is replaced with current clipboard text.
 
 Expandable snippets are global by default, i.e. they are active for all documents, not just for the document they were created in.
 
@@ -796,6 +797,8 @@ to get context menu for that item. The options are:
 **Toggle strikethrough** - You can use this to additionally mark the item. For example if snippet is a to-do item, mark it as done that way.
 
 **Make bigger.** - Show more text in bigger tile. Double clicking the snippet has the same effect.
+
+**Scroll snippet** - Click top / bottom of the snippet (only on big tiles) to scroll its content up or down.
 
 **Set as global** - Global snippet is visible in every document, no matter where it was created. That way you can have links or macros always visible. You'll recognize global snippet by dark right edge. If you make global snippet local again it is linked to the current document and not the one that was created in.
 
@@ -960,7 +963,7 @@ Preview plugin (if installed) shows HTML version of current markdown document. U
 
 Use context menu (right click anywhere on the preview pane) to see preview options. You can select templates, print, open in browser or default installed `.doc` editor (Word, Open Office ...).
 
-You can also choose to include or exclude comments, show heading numbering or set if preview scrolling should be synchronized with editor's text.
+You can also choose to include or exclude comments, show heading numbering or set if preview scrolling should be synchronized with editor's text. Select `Auto zoom` when you want the preview to scale its content to the current width of the pane.
 
 Preview auto updates it's contents every time `Enter` is pressed or when document is saved (`Ctrl+S`). 
 
@@ -1020,6 +1023,21 @@ You can customize the sequence in `package.json` file, `pomodoro_sequence` setti
 
 To stop pomodoro timer, open Command palette and select `Progress: Stop Current Session`.
 
+### Auto replace plugin (new in 3.0.4)
+
+This is a simple plugin that extends built in expandable snippets functionality. You can use it to automatically replace predefined strings with new ones after space is pressed. For example:
+
+Replace two minus signs `--` with en dash, three minus signs `---` with em dash, `...` with ellipsis sign. Type two consecutive straight quotes `""` to replace them with a pair of square quotes `»«`.
+
+Trigger / replacement pairs are defined in `plugins/Auto_replace/package.json` file, in `triggerReplacementPairs` property. You can edit existing or add your own pairs.
+
+### Typewriter Scrolling Plus plugin (new in 3.0.4)
+
+This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.
+
+Cursor always stays fixed in the center of the screen and the text moves left and right. Like a sheet of paper in the typewriter does. This only works in full screen mode with all panes hidden.
+
+To enable / disable this feature, open command palette and select: `Toggle Typewriter Scrolling Plus on / off`.
 
 ## License
 
