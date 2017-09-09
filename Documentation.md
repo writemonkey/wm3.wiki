@@ -1039,6 +1039,12 @@ Cursor always stays fixed in the center of the screen and the text moves left an
 
 To enable / disable this feature, open command palette and select: `Toggle Typewriter Scrolling Plus on / off`.
 
+### German thesaurus (by ckosmowski, not preinstalled!)
+
+This is a Plugin for Writemonkey Version 3. It provides Thesaurus functionality in german language. (Currently only synonyms) directly in a contextmenu. It uses the API of <http://openthesaurus.de>
+
+Download from: <https://github.com/ckosmowski/wm3-german-thesaurus>
+
 ## License
 
 Writemonkey 3 is a freemium software. That means that it is free to download and use on as many machines as needed. There are, though, some goodies, namely plugins, that are only available to donors. Donors are those who supported the project (via PayPal) with any amount, excluding infinitesimal amounts as 0,001 EUR and such. Your donation goes straight to the sole developer that keeps this project alive. Thanks!
