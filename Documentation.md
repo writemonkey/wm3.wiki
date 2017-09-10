@@ -1051,9 +1051,8 @@ Writemonkey 3 is a freemium software. That means that it is free to download and
 
 To donate, open Command palette and search for `Support Writemonkey via PayPal` command. Or simply [click here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FBR9FAQ2YHST8). PayPal accepts all major credit cards and payment is possible even without PayPal membership.
 
+**Since WM3 is a complete rewrite, donor keys that were provided for WM2 are not valid for WM3.**
+
 > **WM3 is not open source**, as mistakenly stated many times, but anyone can add to wm by developing 3rd party plugins.
-
-Since WM3 is a complete rewrite, donations that were made for WM2 in the past won't be valid when WM3 is released. But: while in beta, WM3 is available (with plugin support) to all WM2 donors and all those who applied for beta testing and got confirmation that they are in. There is no public download link available on writemonkey.com at this time (February 2017).
-
 
 💓🐒
