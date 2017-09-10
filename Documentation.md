@@ -29,6 +29,36 @@ text editor for writers. Although it has some organizational and publishing capa
 
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/features-cloud.png?raw=true)
 
+- Offers full screen, distraction free creative writing
+- Available for Windows, Mac OSX and Linux computers, identical UI on all 3 platforms
+- Extremely minimal, single window, high contrast, themeable user interface
+- Powerful UTF-8 compliant text editor engine with modern tools known to programmers but adapted for writers
+- Clean and universally compatible pure text document format
+- Local database storage & text files
+- Support for large documents
+- Carefully selected modern fonts for high readability
+- Adjustable sepia and brightness filters
+- Adjustable typewriter scrolling
+- Live sentence and/or paragraph highlighting
+- Dimmed inactive paragraphs, fade UI when writing
+- Inline document meta data
+- Auto save and save history (restore points) for each document
+- Full markdown support with themeable syntax highlighting
+- Inline comments – quickest and most hassle free way to add comments to your documents
+- Versatile text folding – title (header) folding, collapsed ranges and segment focus
+- Markdown preview (plugin)
+- Expandable via powerful plugin engine / API
+- Sounds – typing sounds (plugin), white noise sounds
+- Export templates – tons of bundled styles for printing or exporting to PDF
+- Keyboard friendly – tons of keyboard shortcuts
+- Command palette – keyboard friendly filterable main menu
+- Progress tools – live word/character count, progress bar, session timer, pommodoro timer …
+- Powerful snippet repository – store parts of text, keep different versions, store clickable links, macro buttons …
+- Customizable inline text replacements
+- Jumps tool – live document TOC, bookmarks, comments …
+- Built in inline spell checker (English thesaurus as separate plugin)
+- Free / freemium license
+
 ## Current state & road map
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
