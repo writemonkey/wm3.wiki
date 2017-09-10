@@ -1049,7 +1049,7 @@ Download from: <https://github.com/ckosmowski/wm3-german-thesaurus>
 
 Writemonkey 3 is a freemium software. That means that it is free to download and use on as many machines as needed. There are, though, some goodies, namely plugins, that are only available to donors. Donors are those who supported the project (via PayPal) with any amount, excluding infinitesimal amounts as 0,001 EUR and such. Your donation goes straight to the sole developer that keeps this project alive. Thanks!
 
-To donate, find PayPal link on <http://writemonkey.com> or open Command palette and search for `Support Writemonkey via PayPal` command. PayPal accepts all major credit cards and payment is possible even without PayPal membership.
+To donate, open Command palette and search for `Support Writemonkey via PayPal` command. Or simply [click here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FBR9FAQ2YHST8). PayPal accepts all major credit cards and payment is possible even without PayPal membership.
 
 > **WM3 is not open source**, as mistakenly stated many times, but anyone can add to wm by developing 3rd party plugins.
 
