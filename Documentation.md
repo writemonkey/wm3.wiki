@@ -25,6 +25,10 @@ Although different WM3 still serves the same purpose. It is:
 
 text editor for writers. Although it has some organizational and publishing capabilities it's primary function is to provide simple, engaging, hopefully even lovable writing environment.
 
+## Features at a glance
+
+![Writemonkey](https://github.com/writemonkey/wm3/blob/master/features-cloud.png?raw=true)
+
 ## Current state & road map
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
