@@ -29,35 +29,34 @@ text editor for writers. Although it has some organizational and publishing capa
 
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/features-cloud.png?raw=true)
 
-- Offers full screen, distraction free creative writing
+- Offers full screen, distraction free writing
 - Available for Windows, Mac OSX and Linux computers, identical UI on all 3 platforms
 - Extremely minimal, single window, high contrast, themeable user interface
 - Powerful UTF-8 compliant text editor engine with modern tools known to programmers but adapted for writers
 - Clean and universally compatible pure text document format
-- Local database storage & text files
+- Local [database storage](#storage) & [text files](#working-with-text-files)
 - Support for large documents
-- Carefully selected modern fonts for high readability
-- Adjustable sepia and brightness filters
-- Adjustable typewriter scrolling
-- Live sentence and/or paragraph highlighting
-- Dimmed inactive paragraphs, fade UI when writing
-- Inline document meta data
-- Auto save and save history (restore points) for each document
-- Full markdown support with themeable syntax highlighting
-- Inline comments – quickest and most hassle free way to add comments to your documents
-- Versatile text folding – title (header) folding, collapsed ranges and segment focus
-- Markdown preview (plugin)
-- Expandable via powerful plugin engine / API
-- Sounds – typing sounds (plugin), white noise sounds
-- Export templates – tons of bundled styles for printing or exporting to PDF
-- Keyboard friendly – tons of keyboard shortcuts
-- Command palette – keyboard friendly filterable main menu
-- Progress tools – live word/character count, progress bar, session timer, pommodoro timer …
-- Powerful snippet repository – store parts of text, keep different versions, store clickable links, macro buttons …
-- Customizable inline text replacements
-- Jumps tool – live document TOC, bookmarks, comments …
-- Built in inline spell checker (English thesaurus as separate plugin)
-- Free / freemium license
+- Carefully selected modern [fonts](#font-size-and-text-area-width) for high readability
+- Adjustable [sepia and brightness filters](#filters)
+- Adjustable [typewriter scrolling](#typewriter-scrolling)
+- Live [sentence and/or paragraph highlighting, dimmed inactive paragraphs](#sentenceparagraph-highlighting--inactive-paragraphs-fading)
+- Inline document [meta data](#document-meta-data)
+- [Auto save and save history (restore points)](#auto-save--document-history) for each document
+- Full [markdown](#markdown) support with themeable syntax highlighting
+- [Inline comments](#themes--filters) – quickest and most hassle free way to add comments to your documents
+- Versatile [text folding](#text-folding) – title (header) folding, collapsed ranges and segment focus
+- [Markdown preview](#preview-plugin) (plugin)
+- Expandable via powerful [plugin engine](#plugins) / API
+- [Sounds](#sounds) – typing sounds (plugin), white noise sounds
+- [Export templates](#export--templates) – tons of bundled styles for printing or exporting to PDF
+- Keyboard friendly – tons of [keyboard shortcuts](#keyboard-shortcuts)
+- [Command palette](#command-palette) – keyboard friendly filterable main menu
+- [Progress tools](#session-indicators) – live word/character count, progress bar, session timer, [pomodoro timer](#pomodoro-timer-plugin) …
+- Powerful snippet [repository](#repository-1) – store parts of text, keep different versions, store clickable links, macro buttons …
+- Customizable inline text [replacements](#auto-replace-plugin-new-in-304)
+- [Jumps tool](#jumps) – live document TOC, bookmarks, comments …
+- Built in inline [spell checker](#spell-checker) (English thesaurus as separate plugin)
+- Free / freemium [license](#license)
 
 ## Current state & road map
 
