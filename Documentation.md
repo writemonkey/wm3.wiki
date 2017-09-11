@@ -1,7 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: February 2017 (for WM 3.0.3 Beta - Grape Ape)*
+*Last updated: September 2017 (for WM 3.0.4 Beta - Ammy good gorilla)*
 
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png?raw=true)
 
@@ -62,16 +62,15 @@ text editor for writers. Although it has some organizational and publishing capa
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (February 2017):
+Some more or less important modules are missing at the moment (September 2017):
 
 - A project management of some kind
-- Export & convert module
 - Some kind of cloud synchronization mechanism
 - Proper installation mechanism
 
 All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
-**Major goals for tests in February 2017:**
+**Major goals for tests in September 2017:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -91,7 +90,7 @@ for latest features, improvements and fixes.
 
 ## Setup / installation (for wm Beta 3)
 
-Currently (v 3.0.3. / February 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
+Currently (v 3.0.4. / September 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/nwjs.app` file
@@ -102,7 +101,7 @@ Currently (v 3.0.3. / February 2017) there is no special installation procedure 
 > Final release will feature proper installer for each platform.
 
 ### Installation on Apple OSX Sierra 
-(February 2017, beta3)
+(September 2017, beta3)
 
 Since wm3 beta still lacks proper installer, setup on OSX Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
@@ -142,7 +141,7 @@ You can optionally change storage location. Open settings file (see: Settings fi
 
 ## Working with text files
 
-Writemonkey 3.0.3 (February 2017) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.0.4 (September 2017) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -391,7 +390,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 beta3 (February 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 beta3 also supports background images.
+> WM3 beta3 (September 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 beta3 also supports background images.
 
 ### Filters
 
@@ -430,13 +429,13 @@ When `Gotham.css` is chosen as a template, `Gotham.js` is automatically included
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (February 2017) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (September 2017) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
 ## Project & Document pane
 
 Toggle document/project pane by clicking left most edge of the window (the same goes for the right side module pane). Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
 
-At this point (February 2017) project pane only sports basic stuff as project management is not yet implemented in this beta release.
+At this point (September 2017) project pane only sports basic stuff as project management is not yet implemented in this beta release.
 
 Document pane features chronologically ordered document list with last modified documents at the top of the list. Each document tile shows:
 
@@ -518,7 +517,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (February 2017).
+> Keyboard shortcuts are not customizable at this point (September 2017).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
@@ -790,7 +789,7 @@ You can easily adapt it for other sources, just replace the first line with some
 var r = "https://en.wikipedia.org/w/index.php?search=";
 ```
 
-> There is no plugins API documentation at this point (February 2017) but it will be available later on)
+> There is no plugins API documentation at this point (September 2017) but it will be available later on)
 
 #### Expandable snippets
 
@@ -966,7 +965,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.0.3** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.0.4** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -984,7 +983,7 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (February 2017).
+There is no plugin API documentation at this point (September 2017).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
@@ -1002,7 +1001,7 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick:** Select a block of text in editor, then open preview's context menu and select `Update`. Only selected text will be shown in the preview. Useful if you only want to print / export a part of the document.
 
-> **Bug workaround:** (February 2017) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
+> **Bug workaround:** (September 2017) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
 ### Click Clack plugin
@@ -1087,5 +1086,6 @@ To donate, open Command palette and search for `Support Writemonkey via PayPal` 
 **Since WM3 is a complete rewrite, donor keys that were provided for WM2 are not valid for WM3.**
 
 > **WM3 is not open source**, as mistakenly stated many times, but anyone can add to wm by developing 3rd party plugins.
+
 
 💓🐒
