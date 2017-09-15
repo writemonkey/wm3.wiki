@@ -31,7 +31,7 @@ text editor for writers. Although it has some organizational and publishing capa
 
 - Offers full screen, distraction free writing
 - Available for Windows, Mac OSX and Linux computers, identical UI on all 3 platforms
-- Extremely minimal, single window, high contrast, themeable user interface
+- Extremely minimal, single window, high contrast, [themeable](#themes--filters) user interface
 - Powerful UTF-8 compliant text editor engine with modern tools known to programmers but adapted for writers
 - Clean and universally compatible pure text document format
 - Local [database storage](#storage) & [text files](#working-with-text-files)
