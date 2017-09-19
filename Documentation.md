@@ -348,6 +348,8 @@ If `goal` tag is set in meta data header, session count is also shown on the pro
 
 ## Themes & Filters
 
+![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm-themes-anim.gif?raw=true)
+
 Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is represented by a single .css file that contains definitions for colors, fonts, sizes, backgrounds etc.
 
 To change default theme, open Command palette and select `Set Themes and UI filters` command. The list of available themes pops up.
