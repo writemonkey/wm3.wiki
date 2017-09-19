@@ -88,12 +88,12 @@ Also see:
 for latest features, improvements and fixes. 
 
 
-## Setup / installation (for wm Beta 3)
+## Setup / installation (for wm Beta 3.0.4)
 
 Currently (v 3.0.4. / September 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
-- on Windows run `writemonkey3/nw.exe` file
-- on OSX run `writemonkey3/nwjs.app` file
+- on Windows run `writemonkey3/Writemonkey.exe` file
+- on OSX run `writemonkey3/Writemonkey.app` file
 - on Linux run `writemonkey3/nw` file
 
 > Icon files are included with installation but you must (on Windows) create a shortcut to `nw.exe` and then assign the included `.ico` file to it.
@@ -101,7 +101,7 @@ Currently (v 3.0.4. / September 2017) there is no special installation procedure
 > Final release will feature proper installer for each platform.
 
 ### Installation on Apple OSX Sierra 
-(September 2017, beta3)
+(September 2017, beta 3.0.4)
 
 Since wm3 beta still lacks proper installer, setup on OSX Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
@@ -111,11 +111,11 @@ To deal with this problem, do the following:
 
 OR
 
-- Unzip `Writemonkey3-OSX-beta3-mar2017` using some 3rd party archiving program (like Forklift for example). Do not unzip to `download` folder, use some other location.
+- Unzip `Writemonkey3-OSX-beta4-sep2017` using some 3rd party archiving program (like Forklift for example). Do not unzip to `download` folder, use some other location.
 
-### Upgrade from previous version (for wm Beta 3)
+### Upgrade from previous version (for wm Beta 3.0.4)
 
-To upgrade from previous version (like from Beta 2 to Beta 3) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+To upgrade from previous version (like from 3.0.3 to 3.0.4) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files. Be careful with that!
 
@@ -390,7 +390,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 beta3 (September 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 beta3 also supports background images.
+> WM3 3.0.4 beta (September 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 also supports background images.
 
 ### Filters
 
