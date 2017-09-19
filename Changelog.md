@@ -1,8 +1,10 @@
 # WM3 Changelog
 
-## Version 3.0.4 Beta 4 (TBA)
+## Version 3.0.4 Beta 4 (September 2017, to be released)
 
 - `Added:` *Auto replace* plugin. You can set trigger/replacement pairs and substitutions will happen on the fly after SPACE is pressed.
+
+- `Improved:` Cleaner export templates.
 
 - `Improved:` Preview plugin - optionally lock preview zoom to the pane width (wider pane = more zoom). Doesn't affect printed document.
 
