@@ -92,7 +92,7 @@ for latest features, improvements and fixes.
 
 Currently (v 3.0.4. / September 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
-- on Windows run `writemonkey3/Writemonkey.exe` file
+- on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/Writemonkey.app` file
 - on Linux run `writemonkey3/nw` file
 
