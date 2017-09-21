@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.4 Beta 4 (September 2017, to be released)
+## Version 3.0.4 Beta 4 (September 2017)
 
 - `Added:` *Auto replace* plugin. You can set trigger/replacement pairs and substitutions will happen on the fly after SPACE is pressed.
 
