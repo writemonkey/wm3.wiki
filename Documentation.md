@@ -901,7 +901,7 @@ Segment focus is not persistent i.e. documents always open with segment focus of
 
 ## Document meta data
 
-You can add meta data to every document. Meta data must be placed at the top of the document (literally the first line) and can span multiple lines. Wm recognizes those lines and syntax highlight them according to the current theme. Each meta data field must have the following structure:
+You can add meta data to every document. Meta data must be placed at the top of the document (literally the first line) and can span multiple lines. Wm recognises those lines and syntax highlights them according to the current theme. Each meta data field must have the following structure:
 
 	field_name: value
 
