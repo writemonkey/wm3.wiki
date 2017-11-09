@@ -3,6 +3,8 @@
 *This document is work in progress. Things may change!*
 *Last updated: September 2017 (for WM 3.0.4 Beta - Ammy good gorilla)*
 
+[**Download Beta >>**](http://writemonkey.com/wm3/)
+
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png?raw=true)
 
 ![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-2.png?raw=true)
