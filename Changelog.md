@@ -3,28 +3,51 @@
 ## Version 3.0.5 Beta 5 (March 2018)
 
 - `Added:` Save database backup via command palette or automatically every time wm is closed (off by default)
+
 - `Improved:` Better markdown syntax highlighting. You can optionally use underline-ish style for Heading 1 and Heading 2, i.e. === and ---
+
 - `Improved:` Added icons in command palette for better visibility
+
 - `Added:` New schemes for Click Clack plugin emulating mechanical keyboards with different switches - MX blue, red, black and ALPS style switch
+
 - `Fixed:` CTRL+P shortcut (print text) works again
+
 - `Removed:` Blinking inactivity session timer (replaced by Stamina bar plugin)
+
 - `Added:` Access repository snippets via command palette (CTRL+SHIFT+R)
+
 - `Added:` Generate and copy Table of contents (as TAB indented text) via Command Palette
+
 - `Added:` Access documents via command palette (CTRL+SHIFT+U)
+
 - `Added:` Access jumps items via command palette (CTRL+SHIFT+O)
+
 - `Improved:` All smart characters are now very smart (they work with or without selection)
+
 - `Changed:` Preview markdown image links with click (before it was mouse over)
+
 - `Added:` Recalculate numbered list numbers when item is added to the middle of the list
+
 - `Added:` Stamina bar plugin encourages you to write more and procrastinate less
+
 - `Added:` F1 shortcut - opens keyboard shortcut list (computer must be connected to internet)
+
 - `Added:` Main window size and position are preserved on re-open
-- `Added:` Markdown links in editor are now clickable. Hold shift and click link.
+
+- `Added:` Markdown links in editor are now clickable. Hold shift and click link
+
 - `Added:` Info bar now shows word count for selected text
+
 - `Added:` Show preview for collapsed region - mouse over word count tag
+
 - `Improved:` Revamped "pine" theme and tweaked "old typewriter" theme
+
 - `Fixed:` Crash with sole meta data line in document
+
 - `Improved:` Use commas in meta data numbers - goal: 2,000; 2000 is also valid
+
 - `Changed:` Document UNDO data is no longer saved by default (it can cause large database entries)
+
 - `Done:` Ton of small tweaks and improvements
 
 ## Version 3.0.4 Beta 4 (September 2017)
