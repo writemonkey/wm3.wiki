@@ -1,7 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: September 2017 (for WM 3.0.4 Beta - Ammy good gorilla)*
+*Last updated: March 2018 (for WM 3.0.5 Beta - Sasquatch)*
 
 [**Download Beta >>**](http://writemonkey.com/wm3/)
 
@@ -12,7 +12,7 @@
 
 ## Why Writemonkey 3
 
-Writemonkey 3 is a new incarnation of the original Windows only application that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first text editor for writers with full markdown support. It was also among first distraction free editors out there. Writemonkey 2 will still be available for download, but won't be developed any further.
+Writemonkey 3 is the new incarnation of the original Windows only application that has been around since 2006. 10 years old and still kicking. It is quite possible that WM was the first text editor for writers with full markdown support. It was also among first distraction free editors out there. Writemonkey 2 will still be available for download, but won't be developed any further.
 
 WM3 is available for all three major OS platforms - Windows, OSX and Linux and this is something that couldn't be done with the old code base. Also, hi-res displays are becoming popular and WM2, without unreasonable makeover, just isn't ready for that.
 
@@ -64,7 +64,7 @@ text editor for writers. Although it has some organizational and publishing capa
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (September 2017):
+Some more or less important modules are missing at the moment (March 2018):
 
 - A project management of some kind
 - Some kind of cloud synchronization mechanism
@@ -72,7 +72,7 @@ Some more or less important modules are missing at the moment (September 2017):
 
 All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
-**Major goals for tests in September 2017:**
+**Major goals for tests in March 2018:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -90,9 +90,9 @@ Also see:
 for latest features, improvements and fixes. 
 
 
-## Setup / installation (for wm Beta 3.0.4)
+## Setup / installation (for wm Beta 3.0.5)
 
-Currently (v 3.0.4. / September 2017) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
+Currently (v 3.0.5. / March 2018) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/Writemonkey.app` file
@@ -103,9 +103,9 @@ Currently (v 3.0.4. / September 2017) there is no special installation procedure
 > Final release will feature proper installer for each platform.
 
 ### Installation on Apple OSX Sierra 
-(September 2017, beta 3.0.4)
+(March 2018, beta 3.0.5)
 
-Since wm3 beta still lacks proper installer, setup on OSX Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
+Since wm3 beta still lacks proper installer, setup on OSX High Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
 To deal with this problem, do the following:
 
@@ -115,15 +115,15 @@ OR
 
 - Unzip `Writemonkey3-OSX-beta4-sep2017` using some 3rd party archiving program (like Forklift for example). Do not unzip to `download` folder, use some other location.
 
-### Upgrade from previous version (for wm Beta 3.0.4)
+### Upgrade from previous version (for wm Beta 3.0.5)
 
-To upgrade from previous version (like from 3.0.3 to 3.0.4) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+To upgrade from previous version (like from 3.0.4 to 3.0.5) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
-> You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files. Be careful with that!
+> You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files unless you change the default location in settings file. Be careful with that!
 
 ## Storage
 
-Your documents are stored in single database file in the default local application data directory.
+Your documents are stored in database file in the default local application data directory.
 
 - Windows: `c:\Users\[user]\AppData\Local\Writemonkey 3\writemonkey3_sheets` 
 - OSX: `/Users/[user]/Library/Application Support/Writemonkey 3/writemonkey3_sheets`
@@ -141,9 +141,12 @@ You can optionally change storage location. Open settings file (see: Settings fi
 
 > Database maintains itself, but you can also compact database files manually via `Command palette / Application: Database: Compact` (The database file may grow big, especially if you are working on very large documents.)
 
+> Select `Backup Database` from the Command palette to create a complete database backup. The default location is [home directory]/WRITEMONKEY3_BACKUK/ but you can change that in the settings file (`backup_directory` setting). You can also tell wm to do a backup every time wm exits - this is off by default, change it in the settings file (`backup_database_on_exit` setting).
+
+
 ## Working with text files
 
-Writemonkey 3.0.4 (September 2017) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.0.5 (March 2018) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -213,7 +216,7 @@ Be careful when editing settings file - it must be a valid JSON file:
 }
 ```
 
-> Each property (except last one) in the file must end with a coma.
+> Each property **(except last one)** in the file must end with a coma.
 
 > Restart Writemonkey after you modified the settings file.
 
@@ -326,8 +329,9 @@ You can set which count units to show in info bar in settings file. Find and mod
 - standard pages (pages are calculated for a standard page - 30 lines, 60 characters)
 - reading time (200 words per minute)
 
-> Having word count in info bar is mandatory! You can add other units, but don't remove words.
+> **Having word count in info bar is mandatory! You can add other units, but don't remove words.**
 
+When text is selected the info bar shows stats for selected text only.
 
 
 ## Session indicators
@@ -346,7 +350,7 @@ If `goal` tag is set in meta data header, session count is also shown on the pro
 
 > For now partial count can only be presented as words. You can't have chars or pages ...
 
-**Productivity booster:** you can optionally enable visual inactivity signal - session line (right-top corner) will start blinking if you stop writing for a certain period of time. This feature is off by default, enable it in settings file, properties: `session_inactivity_signal` and `session_inactivity_grace_seconds`.
+**Productivity booster:** you can optionally enable visual inactivity signal - session line (right-top corner) will start blinking if you stop writing for a certain period of time. This feature is off by default, enable it in settings file, properties: `session_inactivity_signal` and `session_inactivity_grace_seconds`. (**This feature was removed in 3.0.5 - replaced by Stamina bar plugin**)
 
 ## Themes & Filters
 
@@ -394,7 +398,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 3.0.4 beta (September 2017) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 also supports background images.
+> WM3 3.0.5 beta (March 2018) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 also supports background images.
 
 ### Filters
 
@@ -433,13 +437,13 @@ When `Gotham.css` is chosen as a template, `Gotham.js` is automatically included
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (September 2017) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (March 2018) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
 ## Project & Document pane
 
 Toggle document/project pane by clicking left most edge of the window (the same goes for the right side module pane). Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
 
-At this point (September 2017) project pane only sports basic stuff as project management is not yet implemented in this beta release.
+At this point (March 2018) project pane only sports basic stuff as project management is not yet implemented in this beta release.
 
 Document pane features chronologically ordered document list with last modified documents at the top of the list. Each document tile shows:
 
@@ -451,6 +455,8 @@ Document pane features chronologically ordered document list with last modified 
 - Number of open tasks (if document contains unchecked to-do items)
 
 > If you prefer simplified / compact document list, right click any document on the list and enable `Show compact document list`.
+
+> Document list can also be accessed via Command palette - use `Ctrl+Shift+U` shortcut.
 
 > It is possible to auto fade all visible panes (+ infobar) when you start writing and then show them again after X seconds of inactivity. Set this in settings file, search for:
 
@@ -483,7 +489,7 @@ only shows documents marked with a tag `red`.
 
 ## Jumps
 
-Access jumps pane by clicking the compass icon in document pane on the left side of the screen. Jumps help you navigate longer, more structured documents. Click jump item to instantly show it's location in the document (you can also use keyboard up/down keys). Jumps currently show following items:
+Access jumps pane by clicking the compass icon in document pane on the left side of the screen or access them via Command palette (`CTRL+SHIFT+O`). Jumps help you navigate longer, more structured documents. Click jump item to instantly show it's location in the document (you can also use keyboard up/down keys). Jumps currently show following items:
 
 **Headings**
 All paragraphs marked with #, ## ... Headings are represented in a tree structure and are numbered. A birds eye view to your entire document.
@@ -513,27 +519,33 @@ are represented with orange note icon.
 **Images**
 Jump list also shows locations of markdown image links. Images are represented with a small thumbnail.
 
-
 Jump list can be filtered using filter field at the top. Nothing fancy, just single word filter queries.
+
+> Select `Copy Table of Contents as Text` from Command palette to get a TAB indented list of headings in a document. Paste it where you need it. (New in 3.0.5)
 
 > Jumps are not customizable at this point. In the future versions it will be possible to add custom jump masks.
 
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (September 2017).
+> Keyboard shortcuts are not customizable at this point (March 2018).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
 ### General shortcuts
 
+- `F1` - Show keyboard shortcuts (will open this list in default browser)
 - `ESC` - Toggle full screen
 - `Shift + ESC` - Toggle distraction free mode
 - `F9` - Toggle left and right panes on / off
 - `F10` - Show and focus document list / toggle documents / jumps 
 - `Ctrl + Shift + P` or `Ctrl + Space` - Open Command palette
+- `Ctrl + Shift + R` - Access repository items via Command palette
+- `Ctrl + Shift + U` - Access documents list via Command palette
+- `Ctrl + Shift + O` - Access jumps list via Command palette
 - `Ctrl + N` - New document
 - `Ctrl + S` - Save Document
+- `Ctrl + P` - Print selection or document as plain text
 - `F7` - Toggle spell checking on / off
 - `F8` - Toggle show whitespace characters on / off
 - `Ctrl + F6` - Toggle inactive paragraphs fading on / off
@@ -657,24 +669,24 @@ WM3's GUI lacks, with a few exceptions, buttons and always present menus but the
 
 If enabled (on by default) some characters that usually come in pairs, like brackets and quotes, will auto close.
 
-Pairs:
+Default pairs:
 
 	" "
 	' '
 	` `
 	* *
 	_ _
-	< >  (very smart)
-	( )  (very smart)
-	[ ]  (very smart)
-	{ }  (very smart)
+	< >
+	( )
+	[ ]
+	{ }
 	/ /
 
 Select a word and type `(` - the selected word will be enclosed in brackets on both sides - `(word)`. 
 
 To make a selection italic you can always press `Ctrl+I` but you can also simply select something and type `*` - you'll get enclosed `*some selection*`. Type `*` twice and you'll get bolded selection - `**selection**`.
 
-Pairs marked as *very smart* will expand automatically after the first character is typed even without selection.
+Smart characters will expand automatically also after the first character is typed even without selection.
 
 Disable or reconfigure smart characters in settings file - `smart_characters` setting. To disable, give it an empty string:
 
@@ -695,6 +707,8 @@ To get multiple cursors - do not select, but just click different parts of text 
 Repository in WM3 is a mixture of old wm2 plain text repository and corkboard plugin. It is very versatile and can be used any way you want. There is no right or wrong way. Use it as a to-do list, for notes and comments, maybe for storing previous (backup) versions of main text or for storing parts that are not yet ready to go into the main document ...
 
 Open repository by clicking right most edge of the application window, then select Repository by clicking little arrow at the top. Alternatively you can hit `F12` to toggle between all registered panes (repository is one of them).
+
+> Repository items can also be accessed via Command palette (new in 3.0.5) - Use `Ctrl+Shift+R` shortcut or find `Repository: Access from Palette List` in regular Command palette.
 
 Every document has it's own repository that can host any number of text snippets of any length.
 
@@ -793,7 +807,7 @@ You can easily adapt it for other sources, just replace the first line with some
 var r = "https://en.wikipedia.org/w/index.php?search=";
 ```
 
-> There is no plugins API documentation at this point (September 2017) but it will be available later on)
+> There is no plugins API documentation at this point (March 2018) but it will be available later on)
 
 #### Expandable snippets
 
@@ -891,7 +905,10 @@ Collapsed ranges are persistent i.e. saved as document meta data.
 
 > You can see placeholder in action if you drag item from repository to the document.
 
-> You can use context menu command or `Ctrl+Shift+V` shortcut to paste clipboard text as a collapsed region. 
+> You can use context menu command or `Ctrl+Shift+V` shortcut to paste clipboard text as a collapsed region.
+
+> Mouse over the word badge in placeholder will show you preview of the text contained in that collapsed region.
+
 
 ### Segment focus
 
@@ -969,7 +986,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.0.4** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.0.5** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -987,7 +1004,7 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (September 2017).
+There is no plugin API documentation at this point (March 2018).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
@@ -1005,7 +1022,7 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick:** Select a block of text in editor, then open preview's context menu and select `Update`. Only selected text will be shown in the preview. Useful if you only want to print / export a part of the document.
 
-> **Bug workaround:** (September 2017) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
+> **Bug workaround:** (March 2018) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
 ### Click Clack plugin
@@ -1013,6 +1030,8 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 This plugin brings you typewriter sounds as already seen in WM2.
 
 To enable sound scheme, open Command palette and select `Enable/Disable Typing Sounds`. Then select the scheme from the list. Disable with `Disable Typing Sounds`.
+
+> Version 3.0.5 features new mechanic keyboard schemes -  MX blue, red, black and ALPS style switches.
 
 ### Wordnik plugin
 
@@ -1059,7 +1078,7 @@ You can customize the sequence in `package.json` file, `pomodoro_sequence` setti
 
 To stop pomodoro timer, open Command palette and select `Progress: Stop Current Session`.
 
-### Auto replace plugin (new in 3.0.4)
+### Auto replace plugin
 
 This is a simple plugin that extends built in expandable snippets functionality. You can use it to automatically replace predefined strings with new ones after space is pressed. For example:
 
@@ -1067,13 +1086,30 @@ Replace two minus signs `--` with en dash, three minus signs `---` with em dash,
 
 Trigger / replacement pairs are defined in `plugins/Auto_replace/package.json` file, in `triggerReplacementPairs` property. You can edit existing or add your own pairs.
 
-### Typewriter Scrolling Plus plugin (new in 3.0.4)
+### Typewriter Scrolling Plus plugin
 
 This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.
 
 Cursor always stays fixed in the center of the screen and the text moves left and right. Like a sheet of paper in the typewriter does. This only works in full screen mode with all panes hidden.
 
 To enable / disable this feature, open command palette and select: `Toggle Typewriter Scrolling Plus on / off`.
+
+### Stamina bar plugin (new in 3.0.5)
+
+Stamina bar plugin encourages you to write more and procrastinate less. Enable or disable it via Command palette - `Stamina bar: Toggle on/off`). When ON the right edge of the screen will show a bar that will raise as you type and fall when you are not active. Your goal is to keep it high and never allow to reach the bottom again. A little tick will show you the highest position you reached.
+
+There are some setting in the `plugins/Stamina_bar/package.json` file:
+
+~~~
+"options": {
+	"bar_position": "right",
+	"bar_orientation": "bottom",
+	"level_down_after_seconds": 5,
+	"level_up_after_seconds": 7
+}
+~~~
+
+Note that `level_down_after_seconds` setting must always be lower than `level_up_after_seconds`.
 
 ### German thesaurus plugin (by ckosmowski, not preinstalled!)
 
@@ -1090,6 +1126,5 @@ To donate, open Command palette and search for `Support Writemonkey via PayPal` 
 **Since WM3 is a complete rewrite, donor keys that were provided for WM2 are not valid for WM3.**
 
 > **WM3 is not open source**, as mistakenly stated many times, but anyone can add to wm by developing 3rd party plugins.
-
 
 💓🐒
