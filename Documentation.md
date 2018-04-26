@@ -113,7 +113,7 @@ To deal with this problem, do the following:
 
 OR
 
-- Unzip `Writemonkey3-OSX-beta4-sep2017` using some 3rd party archiving program (like WinZip for OSX for example). Do not unzip to `download` folder, use some other location.
+- Unzip `Writemonkey3-OSX-beta4-sep2017` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
 ### Upgrade from previous version (for wm Beta 3.0.5)
 
