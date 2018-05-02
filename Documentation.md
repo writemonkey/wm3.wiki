@@ -225,6 +225,10 @@ Be careful when editing settings file - it must be a valid JSON file:
 
 Writemonkey 3 is fully markdown compliant. For now it supports GitHub flavor that features some additional goodies. Short guide is available here:
 
+<https://blog.ghost.org/markdown/>
+
+and
+
 <https://guides.github.com/features/mastering-markdown/>
 
 There are two additional non-standard syntax rules you can use in WM3:
