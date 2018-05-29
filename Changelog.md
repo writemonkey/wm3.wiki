@@ -1,5 +1,25 @@
 # WM3 Changelog
 
+## Version 3.0.6 Beta 6 (May 2018)
+
+- `Added:` Full text library search with simple syntax - replaces old "filter" field above the document list
+- `Added:` Simple project system allows you to split long form writings into separate documents
+- `Added:` Support for "scrap" documents. Documents marked that way will be considered as drafts / working documents and, for example, excluded from project export and statistics
+- `Added:` Click on the word counter at the bottom right will give you word count for the current project (scrap files excluded)
+- `Added:` By default repository now shows all items created in a project for all project documents
+- `Added:` Change order in document list (only in project mode) via  dragg&drop
+- `Added:` Option to to scale UI elements - comes handy when working on big hi-res displays
+- `Fixed:` Document and Jump lists failed to redraw properly in some cases
+- `Fixed:` Meta data portion of the document is now excluded from word count and other stats
+- `Fixed:` In some circumstances WM window failed to show (stayed hidden) on startup
+- `Changed/Fixed:` Automatic database backup is now performed periodically after WM has been minimized and not after exit as before
+- `Removed:` Due to stability issues Typewriter scrolling plus plugin was demoted to "Experimental" status and removed from the download bundle
+- `Added:` Copy as clean HTML command for Preview plugin
+- `Changed:` Double click top or bottom info bar to scroll text to top/bottom (previously single click)
+- `Improved:` Better theme handling; allows for richer and more diverse themes
+- `Added:` Fresh-mint theme, tweaks for some other existing themes
+- `Done:` Ton of fixes, tweaks and improvements
+
 ## Version 3.0.5 Beta 5 (March 2018)
 
 - `Added:` Save database backup via command palette or automatically every time wm is closed (off by default)
