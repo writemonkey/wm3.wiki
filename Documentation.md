@@ -1,7 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: March 2018 (for WM 3.0.5 Beta - Sasquatch)*
+*Last updated: May 2018 (for WM 3.0.6 Beta - Donkey Kong)*
 
 [**Download Beta >>**](http://writemonkey.com/wm3/)
 
@@ -38,6 +38,8 @@ text editor for writers. Although it has some organizational and publishing capa
 - Clean and universally compatible pure text document format
 - Local [database storage](#storage) & [text files](#working-with-text-files)
 - Support for large documents
+- Support for [projects](#projects) - split long form writings into separate documents
+- Full text library [search](#searching-the-library) with simple syntax
 - Carefully selected modern [fonts](#font-size-and-text-area-width) for high readability
 - Adjustable [sepia and brightness filters](#filters)
 - Adjustable [typewriter scrolling](#typewriter-scrolling)
@@ -64,15 +66,14 @@ text editor for writers. Although it has some organizational and publishing capa
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (March 2018):
+Some more or less important modules are missing at the moment (May 2018):
 
-- A project management of some kind
 - Some kind of cloud synchronization mechanism
 - Proper installation mechanism
 
 All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
-**Major goals for tests in March 2018:**
+**Major goals for tests in May 2018:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -90,9 +91,9 @@ Also see:
 for latest features, improvements and fixes. 
 
 
-## Setup / installation (for wm Beta 3.0.5)
+## Setup / installation (for wm Beta 3.0.6)
 
-Currently (v 3.0.5. / March 2018) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
+Currently (v 3.0.6 / May 2018) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/Writemonkey.app` file
@@ -103,7 +104,7 @@ Currently (v 3.0.5. / March 2018) there is no special installation procedure ava
 > Final release will feature proper installer for each platform.
 
 ### Installation on Apple OSX Sierra 
-(March 2018, beta 3.0.5)
+(May 2018, beta 3.0.6)
 
 Since wm3 beta still lacks proper installer, setup on OSX High Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
@@ -113,11 +114,11 @@ To deal with this problem, do the following:
 
 OR
 
-- Unzip `Writemonkey3-OSX-beta4-sep2017` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
+- Unzip `Writemonkey3-OSX-beta6-may2018` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
-### Upgrade from previous version (for wm Beta 3.0.5)
+### Upgrade from previous version (for wm Beta 3.0.6)
 
-To upgrade from previous version (like from 3.0.4 to 3.0.5) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+To upgrade from previous version (like from 3.0.5 to 3.0.6) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files unless you change the default location in settings file. Be careful with that!
 
@@ -131,22 +132,22 @@ Your documents are stored in database file in the default local application data
 
 > Use `Open Folder with Database file` from Command palette to open folder containing database files.
 
-There are 3 additional files at the same location:
+There are 4 additional files at the same location:
 
 - `writemonkey3_sheets_repository` file containing repository data (database file)
 - `writemonkey3_sheets_history` file contains history (restore points) data (database file)
+- `writemonkey3_sheets_projects` file contains project data (database file)
 - `writemonkey3_custom_dictionary` file containing custom dictionary (plain text file)
 
 You can optionally change storage location. Open settings file (see: Settings file chapter below), search for `data_directory` setting and provide absolute path (even on Windows systems, use forward slashes `/` in paths, not `\`!) to the desired folder. This can be, for example, used for storing data into **Dropbox** folder to automatically sync documents between multiple computers with WM3 installed. Dropbox uses "Delta Encoding technology" for syncing files, so only changes are sent via network, so this trick can be used even with large database files containing millions of words.
 
 > Database maintains itself, but you can also compact database files manually via `Command palette / Application: Database: Compact` (The database file may grow big, especially if you are working on very large documents.)
 
-> Select `Backup Database` from the Command palette to create a complete database backup. The default location is [home directory]/WRITEMONKEY3_BACKUK/ but you can change that in the settings file (`backup_directory` setting). You can also tell wm to do a backup every time wm exits - this is off by default, change it in the settings file (`backup_database_on_exit` setting).
-
+> Select `Backup Database` from the Command palette to create a complete database backup. The default location is [home directory]/WRITEMONKEY3_BACKUP/ but you can change that in the settings file (`backup_directory` setting). You can also tell wm to backup automatically. Set this in the settings file (`backup_database_automatically` setting). The default value is 6 which means that wm will backup database every 6 hours when wm is minimized.
 
 ## Working with text files
 
-Writemonkey 3.0.5 (March 2018) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.0.6 (May 2018) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -268,13 +269,21 @@ You can also hold both, `Alt` and `Ctrl` to adjust both settings at the same tim
 
 > If you are using touchpad on your laptop, pinching with two fingers (if supported) can also be used for setting font zoom factor and text area width.
 
-### Font zoom and text area width defaults
+### Text zoom and text area width defaults
 
 Use `Ctrl+0` shortcut to reset font zoom and text area width to their default values.
 
 Both values can be set for full screen mode and for window mode separately:
 
 Go to full screen (`ESC`) and adjust font zoom and text area width to your liking as described above. Then open Command palette (`Ctrl+Shift+P`) and select `Lock Current Zoom as default`. Repeat that for window mode.
+
+## UI zoom
+
+When using WM3 on big hi-res displays the UI elements might be too small. If that is the case, open command palette and find:
+
+	View: Set User Interface Zoom Value
+
+and set zoom value. 120, for example, means that all UI elements will be scaled to 120%. Note that this setting will not affect default editor's text size.
 
 ## Distraction free mode
 
@@ -400,7 +409,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 3.0.5 beta (March 2018) features new improved themes - Default bright, Default dark, Snow white, Pitch black, Blue, Grey,  Beige, Old typewriter, Stars and Industrial black. WM3 also supports background images.
+> WM3 3.0.6 beta (May 2018) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter and Industrial black. WM3 also supports background images.
 
 ### Filters
 
@@ -439,13 +448,50 @@ When `Gotham.css` is chosen as a template, `Gotham.js` is automatically included
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (March 2018) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (May 2018) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
-## Project & Document pane
+## Library & Document pane
 
-Toggle document/project pane by clicking left most edge of the window (the same goes for the right side module pane). Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
+### Library pane
 
-At this point (March 2018) project pane only sports basic stuff as project management is not yet implemented in this beta release.
+Library pane allows you to switch between different views in the document pane:
+
+**All** - shows all documents in the library (except deleted documents). Documents are sorted by last modification time in descending order - newer files first.
+
+**Today** - shows recent documents that have been touched last 24 hours.
+
+**Files** - shows documents that are bound to a file.
+
+**Favorites** - shows files marked with the star.
+
+**Search** - shows the last search hits (see: Searching library for documents)
+
+**Trash** - Shows deleted files. To undelete a file just re-save it. Right click the `Trash` item and select `Empty trash` to permanently remove all deleted documents.
+
+### Projects
+(new in version 3.0.6)
+
+WM3 sports simple project system that allows long form texts (like novels) to be split into multiple documents.
+
+**Create new** project by right clicking `Projects` in library pane. Enter project name and hit enter. Alternatively use command palette (`Projects: Create New`). You can rename or delete project by right clicking the project name in the library pane.
+
+When you **delete** the project all it's documents remain in the library but are not bundled together any more - select `All` in the library pane to access files previously assigned to a project.
+
+**Create new project document** simply by hitting `CTRL/CMD+N` (or by clicking the `+` icon above the document list) when project is active.
+
+**Add existing document** to a project by dragging it from the document pane to a project in the library pane.
+
+**Reorder project documents** by dragging them with the mouse. Reordering is only possible inside a project - you can't reorder in other views.
+
+**Check project's word count** by clicking the word count in the info bar (bottom right).
+
+**Documents marked as "scrap"** will show dimmed on the document list and will be, for example, excluded from a word count. To mark document as scrap: right click the document name and select `Mark as scrap`.
+
+**Combine project's documents** by right clicking the project name and selecting `Copy project as text`. The combined text (minus scrap files) will be available in clipboard. Paste it anywhere you like.
+
+Toggle document/project pane visibility by clicking left most edge of the window (the same goes for the right side module pane). Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
+
+### Document pane
 
 Document pane features chronologically ordered document list with last modified documents at the top of the list. Each document tile shows:
 
@@ -472,21 +518,44 @@ ui_autofadein_animation_time
 ~~~
 
 
-### Document filtering
+### Searching the library
+(new in version 3.0.6)
 
-Document filtering is very basic at this point. There is no full text search, you can only filter by document name and tags.
+Since version 3.0.6 it is possible to perform a full-text search over all documents in the database using input field above the document list. Hit enter key to perform a search. Search features simple syntax with the following rules:
 
-To filter by tags, prepend tags with a hashtag (`#`). For example:
+**dog cat bird**  
+will find documents that have all 3 words anywhere in the document (default relationship between search terms is boolean AND).
 
-	#draft
+**john #todo #red**  
+will find documents that have "john" anywhere and also have both "todo" and "red" tags in the meta data portion of the document.
 
-only shows documents that contain `draft` tag. To filter by color, use `#color_name`, for example:
+**$fish barracuda**  
+will find documents that have "fish" in the document name and "barracuda" anywhere. It will also find documents that have "fishing" (or "FISHING" - search is case insensitive) in the document name.
 
-	#red
+**tomato_soup**  
+will find documents that have the exact phrase "tomato soup" anywhere in the document, but won't find those that have words "tomato" and "soup" in different places.
 
-only shows documents marked with a tag `red`.
+**\_fish_**  
+will find documents with the word "fish" anywhere, but not documents with "fishing" or "selfish".
 
-> Use `rainbow` tag to quickly mark document with a full specter of colors. I don't know why one should use that, but it's there :)
+**or: #red #blue #green**  
+explicitly tell WM to use OR relationship between the search tokens. Will find documents that have tags "red" OR "blue" OR "green". **or:** must always be the first thing in the query.
+
+Advanced users can also use regular expressions in search queries, for example:
+
+**^john** `ADVANCED`  
+will find documents that have at least one paragraph that starts with "john".
+
+**fish.{1,2}\s** `ADVANCED`  
+will find documents that include words "fish" or "fisher" but not "fishing" since there are more than 2 letters after the "fish" part.
+
+**\s\d{6}\s** `ADVANCED`  
+
+ Match documents that have a number with exactly 6 digits anywhere in the text.
+
+> Currently WM3 does not support searching with NOT - you can't match documents that don't include something.
+
+Click on the "Search" item in the Library pane performs last search. Right click shows a recent searches list. Right clicking the search field in the document pane will do the same.
 
 
 ## Jumps
@@ -523,14 +592,14 @@ Jump list also shows locations of markdown image links. Images are represented w
 
 Jump list can be filtered using filter field at the top. Nothing fancy, just single word filter queries.
 
-> Select `Copy Table of Contents as Text` from Command palette to get a TAB indented list of headings in a document. Paste it where you need it. (New in 3.0.5)
+> Select `Copy Table of Contents as Text` from Command palette to get a TAB indented list of headings in a document. Paste it where you need it.
 
 > Jumps are not customizable at this point. In the future versions it will be possible to add custom jump masks.
 
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (March 2018).
+> Keyboard shortcuts are not customizable at this point (May 2018).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
@@ -545,6 +614,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 - `Ctrl + Shift + R` - Access repository items via Command palette
 - `Ctrl + Shift + U` - Access documents list via Command palette
 - `Ctrl + Shift + O` - Access jumps list via Command palette
+- `Ctrl + Shift + I` - Access projects list via Command palette
 - `Ctrl + N` - New document
 - `Ctrl + S` - Save Document
 - `Ctrl + P` - Print selection or document as plain text
@@ -662,7 +732,10 @@ WM3's GUI lacks, with a few exceptions, buttons and always present menus but the
 
 - `Writing area (anywhere)` - main menu
 - `Top edge of the window` - open command palette
-- `Document name` - document menu
+- `Document name in document pane` - document menu
+- `Project name` - project menu
+- `Trash` - empty trash
+- `Search field in document pane` - last searches
 - `Tile in repository` - repository options
 - `Preview window` - preview and export options
 - `Misspelled words` - spelling options
@@ -710,9 +783,11 @@ Repository in WM3 is a mixture of old wm2 plain text repository and corkboard pl
 
 Open repository by clicking right most edge of the application window, then select Repository by clicking little arrow at the top. Alternatively you can hit `F12` to toggle between all registered panes (repository is one of them).
 
-> Repository items can also be accessed via Command palette (new in 3.0.5) - Use `Ctrl+Shift+R` shortcut or find `Repository: Access from Palette List` in regular Command palette.
+> Repository items can also be accessed via Command palette - Use `Ctrl+Shift+R` shortcut or find `Repository: Access from Palette List` in regular Command palette.
 
 Every document has it's own repository that can host any number of text snippets of any length.
+
+> Snippets created in a document that is part of a project will be available for all documents in that project.
 
 ### Create new repository item
 
@@ -809,7 +884,7 @@ You can easily adapt it for other sources, just replace the first line with some
 var r = "https://en.wikipedia.org/w/index.php?search=";
 ```
 
-> There is no plugins API documentation at this point (March 2018) but it will be available later on)
+> There is no plugins API documentation at this point (May 2018) but it will be available later on)
 
 #### Expandable snippets
 
@@ -988,7 +1063,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.0.5** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.0.6** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -1006,7 +1081,7 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (March 2018).
+There is no plugin API documentation at this point (May 2018).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
@@ -1024,7 +1099,7 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick:** Select a block of text in editor, then open preview's context menu and select `Update`. Only selected text will be shown in the preview. Useful if you only want to print / export a part of the document.
 
-> **Bug workaround:** (March 2018) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
+> **Bug workaround:** (May 2018) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
 ### Click Clack plugin
@@ -1032,8 +1107,6 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 This plugin brings you typewriter sounds as already seen in WM2.
 
 To enable sound scheme, open Command palette and select `Enable/Disable Typing Sounds`. Then select the scheme from the list. Disable with `Disable Typing Sounds`.
-
-> Version 3.0.5 features new mechanic keyboard schemes -  MX blue, red, black and ALPS style switches.
 
 ### Wordnik plugin
 
@@ -1047,7 +1120,10 @@ for the currently selected text or (if nothing is selected) for the word under t
 
 To lookup a word, select a word or a phrase, then hit `Ctrl+Alt+T` (`Command+Alt+T` on Mac). If you prefer mouse, click reload icon at the bottom of the plugin pane.
 
-> Wordnik plugin uses great and free APIs from <wordnik.com>. To use the plugin, your computer must be connected to the internet.
+Wordnik plugin uses great and free APIs from <http://wordnik.com>. To use the plugin, your computer must be connected to the internet.
+
+**Recently (May 2018) Wordnik changed their API policy which limits number of API calls per single key. If you are using this plugin frequently consider applying for your own free API key at <https://developer.wordnik.com/>**
+
 
 Some tips & tricks:
 
@@ -1057,6 +1133,7 @@ Some tips & tricks:
 - Click little camera icon at the top to get sample pictures for a word. Click right or left of the picture to get next / previous picture. Shift + click picture to open Google images search page for the given word. Click camera icon again to hide picture section.
 - Click right or left at the top of the Wordnik pane to toggle available definitions for a word. Words in definition section are clickable too, so you can easily make a lookup for a given word.
 - `package.json` file contains some general plugin options. Explore.
+
 
 ### Pomodoro timer plugin
 
@@ -1090,13 +1167,15 @@ Trigger / replacement pairs are defined in `plugins/Auto_replace/package.json` f
 
 ### Typewriter Scrolling Plus plugin
 
-This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.
+Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle (May 2018).
 
-Cursor always stays fixed in the center of the screen and the text moves left and right. Like a sheet of paper in the typewriter does. This only works in full screen mode with all panes hidden.
+~~This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.~~
 
-To enable / disable this feature, open command palette and select: `Toggle Typewriter Scrolling Plus on / off`.
+~~Cursor always stays fixed in the center of the screen and the text moves left and right. Like a sheet of paper in the typewriter does. This only works in full screen mode with all panes hidden.~~
 
-### Stamina bar plugin (new in 3.0.5)
+~~To enable / disable this feature, open command palette and select: `Toggle Typewriter Scrolling Plus on / off`.~~
+
+### Stamina bar plugin
 
 Stamina bar plugin encourages you to write more and procrastinate less. Enable or disable it via Command palette - `Stamina bar: Toggle on/off`). When ON the right edge of the screen will show a bar that will raise as you type and fall when you are not active. Your goal is to keep it high and never allow to reach the bottom again. A little tick will show you the highest position you reached.
 
