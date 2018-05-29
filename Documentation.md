@@ -1,7 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: May 2018 (for WM 3.0.6 Beta - Donkey Kong)*
+*Last updated: May 29th 2018 (for WM 3.0.6 Beta - Donkey Kong)*
 
 [**Download Beta >>**](http://writemonkey.com/wm3/)
 
