@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.6 Beta 6 (May 2018)
+## Version 3.0.6 Beta 6 (May 29th 2018)
 
 - `Added:` Full text library search with simple syntax - replaces old "filter" field above the document list
 - `Added:` Simple project system allows you to split long form writings into separate documents
