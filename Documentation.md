@@ -1167,7 +1167,7 @@ Trigger / replacement pairs are defined in `plugins/Auto_replace/package.json` f
 
 ### Typewriter Scrolling Plus plugin
 
-Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle (May 2018).
+**Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle (May 2018).**
 
 ~~This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.~~
 
