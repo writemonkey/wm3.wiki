@@ -116,6 +116,10 @@ OR
 
 - Unzip `Writemonkey3-OSX-beta6-may2018` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
+OR
+
+- Run from the terminal: `sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`
+
 ### Upgrade from previous version (for wm Beta 3.0.6)
 
 To upgrade from previous version (like from 3.0.5 to 3.0.6) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
