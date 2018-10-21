@@ -880,13 +880,34 @@ q = q.replace(/ /g, "+").trim();
 opener(r + q);
 ```
 
-This macro, when clicked, fetches the word under the cursor (or selection) and shows Google search results in default browser. A lot like lookups in wm2.
+The macro above, when clicked, fetches the word under the cursor (or selection) and shows Google search results in default browser. A lot like lookups in wm2.
 
 You can easily adapt it for other sources, just replace the first line with some other URL mask:
 
 ```javascript
 var r = "https://en.wikipedia.org/w/index.php?search=";
 ```
+
+Another example:
+
+```javascript
+/* Copy with single breaks */
+
+var e = _editor;
+
+if (e.somethingSelected()) {
+	var q = e.getSelection();
+} else {
+	var q = e.getValue();
+}
+
+q = q.replace(/\n{2,}/g, "\n").trim();
+
+var clipboard = gui.Clipboard.get();
+clipboard.set(q, "text");
+```
+
+The macro above fetches the contents of the current document or selection, then substitutes all double (or more) line breaks with single line breaks. It then stores the result in the clipboard.
 
 > There is no plugins API documentation at this point (October 2018) but it will be available later on)
 
