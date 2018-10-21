@@ -868,6 +868,7 @@ and must be followed by a valid code. For example:
 
 ```javascript
 /* Google lookup */
+
 var e = _editor;
 var r = "https://www.google.com/?#q=";
 if (e.somethingSelected()) {
@@ -894,15 +895,12 @@ Another example:
 /* Copy with single breaks */
 
 var e = _editor;
-
 if (e.somethingSelected()) {
 	var q = e.getSelection();
 } else {
 	var q = e.getValue();
 }
-
 q = q.replace(/\n{2,}/g, "\n").trim();
-
 var clipboard = gui.Clipboard.get();
 clipboard.set(q, "text");
 ```
