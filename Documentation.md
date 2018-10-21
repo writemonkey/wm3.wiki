@@ -1,7 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: May 29th 2018 (for WM 3.0.6 Beta - Donkey Kong)*
+*Last updated: October 21st 2018 (for WM 3.0.7 Beta - Mr. Nilsson)*
 
 [**Download Beta >>**](http://writemonkey.com/wm3/)
 
@@ -66,14 +66,14 @@ text editor for writers. Although it has some organizational and publishing capa
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (May 2018):
+Some more or less important modules are missing at the moment (October 2018):
 
 - Some kind of cloud synchronization mechanism
 - Proper installation mechanism
 
 All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
-**Major goals for tests in May 2018:**
+**Major goals for tests in October 2018:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -91,9 +91,9 @@ Also see:
 for latest features, improvements and fixes. 
 
 
-## Setup / installation (for wm Beta 3.0.6)
+## Setup / installation (for wm Beta 3.0.7)
 
-Currently (v 3.0.6 / May 2018) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
+Currently (v 3.0.7 / October 2018) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/Writemonkey.app` file
@@ -103,8 +103,8 @@ Currently (v 3.0.6 / May 2018) there is no special installation procedure availa
 
 > Final release will feature proper installer for each platform.
 
-### Installation on Apple OSX Sierra 
-(May 2018, beta 3.0.6)
+### Installation on Apple OSX Sierra / Mojave
+(October 2018, beta 3.0.7)
 
 Since wm3 beta still lacks proper installer, setup on OSX High Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
@@ -120,9 +120,9 @@ OR
 
 - Run from the terminal: `sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`
 
-### Upgrade from previous version (for wm Beta 3.0.6)
+### Upgrade from previous version (for wm Beta 3.0.7)
 
-To upgrade from previous version (like from 3.0.5 to 3.0.6) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+To upgrade from previous version (like from 3.0.6 to 3.0.7) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files unless you change the default location in settings file. Be careful with that!
 
@@ -151,7 +151,7 @@ You can optionally change storage location. Open settings file (see: Settings fi
 
 ## Working with text files
 
-Writemonkey 3.0.6 (May 2018) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.0.7 (October 2018) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -413,7 +413,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 3.0.6 beta (May 2018) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter and Industrial black. WM3 also supports background images.
+> WM3 3.0.7 beta (October 2018) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter and Industrial black. WM3 also supports background images.
 
 ### Filters
 
@@ -452,7 +452,7 @@ When `Gotham.css` is chosen as a template, `Gotham.js` is automatically included
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (May 2018) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (October 2018) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
 ## Library & Document pane
 
@@ -473,7 +473,6 @@ Library pane allows you to switch between different views in the document pane:
 **Trash** - Shows deleted files. To undelete a file just re-save it. Right click the `Trash` item and select `Empty trash` to permanently remove all deleted documents.
 
 ### Projects
-(new in version 3.0.6)
 
 WM3 sports simple project system that allows long form texts (like novels) to be split into multiple documents.
 
@@ -492,6 +491,8 @@ When you **delete** the project all it's documents remain in the library but are
 **Documents marked as "scrap"** will show dimmed on the document list and will be, for example, excluded from a word count. To mark document as scrap: right click the document name and select `Mark as scrap`.
 
 **Combine project's documents** by right clicking the project name and selecting `Copy project as text`. The combined text (minus scrap files) will be available in clipboard. Paste it anywhere you like.
+
+**Reordering projects** via drag&drop is not supported at this point, but you can right click the project and choose `Move to the top of the list`.
 
 Toggle document/project pane visibility by clicking left most edge of the window (the same goes for the right side module pane). Within that click arrow icon at the bottom of document pane to toggle project pane visibility.
 
@@ -523,7 +524,6 @@ ui_autofadein_animation_time
 
 
 ### Searching the library
-(new in version 3.0.6)
 
 Since version 3.0.6 it is possible to perform a full-text search over all documents in the database using input field above the document list. Hit enter key to perform a search. Search features simple syntax with the following rules:
 
@@ -603,7 +603,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (May 2018).
+> Keyboard shortcuts are not customizable at this point (October 2018).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
@@ -683,8 +683,8 @@ Mouse related:
 - `Ctrl + D` - Select next occurrence
 - `Ctrl + Enter` - Insert line after
 - `Ctrl + Shift + Enter` - Insert line before
-- `Ctrl + Shift + ↑` - Move line up
-- `Ctrl + Shift + ↓` - Move line down
+- `Ctrl + Shift + ↑ / Ctrl + Cmd on Mac` - Move line up
+- `Ctrl + Shift + ↓ / Ctrl + Cmd on Mac` - Move line down
 - `Ctrl + L` - Select line - Repeat to select next line
 - `Ctrl + Shift + K` - Delete Line
 - `Ctrl + K,K` - Delete from cursor to end of line
@@ -741,6 +741,7 @@ WM3's GUI lacks, with a few exceptions, buttons and always present menus but the
 - `Trash` - empty trash
 - `Search field in document pane` - last searches
 - `Tile in repository` - repository options
+- `Search field in repository` - filter by type options
 - `Preview window` - preview and export options
 - `Misspelled words` - spelling options
 
@@ -791,7 +792,6 @@ Open repository by clicking right most edge of the application window, then sele
 
 Every document has it's own repository that can host any number of text snippets of any length.
 
-> Snippets created in a document that is part of a project will be available for all documents in that project.
 
 ### Create new repository item
 
@@ -888,7 +888,7 @@ You can easily adapt it for other sources, just replace the first line with some
 var r = "https://en.wikipedia.org/w/index.php?search=";
 ```
 
-> There is no plugins API documentation at this point (May 2018) but it will be available later on)
+> There is no plugins API documentation at this point (October 2018) but it will be available later on)
 
 #### Expandable snippets
 
@@ -933,7 +933,9 @@ to get context menu for that item. The options are:
 
 **Set as global** - Global snippet is visible in every document, no matter where it was created. That way you can have links or macros always visible. You'll recognize global snippet by dark right edge. If you make global snippet local again it is linked to the current document and not the one that was created in.
 
-**Copy text** - Put content of the snippet in clipboard. Content is always plain text.
+**Copy snippet** - Put content of the snippet in clipboard. Content is always plain text.
+
+**Cut snippet** - Put content of the snippet in clipboard and remove from repository.
 
 **Move to document** - Move snippet to the document (at current cursor position). Actually it is much better to just drag it there.
 
@@ -948,15 +950,22 @@ By default you only see snippets that belong to the current document and global 
 
 #### Filtering by type
 
-Open repository context menu and select `Show`. Sub menu with the following items pops up:
+Open repository context menu and select `Show` (or right click search field). Sub menu with the following items pops up:
 
 - Default view (`empty filter field`)
 - All snippets (`*`)
+- Current project snippets (`%`)
 - Links & Macros (`@`)
-- Expandable Snippets (`$`)
+- Expandable snippets (`$`)
 - Images (`!`)
 
 Alternatively you can type special character into the repository filter field to get the same results. For example, use `*` to show all snippets in the database or `$` to get a list of all expandable snippets in the database.
+
+To search repository within certain snippet type:
+
+	% john
+
+this will, for example, search for snippets containing `john` but only within the current project.
 
 > Repository filtering is very basic at this point, you can't use compound queries with operators etc., only simple single strings. 
 
@@ -1067,7 +1076,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.0.6** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.0.7** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -1085,7 +1094,7 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (May 2018).
+There is no plugin API documentation at this point (October 2018).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
@@ -1103,7 +1112,7 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick:** Select a block of text in editor, then open preview's context menu and select `Update`. Only selected text will be shown in the preview. Useful if you only want to print / export a part of the document.
 
-> **Bug workaround:** (May 2018) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
+> **Bug workaround:** (October 2018) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
 ### Click Clack plugin
@@ -1126,7 +1135,7 @@ To lookup a word, select a word or a phrase, then hit `Ctrl+Alt+T` (`Command+Alt
 
 Wordnik plugin uses great and free APIs from <http://wordnik.com>. To use the plugin, your computer must be connected to the internet.
 
-**Recently (May 2018) Wordnik changed their API policy which limits number of API calls per single key. If you are using this plugin frequently consider applying for your own free API key at <https://developer.wordnik.com/>**
+**Recently (October 2018) Wordnik changed their API policy which limits number of API calls per single key. If you are using this plugin frequently consider applying for your own free API key at <https://developer.wordnik.com/>**
 
 
 Some tips & tricks:
@@ -1171,7 +1180,7 @@ Trigger / replacement pairs are defined in `plugins/Auto_replace/package.json` f
 
 ### Typewriter Scrolling Plus plugin
 
-**Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle (May 2018).**
+**Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle (October 2018).**
 
 ~~This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.~~
 
