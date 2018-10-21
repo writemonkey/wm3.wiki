@@ -1,5 +1,19 @@
 # WM3 Changelog
 
+## Version 3.0.7 Beta 7 (October 2018)
+
+- `Added:` Command palette now shows how much time has passed since the last database backup and the last database compaction
+- `Changed:` By default repository won't show snippets from other documents within the same project any more. You can show them using "Current project snippets" menu item
+- `Added:` Context menu on repository search field to set different views
+- `Added:` Search repository within different views
+- `Added:` Project menu option to move project to the top of the list
+- `Added:` Cut snippet command in repository context menu (copy&delete snippet)
+- `Fixed:` Manual document reordering within projects failed to stick in some cases
+- `Fixed:` Manual snippet reordering inside repository failed in some cases
+- `Fixed:` False "file has changed outside Writemonkey" warning on Windows machines with setting `files_force_CRLF_line_breaks_on_windows` set to true
+- `Fixed:` Key presses were bleeding through splash screen into the editor
+- `Improved:` Stability improvements all over the place
+
 ## Version 3.0.6 Beta 6 (May 29th 2018)
 
 - `Added:` Full text library search with simple syntax - replaces old "filter" field above the document list
