@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.7 Beta 7 (October 2018)
+## Version 3.0.7 Beta 7 (October 21st 2018)
 
 - `Added:` Command palette now shows how much time has passed since the last database backup and the last database compaction
 - `Changed:` By default repository won't show snippets from other documents within the same project any more. You can show them using "Current project snippets" menu item
