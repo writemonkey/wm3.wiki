@@ -106,15 +106,15 @@ Currently (v 3.0.7 / October 2018) there is no special installation procedure av
 ### Installation on Apple OSX Sierra / Mojave
 (October 2018, beta 3.0.7)
 
-Since wm3 beta still lacks proper installer, setup on OSX High Sierra (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
+Since wm3 beta still lacks proper installer, setup on OSX High Sierra or Mojave (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
 To deal with this problem, do the following:
 
-- Download and unzip the file on some other **non Sierra** computer, put unzipped files on an USB stick and transfer them to your Sierra machine.
+- Download and unzip the file on some other **non Sierra/Mojave** computer, put unzipped files on an USB stick and transfer them to your Sierra machine.
 
 OR
 
-- Unzip `Writemonkey3-OSX-beta6-may2018` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
+- Unzip `Writemonkey3-OSX-beta7-oct2018` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
 OR
 
