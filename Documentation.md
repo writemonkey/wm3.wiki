@@ -108,7 +108,12 @@ Currently (v 3.0.7 / October 2018) there is no special installation procedure av
 
 Since wm3 beta still lacks proper installer, setup on OSX High Sierra or Mojave (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
-To deal with this problem, do the following:
+To deal with this problem, do the following (preferably use the first method, other two are less reliable):
+
+
+- Run from the terminal: `sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`
+
+OR
 
 - Download and unzip the file on some other **non Sierra/Mojave** computer, put unzipped files on an USB stick and transfer them to your Sierra machine.
 
@@ -116,9 +121,6 @@ OR
 
 - Unzip `Writemonkey3-OSX-beta7-oct2018` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
-OR
-
-- Run from the terminal: `sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`
 
 ### Upgrade from previous version (for wm Beta 3.0.7)
 
