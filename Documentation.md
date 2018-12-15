@@ -112,7 +112,7 @@ To deal with this problem, do the following (preferably use the first method, ot
 
 
 - Run from the terminal (replace [full path] with actual path):
-`sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`
+`sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`  
 
 OR
 
