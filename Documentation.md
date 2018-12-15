@@ -111,7 +111,8 @@ Since wm3 beta still lacks proper installer, setup on OSX High Sierra or Mojave 
 To deal with this problem, do the following (preferably use the first method, other two are less reliable):
 
 
-- Run from the terminal: `sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`
+- Run from the terminal (replace [full path] with actual path):
+`sudo xattr -r -d com.apple.quarantine [full path]/writemonkey.app`
 
 OR
 
