@@ -1101,7 +1101,7 @@ Use `$$$ [formula] $$$` delimiters to mark that this is a Katex formula. If you 
 
 	Some text $$ E=mc^2 $$ some other text ...
 
-use double `$$` as a delimiter. For more info on Katex see: <https://katex.org/>. Keep in mind that WM3 Katex delimiters are a little different from the standard ones.
+use double `$$` as a delimiter. For more info on Katex see: <https://katex.org/>. Keep in mind that WM3 Katex delimiters are different than the standard ones.
 
 
 ### Segment focus
