@@ -1,7 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: October 21st 2018 (for WM 3.0.7 Beta - Mr. Nilsson)*
+*Last updated: January 31 2019 (for WM 3.0.8 Beta - Flying Monkeys)*
 
 [**Download Beta >>**](http://writemonkey.com/wm3/)
 
@@ -47,6 +47,7 @@ text editor for writers. Although it has some organizational and publishing capa
 - Inline document [meta data](#document-meta-data)
 - [Auto save and save history (restore points)](#auto-save--document-history) for each document
 - Full [markdown](#markdown) support with themeable syntax highlighting
+- Additional support for some non standard markdown features - footnotes, table of context and Katex mathematical expressions
 - [Inline comments](#themes--filters) – quickest and most hassle free way to add comments to your documents
 - Versatile [text folding](#text-folding) – title (header) folding, collapsed ranges and segment focus
 - [Markdown preview](#preview-plugin) (plugin)
@@ -66,14 +67,14 @@ text editor for writers. Although it has some organizational and publishing capa
 
 At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (October 2018):
+Some more or less important modules are missing at the moment (January 2019):
 
 - Some kind of cloud synchronization mechanism
 - Proper installation mechanism
 
 All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
 
-**Major goals for tests in October 2018:**
+**Major goals for tests in January 2019:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -91,9 +92,9 @@ Also see:
 for latest features, improvements and fixes. 
 
 
-## Setup / installation (for wm Beta 3.0.7)
+## Setup / installation (for wm Beta 3.0.8)
 
-Currently (v 3.0.7 / October 2018) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
+Currently (v 3.0.8 / January 2019) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/Writemonkey.app` file
@@ -104,7 +105,7 @@ Currently (v 3.0.7 / October 2018) there is no special installation procedure av
 > Final release will feature proper installer for each platform.
 
 ### Installation on Apple OSX Sierra / Mojave
-(October 2018, beta 3.0.7)
+(January 2019, beta 3.0.8)
 
 Since wm3 beta still lacks proper installer, setup on OSX High Sierra or Mojave (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
@@ -124,9 +125,9 @@ OR
 - Unzip `Writemonkey3-OSX-beta7-oct2018` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
 
-### Upgrade from previous version (for wm Beta 3.0.7)
+### Upgrade from previous version (for wm Beta 3.0.8)
 
-To upgrade from previous version (like from 3.0.6 to 3.0.7) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+To upgrade from previous version (like from 3.0.7 to 3.0.8) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files unless you change the default location in settings file. Be careful with that!
 
@@ -155,7 +156,7 @@ You can optionally change storage location. Open settings file (see: Settings fi
 
 ## Working with text files
 
-Writemonkey 3.0.7 (October 2018) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.0.8 (January 2019) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -232,19 +233,60 @@ Be careful when editing settings file - it must be a valid JSON file:
 
 ## Markdown
 
-Writemonkey 3 is fully markdown compliant. For now it supports GitHub flavor that features some additional goodies. Short guide is available here:
+Writemonkey 3 is fully markdown compliant. It supports GitHub flavor that features some additional goodies. Short guide is available here:
 
 <https://blog.ghost.org/markdown/>
 and here:
 <https://guides.github.com/features/mastering-markdown/>
 
-There are two additional non-standard syntax rules you can use in WM3:
+There are some additional non-standard syntax rules you can use in WM3 (see below).
 
-**Comments** - commenting as implemented in Writemonkey is a simple yet powerful concept known to all computer programmers. It is used for two main purposes: a) adding comments to code elements or b) for commenting out (disabling) certain parts of code with an option to easily enable them again later. Writing text is not that different process so I dare to argue that a writer should benefit too (from a and b). You can mark parts that need further attention or some other kind of "note-to-myself" comments. Or you can comment out some parts of text – if you are over your word count limit, but still want to keep deleted parts in your original text document, for example. Or you can comment out alternative sections of your story. You may want to use them later.
+### Comments
+
+Commenting as implemented in Writemonkey is a simple yet powerful concept known to all computer programmers. It is used for two main purposes: a) adding comments to code elements or b) for commenting out (disabling) certain parts of code with an option to easily enable them again later. Writing text is not that different process so I dare to argue that a writer should benefit too (from a and b). You can mark parts that need further attention or some other kind of "note-to-myself" comments. Or you can comment out some parts of text – if you are over your word count limit, but still want to keep deleted parts in your original text document, for example. Or you can comment out alternative sections of your story. You may want to use them later.
 
 To comment out whole paragraph, prepend it with two forward slashes. For parts within paragraphs (inline comments), surround part of text with two slashes at both ends. You can also use `Ctrl+R` shortcut to toggle comment on / off (paragraph or selection).
 
-**Meta data** - WM3 also supports document meta data, part of multimarkdown standard (See Document meta data).
+### Meta data
+
+WM3 also supports document meta data, part of multimarkdown standard (See Document meta data).
+
+### Footnotes / endnotes
+
+Use:
+
+~~~
+This is some text with a footnote/endnote[^1], and another[^2]
+
+[^1]: This is footnote text
+[^2]: This is another footnote text
+~~~
+
+The footnotes will appear as endnotes at the end of the document.
+
+You can also define footnotes inline, like:
+
+~~~
+This is some text^[And this is a footnote]
+~~~
+
+### Table of contents
+
+Put
+
+~~~
+@[toc](Table of contents)
+~~~
+
+at the position where you want table of contents to appear when exporting.
+
+### Marked text
+
+Example:
+
+~~~
+==this is marked text==
+~~~
 
 
 ## Command palette
@@ -337,18 +379,18 @@ Toggle Typewriter scrolling on / off with `Ctrl+Shift+T`.
 
 ## Info bar
 
-Info bar is located at the bottom of the screen and shows document name, word / character count and current time.
+Info bar is located at the bottom of the screen and shows project/document name, word count and current time.
 
-You can set which count units to show in info bar in settings file. Find and modify `infobar_show_stats` item. You can choose:
+You can set which count unit to show in info bar (word count is default). Click count label at the bottom right corner to select preferred unit. You can choose from:
 
+- words
 - characters without spaces
 - characters with spaces
-- words
+- sentences
 - paragraphs / lines
-- standard pages (pages are calculated for a standard page - 30 lines, 60 characters)
-- reading time (200 words per minute)
-
-> **Having word count in info bar is mandatory! You can add other units, but don't remove words.**
+- standard pages *(customize in settings file)*
+- reading time *(customize in settings file)*
+- speaking time *(customize in settings file)*
 
 When text is selected the info bar shows stats for selected text only.
 
@@ -417,7 +459,7 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 3.0.7 beta (October 2018) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter and Industrial black. WM3 also supports background images.
+> WM3 3.0.8 beta (January 2019) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter and Industrial black. WM3 also supports background images.
 
 ### Filters
 
@@ -456,7 +498,7 @@ When `Gotham.css` is chosen as a template, `Gotham.js` is automatically included
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (October 2018) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (January 2019) existing templates need a lot of refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
 ## Library & Document pane
 
@@ -482,6 +524,8 @@ WM3 sports simple project system that allows long form texts (like novels) to be
 
 **Create new** project by right clicking `Projects` in library pane. Enter project name and hit enter. Alternatively use command palette (`Projects: Create New`). You can rename or delete project by right clicking the project name in the library pane.
 
+**Create new subproject** by right clicking the parent project name and select `New subproject`. You can have as many subproject levels as you want.
+
 When you **delete** the project all it's documents remain in the library but are not bundled together any more - select `All` in the library pane to access files previously assigned to a project.
 
 **Create new project document** simply by hitting `CTRL/CMD+N` (or by clicking the `+` icon above the document list) when project is active.
@@ -490,7 +534,7 @@ When you **delete** the project all it's documents remain in the library but are
 
 **Reorder project documents** by dragging them with the mouse. Reordering is only possible inside a project - you can't reorder in other views.
 
-**Check project's word count** by clicking the word count in the info bar (bottom right).
+~~**Check project's word count** by clicking the word count in the info bar (bottom right).~~ *Removed in v3.0.8*
 
 **Documents marked as "scrap"** will show dimmed on the document list and will be, for example, excluded from a word count. To mark document as scrap: right click the document name and select `Mark as scrap`.
 
@@ -607,7 +651,7 @@ Jump list can be filtered using filter field at the top. Nothing fancy, just sin
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (October 2018).
+> Keyboard shortcuts are not customizable at this point (January 2019).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
@@ -705,6 +749,7 @@ Mouse related:
 - `Ctrl + B` - Bold (markdown)
 - `Ctrl + I` - Italic (markdown)
 - `Ctrl + O` - Code (markdown)
+- `Ctrl + E` - Marked text (extended markdown)
 - `Ctrl + backspace` - Delete word left
 - `Ctrl + delete` - Delete word right
 
@@ -742,6 +787,7 @@ WM3's GUI lacks, with a few exceptions, buttons and always present menus but the
 - `Top edge of the window` - open command palette
 - `Document name in document pane` - document menu
 - `Project name` - project menu
+- `Word count in info bar` - Unit selection menu
 - `Trash` - empty trash
 - `Search field in document pane` - last searches
 - `Tile in repository` - repository options
@@ -911,7 +957,7 @@ clipboard.set(q, "text");
 
 The macro above fetches the contents of the current document or selection, then substitutes all double (or more) line breaks with single line breaks. It then stores the result in the clipboard.
 
-> There is no plugins API documentation at this point (October 2018) but it will be available later on)
+> There is no plugins API documentation at this point (January 2019) but it will be available later on)
 
 #### Expandable snippets
 
@@ -1022,18 +1068,59 @@ Collapsed ranges are persistent i.e. saved as document meta data.
 
 > Mouse over the word badge in placeholder will show you preview of the text contained in that collapsed region.
 
+#### Collapsed range goodies
+
+Apart from standard collapsed text, you can also use `F5` to show inline images, tables and Katex formulas:
+
+
+**A)** Put cursor on a markdown image definition like:
+
+	![Monkey](https://ichef.bbci.co.uk/news/660/cpsprodpb/025B/production/_85730600_monkey2.jpg)
+
+hit `F5` and the image thumbnail replaces the image definition.
+
+**B)** Select markdown table definition like:
+
+~~~
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+~~~
+
+hit `F5` and real rendered table will replace the textual definition.
+
+**C)** Select Katex formula definition like:
+
+	$$$ \Huge E=mc^2 $$$
+
+hit `F5` and real rendered formula will replace the textual definition.
+
+Use `$$$ [formula] $$$` delimiters to mark that this is a Katex formula. If you want your formula to appear inline, like:
+
+	Some text $$ E=mc^2 $$ some other text ...
+
+use double `$$` as a delimiter. For more info on Katex see: <https://katex.org/>. Keep in mind that WM3 Katex delimiters are a little different from the standard ones.
+
 
 ### Segment focus
 
-Segment focus hides everything but selected text. Use `F6` to enter focus mode. If nothing is selected only current paragraph remains visible. Hit `F6` again to exit focus mode. You can also click the 3 dots icon at the top of the wm window.
+Segment focus hides everything but selected text. Use `F6` to enter focus mode. 
+
+- Select the text and then hit `F6` - you can now see and edit that selection only.
+- Put your cursor on a markdown heading and hit `F6` - get focus on that heading and all of its subheadings.
+- If nothing is selected and you hit `F6` - only current sentence remains visible. If there is no sentence under the cursor, you'll get empty screen.
+
+When in focus mode, hit `F6` again to exit focus mode. You can also click the "eject" icon at the top of the wm window.
 
 Segment focus is great if you want to give full attention to a single snippet of text and temporarily forget about everything else in your document. It's a great psychological trick you can do on yourself.
 
-Segment focus is not persistent i.e. documents always open with segment focus off even if it was on when document (or application) was closed. 
+Segment focus is not persistent i.e. documents always open with segment focus off even if it was on when document (or application) was closed.
 
 ## Document meta data
 
-You can add meta data to every document. Meta data must be placed at the top of the document (literally the first line) and can span multiple lines. Wm recognises those lines and syntax highlights them according to the current theme. Each meta data field must have the following structure:
+You can add meta data to every document. Meta data must be placed at the top of the document (literally the first line) and can span multiple lines. Wm recognizes those lines and syntax highlights them according to the current theme. Each meta data field must have the following structure:
 
 	field_name: value
 
@@ -1099,7 +1186,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.0.7** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.0.8** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -1117,7 +1204,7 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (October 2018).
+There is no plugin API documentation at this point (January 2019).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
@@ -1135,7 +1222,9 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick:** Select a block of text in editor, then open preview's context menu and select `Update`. Only selected text will be shown in the preview. Useful if you only want to print / export a part of the document.
 
-> **Bug workaround:** (October 2018) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
+> **Trick 2:** Enter the focus mode (`F6`) and preview will show focused text only.
+
+> **Bug workaround:** (January 2019) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
 ### Click Clack plugin
@@ -1158,7 +1247,7 @@ To lookup a word, select a word or a phrase, then hit `Ctrl+Alt+T` (`Command+Alt
 
 Wordnik plugin uses great and free APIs from <http://wordnik.com>. To use the plugin, your computer must be connected to the internet.
 
-**Recently (October 2018) Wordnik changed their API policy which limits number of API calls per single key. If you are using this plugin frequently consider applying for your own free API key at <https://developer.wordnik.com/>**
+**Recently (January 2019) Wordnik changed their API policy which limits number of API calls per single key. If you are using this plugin frequently consider applying for your own free API key at <https://developer.wordnik.com/>**
 
 
 Some tips & tricks:
@@ -1203,7 +1292,7 @@ Trigger / replacement pairs are defined in `plugins/Auto_replace/package.json` f
 
 ### Typewriter Scrolling Plus plugin
 
-**Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle (October 2018).**
+**Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle (January 2019).**
 
 ~~This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.~~
 
