@@ -1,5 +1,33 @@
 # WM3 Changelog
 
+## Version 3.0.8 Beta (January 2019)
+
+- `Added / Changed:` Show basic text statistics via context menu in infobar and select permanent on-screen unit (it is no longer possible to show multiple units at once in infobar)
+- `Added:` Customize standard page options, reading wpm and speaking wpm options in the settings file
+- `Improved:` Better handling of markdown keyboard commands like bold, italic, marked (`CTRL+B`, `CTRL+I`, `CTRL+E`)
+- `Added:` Support for markdown mark syntax `(== ==)`
+- `Added:` Support for markdown Table of contents
+- `Added:` Support for markdown footnotes / endnotes
+- `Changed:` Switched from Marked to Markdown-it parser
+- `Fixed:` Possible strange behavior when deleting documents from the document list, especially when deleting the last one
+- `Fixed:` Jumps - markdown heading ended up on the list even when embedded in a code block
+- `Fixed:` If paragraph contained multiple inline comments, word count was not correct
+- `Fixed / Changed:` Potential problems when bound file was changed outside wm; wm now checks which version (file or internal document) is newer and keeps the newer one
+- `Added:` Projects can now contain subprojects / subfolders
+- `Removed:` "Check project's word count" was removed and will be reintroduced in the next version.
+- `Fixed:` Font sizes when exporting via preview plugin
+- `Improved:` Many improvements in export templates
+- `Added:` Katex (math formulas rendering) support / inline & export
+- `Added:` Collapsed region goodies - images, katex, tables
+- `Added:` Preview shows focus only text
+- `Added:` Heading focus - F6 on a heading under the cursor - will focus on that heading and all of its subheadings
+- `Added / Changed:` Sentence focus: F6 with nothing selected will focus on the current sentence and not on a whole paragraph as in previous versions
+- `Changed:` After exiting focus mode previously focused block of text is not selected
+- `Changed:` On export, comments are now rendered with default template font (not mono space as before)
+- `Fixed:` Text scrolling lost its smoothness in some cases
+- `Fixed:` Spelling wouldn't kick in immediately after being enabled
+- `Improved:` Ton of small tweaks & changes
+
 ## Version 3.0.7 Beta 7 (October 21st 2018)
 
 - `Added:` Command palette now shows how much time has passed since the last database backup and the last database compaction
