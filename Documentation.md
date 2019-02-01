@@ -47,7 +47,7 @@ text editor for writers. Although it has some organizational and publishing capa
 - Inline document [meta data](#document-meta-data)
 - [Auto save and save history (restore points)](#auto-save--document-history) for each document
 - Full [markdown](#markdown) support with themeable syntax highlighting
-- Additional support for some non standard markdown features - footnotes, table of context and Katex mathematical expressions
+- Additional support for some non standard markdown features - footnotes, table of contents and Katex mathematical expressions
 - [Inline comments](#themes--filters) – quickest and most hassle free way to add comments to your documents
 - Versatile [text folding](#text-folding) – title (header) folding, collapsed ranges and segment focus
 - [Markdown preview](#preview-plugin) (plugin)
