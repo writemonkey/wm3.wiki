@@ -1,6 +1,6 @@
 # WM3 Changelog
 
-## Version 3.0.8 Beta (January 2019)
+## Version 3.0.8 Beta (January 29th 2019)
 
 - `Added / Changed:` Show basic text statistics via context menu in infobar and select permanent on-screen unit (it is no longer possible to show multiple units at once in infobar)
 - `Added:` Customize standard page options, reading wpm and speaking wpm options in the settings file
@@ -21,7 +21,7 @@
 - `Added:` Collapsed region goodies - images, katex, tables
 - `Added:` Preview shows focus only text
 - `Added:` Heading focus - F6 on a heading under the cursor - will focus on that heading and all of its subheadings
-- `Added / Changed:` Sentence focus: F6 with nothing selected will focus on the current sentence and not on a whole paragraph as in previous versions
+- `Added / Changed:` Sentence focus: F6 with nothing selected will focus on the current sentence and not on the whole paragraph as in previous versions
 - `Changed:` After exiting focus mode previously focused block of text is not selected
 - `Changed:` On export, comments are now rendered with default template font (not mono space as before)
 - `Fixed:` Text scrolling lost its smoothness in some cases
