@@ -787,7 +787,7 @@ WM3's GUI lacks, with a few exceptions, buttons and always present menus but the
 - `Top edge of the window` - open command palette
 - `Document name in document pane` - document menu
 - `Project name` - project menu
-- `Word count in info bar` - Unit selection menu
+- `Word count in info bar` - unit selection menu
 - `Trash` - empty trash
 - `Search field in document pane` - last searches
 - `Tile in repository` - repository options
