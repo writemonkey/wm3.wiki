@@ -1079,6 +1079,8 @@ Apart from standard collapsed text, you can also use `F5` to show inline images,
 
 hit `F5` and the image thumbnail replaces the image definition.
 
+> You can set thumbnail size in the settings file - `collapsed_region_image_size`.
+
 **B)** Select markdown table definition like:
 
 ~~~
