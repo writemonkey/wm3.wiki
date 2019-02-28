@@ -900,11 +900,11 @@ Like everything else in repository, you can drag image to the main text.
 
 Links to local images must include full path, for example on Windows:
 
-	c:\some_dir\photo.jpg
+	c:/some_dir/photo.jpg
 
 becomes:
 
-	![](c:\some_dir\photo.jpg)
+	![](c:/some_dir/photo.jpg)
 
 On Mac computers you similarly use:
 
