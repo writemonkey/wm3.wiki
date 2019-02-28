@@ -898,13 +898,17 @@ becomes:
 	
 Like everything else in repository, you can drag image to the main text.
 
-Links to local images must start with `file://`, for example:
+Links to local images must include full path, for example on Windows:
 
-	file://c:/some_dir/photo.jpg
+	c:\some_dir\photo.jpg
 
 becomes:
 
-	![](file://c:/some_dir/photo.jpg)
+	![](c:\some_dir\photo.jpg)
+
+On Mac computers you similarly use:
+
+	![](/some_dir/photo.jpg)
 
 > Currently only images with extensions jpg, jpeg, gif or png are supported.
 
