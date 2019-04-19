@@ -1,6 +1,30 @@
-# WM3 Changelog
+## Version 3.0.9 Beta 9 (April 2019)
 
-## Version 3.0.8 Beta (January 29th 2019)
+- `Fixed/Improved:` Auto save document even when text hasn't changed but folding, collapsed regions or bookmarks have
+- `Fixed:` Tasks (to-dos) no longer show in preview and on export (plugin)
+- `Added:` You can now force page breaks on export using horizontal rule `---` (Preview plugin)
+- `Added:` Force empty lines at export using one space at the beginning of an otherwise empty line (Preview plugin)
+- `Changed:` New trigger/replace pairs for Auto replace plugin
+- `Fixed:` `Ctrl+H` (Replace All) now triggers the right command
+- `Fixed:` Syntax highlighting for comments was broken when commented text contained URL with `http://` in it
+- `Added:` Ctrl + click on an item in Jump list will jump and focus on selected section; Double click on a heading toggles fold/unfold on that heading; double click on a document name in document pane toggles fold/unfold all headings
+- `Added:` Enable/disable Jump list categories via context menu
+- `Added:` Jumps pane shows positions of marked text (`== ==`) and footnotes
+- `Added:` Jump list items are now rendered (markdown)
+- `Fixed:` Jump list shows *setex* style headings `(=== ---)` correctly
+- `Fixed:` Jump list failed to update after new document has been loaded in some cases
+- `Changed:` Indent dots instead of heading numbers before items in Jumps pane
+- `Improved:` Increased readability in search fields 
+- `Improved:` Keep text selected after marking text (Bold, Italic ...)
+- `Fixed:` Syntax coloring for marked text (`== ==`) shorter than 3 characters was broken
+- `Added:` When unbinding the file the user is asked whether to keep the file on disk or not
+- `Fixed:` Text in notification widget ran off the right side in some cases
+- `Added:` `_default.js` javascript file can be created in `templates` directory and will affect all export templates
+- `Changed:` Saving undo data along with a document is now turned off by default (faster saving and slimmer database)
+- `Added:` `Ctrl+Shift+S` shortcut triggers `Save as file & bind to document` command
+- `Improved:` Lots of small fixes & tweaks
+
+## Version 3.0.8 Beta 8 (January 2019)
 
 - `Added / Changed:` Show basic text statistics via context menu in infobar and select permanent on-screen unit (it is no longer possible to show multiple units at once in infobar)
 - `Added:` Customize standard page options, reading wpm and speaking wpm options in the settings file
@@ -21,14 +45,15 @@
 - `Added:` Collapsed region goodies - images, katex, tables
 - `Added:` Preview shows focus only text
 - `Added:` Heading focus - F6 on a heading under the cursor - will focus on that heading and all of its subheadings
-- `Added / Changed:` Sentence focus: F6 with nothing selected will focus on the current sentence and not on the whole paragraph as in previous versions
+- `Added / Changed:` Sentence focus: F6 with nothing selected will focus on the current sentence and not on a whole paragraph as in previous versions
 - `Changed:` After exiting focus mode previously focused block of text is not selected
 - `Changed:` On export, comments are now rendered with default template font (not mono space as before)
 - `Fixed:` Text scrolling lost its smoothness in some cases
 - `Fixed:` Spelling wouldn't kick in immediately after being enabled
 - `Improved:` Ton of small tweaks & changes
 
-## Version 3.0.7 Beta 7 (October 21st 2018)
+
+## Version 3.0.7 Beta 7 (October 2018)
 
 - `Added:` Command palette now shows how much time has passed since the last database backup and the last database compaction
 - `Changed:` By default repository won't show snippets from other documents within the same project any more. You can show them using "Current project snippets" menu item
@@ -42,7 +67,8 @@
 - `Fixed:` Key presses were bleeding through splash screen into the editor
 - `Improved:` Stability improvements all over the place
 
-## Version 3.0.6 Beta 6 (May 29th 2018)
+
+## Version 3.0.6 Beta 6 (May 2018)
 
 - `Added:` Full text library search with simple syntax - replaces old "filter" field above the document list
 - `Added:` Simple project system allows you to split long form writings into separate documents
@@ -62,6 +88,7 @@
 - `Added:` Fresh-mint theme, tweaks for some other existing themes
 - `Done:` Ton of fixes, tweaks and improvements
 
+
 ## Version 3.0.5 Beta 5 (March 2018)
 
 - `Added:` Save database backup via command palette or automatically every time wm is closed (off by default)
@@ -80,7 +107,7 @@
 - `Added:` Stamina bar plugin encourages you to write more and procrastinate less
 - `Added:` F1 shortcut - opens keyboard shortcut list (computer must be connected to internet)
 - `Added:` Main window size and position are preserved on re-open
-- `Added:` Markdown links in editor are now clickable. Hold shift and click link
+- `Added:` Markdown links in editor are now clickable. Hold shift and click link.
 - `Added:` Info bar now shows word count for selected text
 - `Added:` Show preview for collapsed region - mouse over word count tag
 - `Improved:` Revamped "pine" theme and tweaked "old typewriter" theme
@@ -89,53 +116,19 @@
 - `Changed:` Document UNDO data is no longer saved by default (it can cause large database entries)
 - `Done:` Ton of small tweaks and improvements
 
-## Version 3.0.4 Beta 4 (September 2017)
-
-- `Added:` *Auto replace* plugin. You can set trigger/replacement pairs and substitutions will happen on the fly after SPACE is pressed.
-- `Improved:` Cleaner export templates.
-- `Improved:` Preview plugin - optionally lock preview zoom to the pane width (wider pane = more zoom). Doesn't affect printed document.
-- `Improved:` Some command palette entries now include a badge that indicates current state (ON or OFF, value ...)
-- `Added:` *Typewriter Scrolling Plus* plugin for immersive writing
-- `Fixed:` Buggy behaviour when attempting to select folded markdown chapter
-- `Changed / fixed:` Larger UI fonts for better readability on high DPI displays
-- `Added:` Ability to lock WM window on top of all other windows
-- `Fixed:` Preview plugin - comments were not rendered properly in some cases
-- `Improved:` Markdown syntax highlighting
-- `Added:` New theme - Grey
-- `Added:` Ability to scroll (expanded) repository item
-- `Changed:` Home / End keys move cursor to the left / right edge of the on-screen line (not the paragraph as in previous versions; use `Alt+Left/Right` to do that)
-- `Added:` [clipboard] placeholder for expandable snippets
-
 ## Version 3.0.3 Beta 3 (February 2017)
 
-- `Added:` New theme - Blue
-- `Improved:` Faster spelling suggestions for longer misspelled words
-- `Added:` Live sentence highlighting 
-- `Added:` Fade Inactive Paragraphs to a predefined value `Ctrl/Cmd+F6`
-- `Added:` Automatically fade out ui elements (open panes, info bar) when writing and then fade in after X seconds of inactivity
-- `Added:` Mark document as favorite
-- `Added:` Keep document history and show available restore points in command palette
-- `Added:` Pomodoro timer plugin
-- `Added:` Keyboard shortcuts for adjusting text area width (`Ctrl/Cmd+4, Ctrl/Cmd+5`)
-- `Added:` Optionally show compact document list
-- `Added:` Basic support for text files
-- `Added:` Drag text files to repository
-- `Changed:` New simplified icon
-- `Fixed:` Lock Current Zoom didn't work as intended after restart
-- `Improved:` Jump list now mirrors current cursor position - nearest heading on the list is highlighted
-- `Added:` Productivity booster: optionally enable visual inactivity signal when a writing session is in progress. Also set inactivity grace period
-- `Changed:` `Ctrl/Cmd + mouse wheel` = change font size, `Alt + mouse wheel` = change text column width and not the other way around as before
-- `Improved:` Document list pane is now resizable
-- `Added:` Configurable auto save functionality (default is every 5 minutes)
+
 - `Fixed:` Smart list functionality was to smart with cursor at the beginning of the line
 - `Added:` CSS files support for plugins
 - `Added:` Internal check if plugin version is compatible with installed wm version
-- `Added:` New plugin - Wordnik (thesaurus) / service provided by *wordnik.com*
+- `Added:` New plugin - English synonym finder / Thesaurus service provided by <wordnik.com>
 - `Fixed:` Typing sounds (Click Clack plugin) didn't work on Linux machines
 - `Fixed / Changed:` With `Show white spaces` option on, spaces at the beginning of the paragraph are now also highlighted
-- `Improved:` Shortcut for command palette (`Ctrl+Space, Ctrl+Shift+P`) now toggles it on / off
+- `Improved:` Shortcut for command palette (`Ctrl+Enter, Ctrl+Shift+P`) now toggles it on / off
 - `Fixed:` Go to next bookmark (`F2`) broke wm if there were no bookmarks in the document
 - `Added:` Continue list after enter for tasks (- [ ] to do)
+
 
 ## Version 3.0.1 Beta 2 (October 2016)
 
@@ -147,14 +140,14 @@
 - `Added:` Show session time, session word count and words-per-minute indicator on the info bar
 - `Added:` Keyboard shortcuts for increasing / decreasing font zoom
 - `Added:` Ability to add custom javascript to export templates (affects Preview plugin)
-- `Added:` Shortcut to toggle Show whitespaces on / off with `F8`
+- `Added:` Shortcut to toggle Show white spaces on / off with `F8`
 - `Improved:` Many additions and improvements in Preview plugin
 - `Added:` Images on jumps list (markdown links)
 - `Improved:` Refined themes
 - `Improved:` Simplified theme handling
 - `Added:` Background image support for themes
 - `Added:` Themable panes
-- `Fixed:` When compacting db on demand, repository collection has not been reinitialised
+- `Fixed:` When compacting db on demand, repository collection has not been reinitialized
 - `Added:` Document's undo history is saved and then restored on reopen
 - `Improved:` Documents load faster & smoother
 - `Fixed:` Document list failed to show in some cases
@@ -172,4 +165,4 @@
 - `Improved:` Better fuzzy search in command palette 
 - `Fixed:` Jumpy command palette list when navigating up and down with keyboard
 - `Added:` *Toggle typewriter scrolling on / off* command. `Ctrl+Shift+T`
-- `Added:` *Paste collapsed* command. Will paste text into wm as a collapsed region. Accessible via context menu and `Ctrl+Shift+V` shortcut.
+- `Added:` *Paste collapsed* command. Will paste text into wm as a collapsed region. Accessible via context menu and `Ctrl+Shift+V` shortcut
