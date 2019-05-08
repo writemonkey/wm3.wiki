@@ -5,9 +5,11 @@
 
 [**Download Beta >>**](http://writemonkey.com/wm3/)
 
-![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-1.png?raw=true)
+![Writemonkey](https://raw.github.com/writemonkey/wm3/master/wm3-1.png)
 
-![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm3-2.png?raw=true)
+
+
+![Writemonkey](https://raw.github.com/writemonkey/wm3/master/wm3-2.png)
 
 
 ## Why Writemonkey 3
@@ -29,7 +31,8 @@ text editor for writers. Although it has some organizational and publishing capa
 
 ## Features at a glance
 
-![Writemonkey](https://github.com/writemonkey/wm3/blob/master/features-cloud.png?raw=true)
+![Writemonkey](https://raw.github.com/writemonkey/wm3/master/features-cloud.png)
+
 
 - Offers full screen, distraction free writing
 - Available for Windows, Mac OSX and Linux computers, identical UI on all 3 platforms
@@ -427,7 +430,8 @@ If `goal` tag is set in meta data header, session count is also shown on the pro
 
 ## Themes & Filters
 
-![Writemonkey](https://github.com/writemonkey/wm3/blob/master/wm-themes-anim.gif?raw=true)
+![Writemonkey](https://raw.github.com/writemonkey/wm3/master/wm-themes-anim.gif)
+
 
 Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is represented by a single .css file that contains definitions for colors, fonts, sizes, backgrounds etc.
 
