@@ -1,3 +1,30 @@
+## Version 3.0.10 (August 2019)
+
+- `Added:`Visuals - new experimental plugin that shows images based on the current document or selection and hopefully helps you with creative writing
+- `Changed:` Main editing font and line spacing are no longer part of the theme files; now selectable via command palette and applicable anytime
+- `Added:` Mark document as Read only to disable document editing
+- `Added:` Increase indent in markdown list with TAB, decrease with Shift+TAB 
+- `Changed:` Database backup (if due) now happens when Writemonkey looses focus and not when minimized
+- `Added:` Count words / characters in project folder
+- `Added:` Restore deleted documents from Trash
+- `Fixed:` Words/sentences inside single quote marks (apostrophes) marked as spelling errors
+- `Fixed:` Potential data loss when synchronizing documents and text files
+- `Changed:` New modal dialogs
+- `Fixed:` Disabled links in UI elements that potentially crashed wm
+- `Added:` Shortcut Ctrl+Shift+H --> Copy document or selection as clean HTML
+- `Added:` Shortcut Ctrl+K, T --> To Title Case
+- `Fixed:` `:some_text:` was wrongly highlighted in editor
+- `Fixed:` Typewriter scrolling plus plugin is available again; removed (unstable) horizontal ruler feature
+- `Fixed:` Wordnik plugin - error due to API changes
+- `Changed:` Preview plugin - background and text colors in templates are no longer overwritten
+- `Improved:` Improved (cleaner) export templates
+- `Added:` New (preinstalled) font face: Operator Mono with nice rustic italic style
+- `Added:` Keep 2 versions of backup database files - last and the previous one
+- `Added:` Open database backup folder from command palette
+- `Changed:` Repository: show all global snippets along with project snippets when using `Current project`
+- `Changed:` Repository: Filter strings are no longer one character long, but are descriptive and perpended with `@` - `@project`, `@all`, `@exp`, `@macro` and `@img`
+- `Fixed / Changed:` Many small fixes and improvements
+
 ## Version 3.0.9 Beta 9 (April 2019)
 
 - `Fixed/Improved:` Auto save document even when text hasn't changed but folding, collapsed regions or bookmarks have
