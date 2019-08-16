@@ -322,8 +322,6 @@ After you select a command, the palette sometimes closes automatically but somet
 
 ## Font size and text area width
 
-Fonts and font sizes are defined in a css files for each theme separately. WM3 comes with some bundled fonts - Liberation Mono, Vera Mono, Hack Mono and Courier Prime. These are all mono space fonts, similar but with subtle differences and especially suitable for screens. Of course you can use other installed or web fonts, you just need to adjust theme file in themes folder. (See Themes section)
-
 Font zoom and text area width can be adjusted when wm is running.
 
 - To set font zoom factor: Hold `Alt + scroll wheel` or use `Ctrl+6` / `Ctrl+7`
