@@ -502,7 +502,7 @@ If you want to use fonts that are installed on your computer, open the settings 
 "Courier Prime", "Liberation Mono", "Iosevka", "Truetypewriter Mono"],
 ~~~
 
-and add the font family name you want to add. After the restart new font will appear on the font list. Use [monospaced fonts](https://en.wikipedia.org/wiki/Monospaced_font) for the best result.
+and add the font family name you want to use. After the restart new font will appear on the font list. Use [monospaced fonts](https://en.wikipedia.org/wiki/Monospaced_font) for the best result.
 
 > It is not recommended to change the `settings_main.json` file directly. Copy your changes into `settings_main_user.json` instead.
 
