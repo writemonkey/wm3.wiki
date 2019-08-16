@@ -4,11 +4,11 @@
 - `Changed:` Main editing font and line spacing are no longer part of the theme files; now selectable via command palette and applicable anytime
 - `Added:` Mark document as Read only to disable document editing
 - `Added:` Increase indent in markdown list with TAB, decrease with Shift+TAB 
-- `Changed:` Database backup (if due) now happens when Writemonkey looses focus and not when minimized
+- `Changed:` Database backup (if due) now happens when Writemonkey looses focus and not when minimised
 - `Added:` Count words / characters in project folder
 - `Added:` Restore deleted documents from Trash
 - `Fixed:` Words/sentences inside single quote marks (apostrophes) marked as spelling errors
-- `Fixed:` Potential data loss when synchronizing documents and text files
+- `Fixed:` Potential data loss when synchronising documents and text files
 - `Changed:` New modal dialogs
 - `Fixed:` Disabled links in UI elements that potentially crashed wm
 - `Added:` Shortcut Ctrl+Shift+H --> Copy document or selection as clean HTML
