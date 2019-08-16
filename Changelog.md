@@ -1,6 +1,6 @@
 ## Version 3.0.10 (August 2019)
 
-- `Added: `Visuals - new experimental plugin that shows images based on the current document or selection and hopefully helps you with creative writing
+- `Added:` Visuals - new experimental plugin that shows images based on the current document or selection and hopefully helps you with creative writing
 - `Changed:` Main editing font and line spacing are no longer part of the theme files; now selectable via command palette and applicable anytime
 - `Added:` Mark document as Read only to disable document editing
 - `Added:` Increase indent in markdown list with TAB, decrease with Shift+TAB 
