@@ -1,13 +1,11 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: April 19 2019 (for WM 3.0.9 Beta - Nim Chimpsky)*
+*Last updated: August 16th 2019 (for WM 3.0.10 - Lancelot Link)*
 
-[**Download Beta >>**](http://writemonkey.com/wm3/)
+[**Download Writemonkey >>**](http://writemonkey.com/wm3/)
 
 ![Writemonkey](https://raw.github.com/writemonkey/wm3/master/wm3-1.png)
-
-
 
 ![Writemonkey](https://raw.github.com/writemonkey/wm3/master/wm3-2.png)
 
@@ -68,16 +66,14 @@ text editor for writers. Although it has some organizational and publishing capa
 
 ## Current state & road map
 
-At this stage Writemonkey 3 is totally usable but not quite complete yet. I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
+Writemonkey 3.0.10 is quite stable . I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (April 2019):
+Some more or less important modules are missing at the moment (August 2019):
 
 - Some kind of cloud synchronization mechanism
 - Proper installation mechanism
 
-All or at least some of these will be available for the first regular release. Feedback on how to go with those is highly appreciated!
-
-**Major goals for tests in April 2019:**
+**Major goals for tests in August 2019:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -95,9 +91,9 @@ Also see:
 for latest features, improvements and fixes. 
 
 
-## Setup / installation (for wm Beta 3.0.9)
+## Setup / installation (for wm 3.0.10)
 
-Currently (v 3.0.9 / April 2019) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
+Currently (v 3.0.10 / August 2019) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/Writemonkey.app` file
@@ -108,9 +104,9 @@ Currently (v 3.0.9 / April 2019) there is no special installation procedure avai
 > Final release will feature proper installer for each platform.
 
 ### Installation on Apple OSX Sierra / Mojave
-(April 2019, beta 3.0.9)
+(August 2019, version 3.0.10)
 
-Since wm3 beta still lacks proper installer, setup on OSX High Sierra or Mojave (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
+Since wm3 still lacks proper installer, setup on OSX High Sierra or Mojave (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running. 
 
 To deal with this problem, do the following (preferably use the first method, other two are less reliable):
 
@@ -125,12 +121,12 @@ OR
 
 OR
 
-- Unzip `Writemonkey3-OSX-beta7-oct2018` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
+- Unzip `Writemonkey3-OSX-3010-aug2019` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
 
-### Upgrade from previous version (for wm Beta 3.0.9)
+### Upgrade from previous version (for version 3.0.10)
 
-To upgrade from previous version (like from 3.0.8 to 3.0.9) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+To upgrade from previous version (like from 3.0.9 to 3.0.10) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files unless you change the default location in settings file. Be careful with that!
 
@@ -151,15 +147,18 @@ There are 4 additional files at the same location:
 - `writemonkey3_sheets_projects` file contains project data (database file)
 - `writemonkey3_custom_dictionary` file containing custom dictionary (plain text file)
 
-You can optionally change storage location. Open settings file (see: Settings file chapter below), search for `data_directory` setting and provide absolute path (even on Windows systems, use forward slashes `/` in paths, not `\`!) to the desired folder. This can be, for example, used for storing data into **Dropbox** folder to automatically sync documents between multiple computers with WM3 installed. Dropbox uses "Delta Encoding technology" for syncing files, so only changes are sent via network, so this trick can be used even with large database files containing millions of words.
+You can optionally change storage location. Open settings file (see: Settings file chapter below), search for `data_directory` setting and provide absolute path (even on Windows systems, use forward slashes `/` in paths, not `\`!) to the desired folder. This can be, for example, used for storing data into **Dropbox** folder.
 
 > Database maintains itself, but you can also compact database files manually via `Command palette / Application: Database: Compact` (The database file may grow big, especially if you are working on very large documents.)
 
-> Select `Backup Database` from the Command palette to create a complete database backup. The default location is [home directory]/WRITEMONKEY3_BACKUP/ but you can change that in the settings file (`backup_directory` setting). You can also tell wm to backup automatically. Set this in the settings file (`backup_database_automatically` setting). The default value is 6 which means that wm will backup database every 6 hours when wm is minimized.
+> Select `Backup Database` from the Command palette to create a complete database backup. The default location is [home directory]/WRITEMONKEY3_BACKUP/ but you can change that in the settings file (`backup_directory` setting). You can also tell wm to backup automatically. Set this in the settings file (`backup_database_automatically` setting). The default value is 6 which means that wm will backup database every 6 hours (backup triggers at the moment wm loses focus). Backup will store 2 versions - latest and the previous one marked with _OLDER in the filename. If you are restoring from older version remove *_OLDER* part from the filenames.
+
+> You can open database backup directory from within wm via command palette (`Application: Open Directory with Database Backup Files`).
+
 
 ## Working with text files
 
-Writemonkey 3.0.9 (April 2019) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.0.10 (August 2019) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -171,7 +170,7 @@ Writemonkey will create a new file and keep it's content in sync with a database
 
 Documents with a file bound to them are marked with a link icon in front of the document name.
 
-Choose `Unbind file` from a context menu if you want to unlink the file from a document. Note that unlinked file won't be deleted from a disk, but it's content will no longer be in sync with a wm document.
+Choose `Unbind file` from a context menu if you want to unlink the file from a document. You'll be asked if you want to keep the file or delete it.
 
 ### Open existing text file in Writemonkey
 
@@ -433,7 +432,7 @@ If `goal` tag is set in meta data header, session count is also shown on the pro
 ![Writemonkey](https://raw.github.com/writemonkey/wm3/master/wm-themes-anim.gif)
 
 
-Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is represented by a single .css file that contains definitions for colors, fonts, sizes, backgrounds etc.
+Writemonkey 3 themes are stored in `writemonkey/themes` directory. Each theme is represented by a single .css file that contains definitions for colors, sizes, backgrounds etc.
 
 To change default theme, open Command palette and select `Set Themes and UI filters` command. The list of available themes pops up.
 
@@ -451,21 +450,7 @@ You want to change background and text color in default theme. Open `wm-default.
 
 Provide new color values. Save theme and reload it via Command palette.
 
-**To change font find:**
-
-	:root {
-		--editor-font: 'Courier Prime';
-	...
-
-at the beginning of the theme file and provide some other font family name. You can use any font installed on your computer or those provided with WM3.
-
-**To change line spacing find:**
-
-	$wm-editor {
-		line-height: 1.8em;
-		...
-		
-and set the value to anything you like - `2em` means double spaced for example.
+> Since version 3.0.10 fonts are no longer part of the theme files. Chose your preferred font from the command palette: `View: Set Themes, UI filters, Font & Line Spacing`
 
 **To change background image find:**
 
@@ -475,13 +460,13 @@ and set the value to anything you like - `2em` means double spaced for example.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 3.0.9 beta (April 2019) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter and Industrial black. WM3 also supports background images.
+> WM3 3.0.10 (August 2019) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter and Industrial black. WM3 also supports background images.
 
 ### Filters
 
 Filters affect everything in Writemonkey window. They work very similar as filters in Photoshop. Filter `Inverse` for example inverses brightness of all elements, so your existing light theme becomes dark and vice versa.
 
-To apply a filter, open Command palette, find and select `Set Themes and UI filters` and select one from the list. Play around to see what you'll get by applying filters to different themes.
+To apply a filter, open Command palette, find and select `View: Set Themes, UI filters, Font & Line Spacing` and select one from the list. Play around to see what you'll get by applying filters to different themes.
 
 Filter schemes are defined in `settings/settings_main.json` file. Find `ui_filter_schemes` definition to adjust them. 
 
@@ -496,6 +481,32 @@ More info on filters:
 Those two filters can be adjusted separately via keyboard shortcut and are great for on-the-fly adjusting your viewport for different lighting environments. When the sun is down you shouldn't be staring at the immensely bright (blue) computer screen, instead, your displays lighting should become warmer and softer (yellow), mimicking the lighting in your room. 
 
 Use `Alt + Shift + S` to rotate sepia filter and `Alt + Shift + B` to adjust brightness.
+
+
+## Fonts & Line spacing
+
+Writemonkey comes with a handful of fonts that can be used out of the box:
+
+- Hack Mono (default)
+- Vera Mono
+- Operator Mono
+- Courier Prime
+- Liberation Mono
+- Iosevka
+- Truetypewriter Mono
+
+Change the font via command palette using `View: Set Themes, UI filters, Font & Line Spacing`, where you can also set preferred line spacing.
+
+If you want to use fonts that are installed on your computer, open the settings file, search for: 
+
+~~~
+"main_font_list": ["Hack Mono", "Vera Mono", "Operator Mono",
+"Courier Prime", "Liberation Mono", "Iosevka", "Truetypewriter Mono"],
+~~~
+
+and add the font family name you want to add. After the restart new font will appear on the font list. Use [monospaced fonts](https://en.wikipedia.org/wiki/Monospaced_font) for the best result.
+
+> It is not recommended to change the `settings_main.json` file directly. Copy your changes into `settings_main_user.json` instead.
 
 ## Export & templates
 
@@ -516,7 +527,7 @@ Alternatively you can create `_default.js` file which is valid for all templates
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (April 2019) existing templates need some refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (August 2019) existing templates need some refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
 ## Library & Document pane
 
@@ -534,7 +545,7 @@ Library pane allows you to switch between different views in the document pane:
 
 **Search** - shows the last search hits (see: Searching library for documents)
 
-**Trash** - Shows deleted files. To undelete a file just re-save it. Right click the `Trash` item and select `Empty trash` to permanently remove all deleted documents.
+**Trash** - Shows deleted files. To undelete a file right click it and select `Restore deleted document`. Right click the `Trash` folder and select `Empty trash` to permanently remove all deleted documents.
 
 ### Projects
 
@@ -552,7 +563,7 @@ When you **delete** the project all it's documents remain in the library but are
 
 **Reorder project documents** by dragging them with the mouse. Reordering is only possible inside a project - you can't reorder in other views.
 
-~~**Check project's word count** by clicking the word count in the info bar (bottom right).~~ *Removed in v3.0.8*
+**Check project's word count** Right click project folder and select `Count words` from the menu to show word and character count for all documents in the project/folder. Note that documents from subprojects/subfolders are not included in the count.
 
 **Documents marked as "scrap"** will show dimmed on the document list and will be, for example, excluded from a word count. To mark document as scrap: right click the document name and select `Mark as scrap`.
 
@@ -572,6 +583,8 @@ Document pane features chronologically ordered document list with last modified 
 - Tags & colors (if provided in meta data)
 - Little progress bar (if meta data contain `goal` element)
 - Number of open tasks (if document contains unchecked to-do items)
+
+Right click document tile to get the **document context menu** with some options. You can, for example, mark document as Read Only to protect it from unwanted changes or mark it as a favourite.
 
 > If you prefer simplified / compact document list, right click any document on the list and enable `Show compact document list`.
 
@@ -653,8 +666,8 @@ Parts of text that are folded / collapsed are represented by black "shrink" icon
 Tasks / to-do items: 
 
 ```
-- [ ] to-do
-- [x] done
+￼ to-do
+￼ done
 ```
 
 are represented with orange note icon.
@@ -683,7 +696,7 @@ Markdown footnotes
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (April 2019).
+> Keyboard shortcuts are not customizable at this point (August 2019).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
@@ -752,7 +765,6 @@ Mouse related:
 - `F5` - Toggle collapse range (paragraph or selection)
 - `F6` - Toggle segment focus (paragraph or selection)
 
-
 ### Editing
 
 - `Ctrl + C` - Copy line / selection
@@ -760,6 +772,7 @@ Mouse related:
 - `Ctrl + X` - Cut line / selection
 - `Ctrl + V` - Paste
 - `Ctrl + Shift + V` - Paste as collapsed region
+- `Ctrl + Shift + H` - Copy clean html (Preview plugin must be installed)
 - `Ctrl + A` - Select all
 - `Ctrl + D` - Select next occurrence
 - `Ctrl + Enter` - Insert line after
@@ -775,8 +788,9 @@ Mouse related:
 - `Ctrl + Z` - Undo
 - `Ctrl + U` - Soft undo
 - `Ctrl + Y` - Redo
-- `Ctrl + K,U` - To Uppercase
-- `Ctrl + K,L` - To Lowercase
+- `Ctrl + K,U` - To Upper case
+- `Ctrl + K,L` - To Lower case
+- `Ctrl + K,T` - To Title case
 - `Ctrl + R` - Comment / uncomment line or selection
 - `Ctrl + T` - Strike / unstrike line or selection
 - `Ctrl + B` - Bold (markdown)
@@ -785,6 +799,8 @@ Mouse related:
 - `Ctrl + E` - Marked text (extended markdown)
 - `Ctrl + backspace` - Delete word left
 - `Ctrl + delete` - Delete word right
+- `TAB` - Increase indent (when editing markdown lists)
+- `Shift + TAB` - Decrease indent (when editing markdown lists)
 
 ### Find & Replace
 
@@ -872,7 +888,7 @@ Repository in WM3 is a mixture of old wm2 plain text repository and corkboard pl
 
 Open repository by clicking right most edge of the application window, then select Repository by clicking little arrow at the top. Alternatively you can hit `F12` to toggle between all registered panes (repository is one of them).
 
-> Repository items can also be accessed via Command palette - Use `Ctrl+Shift+R` shortcut or find `Repository: Access from Palette List` in regular Command palette.
+> Repository items can also be accessed via Command palette - Use `Ctrl+Shift+R` shortcut or find `Repository: Access from Palette List` in the Command palette.
 
 Every document has it's own repository that can host any number of text snippets of any length.
 
@@ -995,7 +1011,7 @@ clipboard.set(q, "text");
 
 The macro above fetches the contents of the current document or selection, then substitutes all double (or more) line breaks with single line breaks. It then stores the result in the clipboard.
 
-> There is no plugins API documentation at this point (April 2019) but it will be available later on)
+> There is no plugins API documentation at this point (August 2019) but it will be available later on)
 
 #### Expandable snippets
 
@@ -1057,20 +1073,20 @@ By default you only see snippets that belong to the current document and global 
 
 #### Filtering by type
 
-Open repository context menu and select `Show` (or right click search field). Sub menu with the following items pops up:
+Open repository context menu and select `Show` (or right click the search field). Sub menu with the following items pops up:
 
-- Default view (`empty filter field`)
-- All snippets (`*`)
-- Current project snippets (`%`)
-- Links & Macros (`@`)
-- Expandable snippets (`$`)
-- Images (`!`)
+- Current document (`empty filter field`); *also shows all global snippets*
+- Current project (`@project`); *also shows all global snippets*
+- Macros & Links (`@macro`)
+- Expandable snippets (`@exp`)
+- Images (`@img`)
+- All snippets (`@all`)
 
-Alternatively you can type special character into the repository filter field to get the same results. For example, use `*` to show all snippets in the database or `$` to get a list of all expandable snippets in the database.
+Alternatively you can type filter string into the repository filter field to get the same results. For example, type `@all` to show all snippets in the database or `@exp` to get a list of all expandable snippets in the database.
 
 To search repository within certain snippet type:
 
-	% john
+	@project john
 
 this will, for example, search for snippets containing `john` but only within the current project.
 
@@ -1226,7 +1242,7 @@ Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dicti
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.0.9** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.0.10** - Currently there are problems with some Romance languages (Portuguese, Italian, Spanish ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -1244,13 +1260,13 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (April 2019).
+There is no plugin API documentation at this point (August 2019).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
 **WM2 plugins are not compatible with WM3!**
 
-### Preview plugin
+### Preview
 
 Preview plugin (if installed) shows HTML version of current markdown document. Use `F12` repeatedly until preview is visible in the module pane (right side of the wm window).
 
@@ -1264,16 +1280,37 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick 2:** Enter the focus mode (`F6`) and preview will show focused text only.
 
-> **Bug workaround:** (April 2019) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
+> **Bug workaround:** (August 2019) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
-### Click Clack plugin
+### Visuals
+
+*NEW in 3.0.10*
+Experimental plugin for creative writing that shows visual cues/prompts based on the current document or selection. Use it as a tool for a free-writing exercise, as an exercise in observation and writing description, as a kick-start for a new session/paragraph/sentence, as a writers block buster or just for setting the right mood. No right or wrong way.
+
+How it works:
+
+- Plugin uses Google images as a source so internet connection is required.
+- Click reload button at the bottom or hit `Ctrl+Alt+V` to reload and get a new set of images.
+- Click / double click slide box to pause / advance to the next image in the set. Right click slide box for a context menu.
+- Select some text in the current document, reload, and get images based on that part only. If nothing is selected you'll get images based on the whole document.
+- Scroll down to see more images (as thumbnails) from the same set; click to show that image.
+- If large version of the image is not accessible, low-res thumbnail is shown instead.
+- If selected text is less than 7 words (default) the search uses that exact phrase, if more, keywords are extracted from the text.
+- Switching documents will reload and fetch new set but only if slide box is not paused.
+- If document is empty (scratch) you'll get a random set of images. Use context menu on slide box to get different set.
+- Ctrl + click image to copy image URL (markdown syntax).
+- Mouse over image shows more or less intelligible description.
+- See `visuals.json` file for some settings.
+
+
+### Click Clack
 
 This plugin brings you typewriter sounds as already seen in WM2.
 
 To enable sound scheme, open Command palette and select `Enable/Disable Typing Sounds`. Then select the scheme from the list. Disable with `Disable Typing Sounds`.
 
-### Wordnik plugin
+### Wordnik
 
 Wordnik plugin (if installed) lives in the module pane on the right side of the wm window. It shows:
 
@@ -1300,7 +1337,7 @@ Some tips & tricks:
 - `package.json` file contains some general plugin options. Explore.
 
 
-### Pomodoro timer plugin
+### Pomodoro timer
 
 The Pomodoro Technique is a popular time management method. See: <http://cirillocompany.de/pages/pomodoro-technique> for more info.
 
@@ -1322,7 +1359,7 @@ You can customize the sequence in `package.json` file, `pomodoro_sequence` setti
 
 To stop pomodoro timer, open Command palette and select `Progress: Stop Current Session`.
 
-### Auto replace plugin
+### Auto replace
 
 This is a simple plugin that extends built in expandable snippets functionality. You can use it to automatically replace predefined strings with new ones after space is pressed. For example:
 
@@ -1333,17 +1370,15 @@ This is a simple plugin that extends built in expandable snippets functionality.
 
 Trigger / replacement pairs are defined in `plugins/Auto_replace/package.json` file, in `triggerReplacementPairs` property. You can edit existing or add your own pairs.
 
-### Typewriter Scrolling Plus plugin
+### Typewriter Scrolling Plus
 
-**Due to stability issues this plugin was demoted to "Experimental" status and removed from the download bundle.**
+**With version 3.0.10 this plugin is again part of main installation bundle.**
 
-~~This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically.~~
+This plugin extends built in typewriter scrolling. When active, cursor not only stays fixed horizontally but also vertically. Text moves left and right like a sheet of paper in the typewriter does. This only works in full screen mode with all panes hidden.
 
-~~Cursor always stays fixed in the center of the screen and the text moves left and right. Like a sheet of paper in the typewriter does. This only works in full screen mode with all panes hidden.~~
+To enable / disable this feature, open command palette and select: `Toggle Typewriter Scrolling Plus on / off`.
 
-~~To enable / disable this feature, open command palette and select: `Toggle Typewriter Scrolling Plus on / off`.~~
-
-### Stamina bar plugin
+### Stamina bar
 
 Stamina bar plugin encourages you to write more and procrastinate less. Enable or disable it via Command palette - `Stamina bar: Toggle on/off`). When ON the right edge of the screen will show a bar that will raise as you type and fall when you are not active. Your goal is to keep it high and never allow to reach the bottom again. A little tick will show you the highest position you reached.
 
@@ -1360,9 +1395,9 @@ There are some setting in the `plugins/Stamina_bar/package.json` file:
 
 Note that `level_down_after_seconds` setting must always be lower than `level_up_after_seconds`.
 
-### German thesaurus plugin (by ckosmowski, not preinstalled!)
+### German thesaurus (by ckosmowski, not preinstalled!)
 
-This is a Plugin for Writemonkey Version 3. It provides Thesaurus functionality in german language. (Currently only synonyms) directly in a contextmenu. It uses the API of <http://openthesaurus.de>
+This is a Plugin for Writemonkey Version 3. It provides Thesaurus functionality in German language. (Currently only synonyms) directly in a contextmenu. It uses the API of <http://openthesaurus.de>
 
 Download from: <https://github.com/ckosmowski/wm3-german-thesaurus>
 
