@@ -1409,4 +1409,6 @@ To donate, open Command palette and search for `Support Writemonkey via PayPal` 
 
 > **WM3 is not open source**, as mistakenly stated many times, but anyone can add to wm by developing 3rd party plugins.
 
+This document was written & composed with Writemonkey 3.
+
 💓🐒
