@@ -324,8 +324,8 @@ After you select a command, the palette sometimes closes automatically but somet
 
 Font zoom and text area width can be adjusted when wm is running.
 
-- To set font zoom factor: Hold `Alt + scroll wheel` or use `Ctrl+6` / `Ctrl+7`
-- To set text area width: Hold `Ctrl + scroll wheel` or use `Ctrl+4` / `Ctrl+5`
+- To set font zoom factor: Hold `Ctrl + scroll wheel` or use `Ctrl+6` / `Ctrl+7`
+- To set text area width: Hold `Alt + scroll wheel` or use `Ctrl+4` / `Ctrl+5`
 
 You can also hold both, `Alt` and `Ctrl` to adjust both settings at the same time.
 
