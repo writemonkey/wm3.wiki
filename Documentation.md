@@ -1283,7 +1283,7 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 ### Visuals
 
-** Feb 2020: This plugin doesn't work at the moment. Google changed how image search engine works**
+**Feb 2020: This plugin doesn't work at the moment. Google changed how image search engine works**
 
 Experimental plugin for creative writing that shows visual cues/prompts based on the current document or selection. Use it as a tool for a free-writing exercise, as an exercise in observation and writing description, as a kick-start for a new session/paragraph/sentence, as a writers block buster or just for setting the right mood. No right or wrong way.
 
