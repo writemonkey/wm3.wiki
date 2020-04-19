@@ -1,3 +1,30 @@
+## Version 3.2.0 (April 2020)
+
+- `Improved:` Improved sentence boundaries detection and hence better sentence highlighting
+- `Added:` Sentence breakup mode - show sentences in paragraphs line-by-line, separated by a divider `CTRL+F8`
+- `Added:` Show comments in editor as "post-it stickers" via Collapsed ranges (F5)
+- `Added:` Word frequencies plugin - shows word cloud and frequencies list of used words for the current document
+- `Added:` Increase / decrease markdown heading level via keyboard `ALT+UP / DOWN`
+- `Added:` A setting to disable "jump to the place of last edit" on document open
+- `Fixed:` Don't count heading hash-tag characters (markdown) as words / characters
+- `Fixed:` Mark single trailing space at the end of the line when Show White Spaces is on - `F8`
+- `Added:` "Changes not saved" indicator - dot icon next to the document name
+- `Added:` Show last 7 recently used palette commands at the top of the list
+- `Updated:` Katex library for math rendering
+- `Removed:` Keyboard bindings for Rotate sepia and brightness
+- `Fixed:` The possessive forms of learned English words (from custom dictionary) are not marked as a spelling error any more
+- `Changed / Improved:` Option for "normal indented paragraphs" - paragraphs starting with tabs or spaces that won't translate to markdown code blocks (you can optionally enable this in settings file to override default markdown behavior - `normal_line_indenting`)
+- `Removed:` Visuals plugin; Google changed its image search service and it is no longer possible to extract images reliably
+- `Added:` Preview plugin - double click anywhere to Update the preview
+- `Added:` New themes - Red and Terminal
+- `Improved:` General theme improvements
+- `Fixed:` No more false positive detections of markdown tables in collapsed blocks
+- `Fixed:` Documents within folders not saving custom order in some cases
+- `Fixed:` The word count was incorrect if there was a hyperlink in the paragraph
+- `Changed / Fixed:` `Shift + End/Home` now selects from the cursor to the edge of the screen line (not to the start/end of the paragraph)
+- `Changed / Improved:` Lots of small tweaks & fixes
+- `Changed:` Version number arbitrarily jumped to 3.2
+
 ## Version 3.0.10 (August 2019)
 
 - `Added:` Visuals - new experimental plugin that shows images based on the current document or selection and hopefully helps you with creative writing
