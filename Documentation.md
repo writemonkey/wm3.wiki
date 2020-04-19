@@ -103,7 +103,7 @@ Currently (v 3.2.0 / April 2020) there is no special installation procedure avai
 
 > Final release will feature proper installer for each platform.
 
-### Installation on Apple OSX Sierra / Mojave
+### Installation on Apple OSX Sierra / Mojave / Catalina
 (April 2020, version 3.2.0)
 
 Since wm3 still lacks proper installer, setup on OSX High Sierra or Mojave (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running.
