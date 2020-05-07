@@ -123,6 +123,10 @@ OR
 
 - Unzip `Writemonkey3-OSX-3010-aug2019` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
+### Installation on Linux systems
+(April 2020, version 3.2.0)
+
+If you have problems running wm3 on Linux you might find some tips @ <https://github.com/writemonkey/wm3/issues/315> or <https://github.com/writemonkey/wm3/issues/346>.
 
 ### Upgrade from previous version (for version 3.2.0)
 
