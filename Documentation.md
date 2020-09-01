@@ -1285,7 +1285,7 @@ Download from the list:
 
 or
 
-- Download additional dictionary packs via <https://github.com/wooorm/dictionaries> and unzip the file.
+- Download additional dictionary packs via <https://github.com/titoBouzout/Dictionaries>.
 - Find the files for your language. You need 2 files for each language - `.dic` and `.aff`. For German language for example, you'll need both `de_DE.dic` and `de_DE.aff` files.
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
