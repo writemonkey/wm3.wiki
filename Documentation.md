@@ -1263,6 +1263,28 @@ You'll also be presented with 2 other options:
 
 Writemonkey 3 comes with English dictionary (*en_US*) preinstalled. To add dictionary for your language, do the following:
 
+Download from the list:
+
+[cs_CZ.zip](http://writemonkey.com/wm3/dictionaries/cs_CZ.zip)
+[de_DE.zip](http://writemonkey.com/wm3/dictionaries/de_DE.zip)
+[el_GR.zip](http://writemonkey.com/wm3/dictionaries/el_GR.zip)
+[en_GB.zip](http://writemonkey.com/wm3/dictionaries/en_GB.zip)
+[es_ES.zip](http://writemonkey.com/wm3/dictionaries/es_ES.zip)
+[fr_FR.zip](http://writemonkey.com/wm3/dictionaries/fr_FR.zip)
+[hr_HR.zip](http://writemonkey.com/wm3/dictionaries/hr_HR.zip)
+[nb_NO.zip](http://writemonkey.com/wm3/dictionaries/nb_NO.zip)
+[nn_NO.zip](http://writemonkey.com/wm3/dictionaries/nn_NO.zip)
+[pl_PL.zip](http://writemonkey.com/wm3/dictionaries/pl_PL.zip)
+[pt_PT.zip](http://writemonkey.com/wm3/dictionaries/pt_PT.zip)
+[ru_RU.zip](http://writemonkey.com/wm3/dictionaries/ru_RU.zip)
+[sk_SK.zip](http://writemonkey.com/wm3/dictionaries/sk_SK.zip)
+[sl_SI.zip](http://writemonkey.com/wm3/dictionaries/sl_SI.zip)
+[sv_SE.zip](http://writemonkey.com/wm3/dictionaries/sv_SE.zip)
+[tr-TR.zip](http://writemonkey.com/wm3/dictionaries/tr-TR.zip)
+[uk_UA.zip](http://writemonkey.com/wm3/dictionaries/uk_UA.zip)
+
+or
+
 - Download additional dictionary packs via <https://github.com/wooorm/dictionaries> and unzip the file.
 - Find the files for your language. You need 2 files for each language - `.dic` and `.aff`. For German language for example, you'll need both `de_DE.dic` and `de_DE.aff` files.
 - Put those files into `lang` directory that resides in the main WM3 folder.
