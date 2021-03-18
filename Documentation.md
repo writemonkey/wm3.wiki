@@ -1330,6 +1330,8 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick 3:** Double click anywhere in the preview pane to update the preview.
 
+> **Trick 4:** Right click anywhere in the preview pan to open context menu with additional options.
+
 > **Bug workaround:** (April 2020) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
