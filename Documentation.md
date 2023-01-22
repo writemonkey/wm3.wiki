@@ -117,11 +117,11 @@ To deal with this problem, do the following (preferably use the first method, ot
 
 OR
 
-- Download and unzip the file on some other **non Sierra/Mojave/Catalina** computer, put unzipped files on an USB stick and transfer them to your Sierra machine.
+- Download and unzip the file on some other **non OSX** computer, put unzipped files on an USB stick and transfer them to your Apple machine.
 
 OR
 
-- Unzip `Writemonkey3-OSX-3010-aug2019` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
+- Unzip `Writemonkey3-OSX-v3-3-0-jan2023.zip` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
 **Writemonkey 3.3.0 runs on Macs with M1 or M2 chips with Rosetta 2.**
 
