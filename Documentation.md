@@ -1,7 +1,7 @@
 # Writemonkey 3
 
 *This document is work in progress. Things may change!*
-*Last updated: April 19th 2020 (for WM 3.2.0 - Mighty Joe Young)*
+*Last updated: January 22th 2023 (for WM 3.3.0 - Moonwatcher)*
 
 [**Download Writemonkey >>**](http://writemonkey.com/wm3/)
 
@@ -66,14 +66,14 @@ text editor for writers. Although it has some organizational and publishing capa
 
 ## Current state & road map
 
-Writemonkey 3.2.0 is quite stable . I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
+Writemonkey 3.3.0 is stable . I (the author) am using WM3 exclusively for all my writings and I don't look back. But that's me - it's possible that you'll miss some WM2 feature or prefer the old implementation of something.
 
-Some more or less important modules are missing at the moment (April 2020):
+Some more or less important modules are missing at the moment (January 2023):
 
 - Some kind of cloud synchronization mechanism
 - Proper installation mechanism
 
-**Major goals for tests in April 2020:**
+**Major goals for tests in January 2023:**
 
 - Detect and kill bugs
 - Evaluate existing features
@@ -91,9 +91,9 @@ Also see:
 for latest features, improvements and fixes.
 
 
-## Setup / installation (for wm 3.2.0)
+## Setup / installation (for wm 3.3.0)
 
-Currently (v 3.2.0 / April 2020) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
+Currently (v 3.3.0 / January 2023) there is no special installation procedure available. All you have to do is download a zip file for your OS and unzip it's content somewhere on your disk. **Make sure that you put the files into the directory that has full read&write permissions for your user account.** To run WM3:
 
 - on Windows run `writemonkey3/nw.exe` file
 - on OSX run `writemonkey3/Writemonkey.app` file
@@ -103,10 +103,10 @@ Currently (v 3.2.0 / April 2020) there is no special installation procedure avai
 
 > Final release will feature proper installer for each platform.
 
-### Installation on Apple OSX Sierra / Mojave / Catalina
-(April 2020, version 3.2.0)
+### Installation on Apple OSX (Intel, Apple silicon)
+(January 2023, version 3.3.0)
 
-Since wm3 still lacks proper installer, setup on OSX High Sierra or Mojave (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running.
+Since wm3 still lacks proper installer, setup on OSX High (latest version of OS) can be tricky. There is a new security feature "Gatekeeper Path Randomization" that can prevent wm3 from running.
 
 To deal with this problem, do the following (preferably use the first method, other two are less reliable):
 
@@ -123,14 +123,16 @@ OR
 
 - Unzip `Writemonkey3-OSX-3010-aug2019` using some 3rd party archiving program (like WinZip for OSX). Do not unzip to `download` folder, use some other location.
 
+**Writemonkey 3.3.0 runs on Macs with M1 or M2 chips with Rosetta 2.**
+
 ### Installation on Linux systems
-(April 2020, version 3.2.0)
+(January 2023, version 3.3.0)
 
 If you have problems running wm3 on Linux you might find some tips @ <https://github.com/writemonkey/wm3/issues/315> or <https://github.com/writemonkey/wm3/issues/346>.
 
-### Upgrade from previous version (for version 3.2.0)
+### Upgrade from previous version (for version 3.3.0)
 
-To upgrade from previous version (like from 3.0.10 to 3.2.0) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
+To upgrade from previous version (like from 3.2.0 to 3.3.0) replace all Writemonkey files and folders with new ones. Your documents are stored in different location so they are safe. **But you must manually restore, from previously made backup, all new application files and changes that you made to the wm folder since you first installed wm - plugins, themes, dictionaries, settings ...**
 
 > You can, alternatively, install new version into some other folder. That way both versions will work, but with the same database files unless you change the default location in settings file. Be careful with that!
 
@@ -162,7 +164,7 @@ You can optionally change storage location. Open settings file (see: Settings fi
 
 ## Working with text files
 
-Writemonkey 3.2.0 (April 2020) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
+Writemonkey 3.3.0 (January 2023) has basic support for text files. Documents stored in database can additionally also be stored as regular text files.
 
 ### Bind existing document to a text file
 
@@ -235,6 +237,9 @@ Be careful when editing settings file - it must be a valid JSON file:
 > Each property **(except last one)** in the file must end with a coma.
 
 > Restart Writemonkey after you modified the settings file.
+
+> Open setting files in the default JSON editor via the command palette using: `Application: Open Setting Files in Default JSON Editor`
+
 
 
 ## Markdown
@@ -310,6 +315,27 @@ Some other regular text
 ### Normal indented paragraphs
 
 In markdown paragraphs that start with a TAB or 4 spaces are interpreted as a code block. Some writers hate that as they like to manually indent paragraphs & want them to behave as normal text. If you are one of them, enable normal indented paragraphs in settings file - `normal_line_indenting`. That will override default markdown behavior. Off by default.
+
+### Convert tabbed lines to markdown table
+
+Write:
+
+```
+first [tab] second [tab] third
+first [tab] second [tab] third
+first [tab] second [tab] third
+```
+
+select all lines and use `Convert Selected Tab-separated Lines to Markdown Table` from command palette to convert to markdown table.
+
+You'll get:
+
+```
+| first |  second |  third |
+|:--|:--|:--|
+| first |  second |  third |
+| first |  second |  third |
+```
 
 
 ## Command palette
@@ -389,6 +415,13 @@ $wm-active-line {
 ## Whitespaces
 
 To keep your texts tidy and well formated, use `F8` to toggle visibility of whitespace characters - line breaks, tabs and redundant spaces (2 or more). Also handy when pasting text from other sources like web sites and formatting is not exactly what you wanted.
+
+## Clean text command
+
+Clean text command will remove redundant spaces, empty lines, and tabs from the document or selection. Use the command palette or `Ctrl+K,C` shortcut.
+
+The command can optionally also normalize all quote marks to straight quote marks. You can disable that in the settings file (`"clean_text_straighten_quotes": true/false`).
+
 
 ## Typewriter scrolling
 
@@ -475,7 +508,9 @@ Provide new color values. Save theme and reload it via Command palette.
 
 and point to the image file you saved in themes folder. Use hi-res images for best results.
 
-> WM3 3.2.0 (April 2020) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter, Industrial black, Red and Terminal. WM3 also supports background images.
+> WM3 3.3.0 (January 2023) features new improved themes - Default, Default dark, Fresh mint, Snow white, Blue, Grey, Beige, Pine, Old typewriter, Industrial black, Red, Terminal and Black mamba. WM3 also supports background images.
+
+> > Open current theme file in the default CSS editor via the command palette using: `View: Set Theme, UI filters, Font & Line Spacing`.
 
 ### Filters
 
@@ -542,7 +577,7 @@ Alternatively you can create `_default.js` file which is valid for all templates
 
 > Template's Javascript won't work if you export to .doc editor. It'll only work in preview window or if you export to default browser.
 
-> At this time (April 2020) existing templates need some refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
+> At this time (January 2023) existing templates need some refining. Please fell free to make modifications or create new ones. Best export templates will be bundled with WM3 regular release.
 
 ## Library & Document pane
 
@@ -711,7 +746,7 @@ Markdown footnotes
 
 ## Keyboard shortcuts
 
-> Keyboard shortcuts are not customizable at this point (April 2020).
+> Keyboard shortcuts are not customizable at this point (January 2023).
 
 > Keyboard shortcuts below are valid for Windows and Linux users. Mac users should use Command key `⌘` instead of Ctrl!
 
@@ -736,6 +771,7 @@ Markdown footnotes
 - `Ctrl + F6` - Toggle inactive paragraphs fading on / off
 - `Ctrl + F7` - Toggle active sentence highlighting on / off
 - `Ctrl + F8` - Toggle sentence breakup mode on / off
+- `Ctrl+F9` - Toggle anchored reading on / off
 - `Ctrl+Shift+T` - Toggle typewriter scrolling on / off
 - `F12` - Show / Toggle / Hide right pane modules
 - `Ctrl + Q` - Quit / Close Writemonkey
@@ -746,6 +782,7 @@ Markdown footnotes
 - `Ctrl + 7` - Increase font zoom
 - `Ctrl + 4` - Decrease text area width
 - `Ctrl + 5` - Increase text area width
+- `Cmd+Opt+I` - Ask AI (GPT-3) / AI helper plugin
 
 Mouse related:
 
@@ -774,8 +811,8 @@ Mouse related:
 
 ### Folding
 
-- `Ctrl + 9` - Toggle fold / unfold all headings (markdown)
-- `Ctrl + 8` - Toggle fold / unfold current heading (markdown)
+- `Ctrl + 9` - Toggle fold / unfold all headings and multilevel lists (markdown)
+- `Ctrl + 8` - Toggle fold / unfold current heading or multilevel list (markdown)
 - `F5` - Toggle collapse range (paragraph or selection)
 - `F6` - Toggle segment focus (paragraph or selection)
 
@@ -787,6 +824,7 @@ Mouse related:
 - `Ctrl + V` - Paste
 - `Ctrl + Shift + V` - Paste as collapsed region
 - `Ctrl + Shift + H` - Copy clean html (Preview plugin must be installed)
+- `Ctrl+K,C` - Clean text / document or selection
 - `Ctrl + A` - Select all
 - `Ctrl + D` - Select next occurrence
 - `Ctrl + Enter` - Insert line after
@@ -975,7 +1013,7 @@ On Mac computers you similarly use:
 
 	![](/some_dir/photo.jpg)
 
-> Currently only images with extensions jpg, jpeg, gif or png are supported.
+**You can also drag and drop local images directly into WM editor.**
 
 #### Macros
 
@@ -1026,7 +1064,7 @@ clipboard.set(q, "text");
 
 The macro above fetches the contents of the current document or selection, then substitutes all double (or more) line breaks with single line breaks. It then stores the result in the clipboard.
 
-> There is no plugins API documentation at this point (April 2020) but it will be available later on)
+> There is no plugins API documentation at this point (January 2023) but it will be available later on)
 
 #### Expandable snippets
 
@@ -1122,6 +1160,17 @@ You can also fold or unfold all headers in the document at once using `Toggle Fo
 
 Folded headers are persistent i.e. saved as document meta data.
 
+### Folding multilevel lists
+
+Multilevel lists like:
+
+- first level
+	- second level
+		- third level
+		- third level
+
+can also be folded / unfolded. The same logic and commands apply as for Header folding.
+
 
 ### Collapsed ranges
 
@@ -1200,6 +1249,23 @@ You can set the style of the sentence divider line in settings file - `sentence_
 
 Use `sentence_breakup_dot_exceptions` setting to add "dot abbreviation/acronyms" exceptions you use regularly so that they won't break the sentence, like: mr. mrs. ms. dr. e.g. etc. i.e. prof. ...
 
+### Anchored reading aka Bionic readings
+
+Anchored reading mode revises texts so that just front parts of words are highlighted. This guides the eye over the text and make reading faster and more focused.
+
+The feature mimics Bionic Reading®. See <https://bionic-reading.com> for more info.
+
+Settings file has some options:
+
+	"anchored_reading_min_word_length": 4,
+	// skip words shorter than
+	"anchored_reading_anchor_length": 0.5,
+	// 0 = whole words, 1 = beginning only
+	"anchored_reading_skip_words": 0,
+	// skip X words, 0 = do not skip
+
+Use command palette or `Ctrl+F9` to enable / disable.
+
 ## Document meta data
 
 You can add meta data to every document. Meta data must be placed at the top of the document (literally the first line) and can span multiple lines. Wm recognizes those lines and syntax highlights them according to the current theme. Each meta data field must have the following structure:
@@ -1210,11 +1276,11 @@ At the moment following field names are supported:
 
 	name: This is document name
 
-If name field is present, it's value is used for the document name. If absent, first heading (#) is used. If there is no marked headings in the doc, the beginning of the first paragraph is be used.
+If name (or title) field is present, it's value is used for the document name. If absent, first heading (#) is used. If there is no marked headings in the doc, the beginning of the first paragraph is be used.
 
 	tags: tag1 tag2 red blue
 
-You can mark your document with any number of tags that can later be used to filter your document list. Tags can be any word you like, but if you use one of the standard color names, the tag is represented with a little color mark. See list of available colors: <http://www.w3schools.com/colors/colors_names.asp>.
+You can mark your document with any number of tags that can later be used to filter your document list. Tags (or keywords) can be any word you like, but if you use one of the standard color names, the tag is represented with a little color mark. See list of available colors: <http://www.w3schools.com/colors/colors_names.asp>.
 
 	goal: 10000
 
@@ -1223,6 +1289,16 @@ Use goal name to set the word count limit for that document. If this item is inc
 	due: Jul 20 2017
 
 This sets the due date for the document. (*Current status: due date is saved with your document, but it is not yet used anywhere at the moment.*)
+
+**You can also use YAML style metadata delimiters:**
+
+```
+---
+title: some title
+keywords k1 k2 k3
+---
+```
+
 
 
 ## Search, replace
@@ -1290,7 +1366,7 @@ or
 - Put those files into `lang` directory that resides in the main WM3 folder.
 - That's it, you can now select the language as described above.
 
-> **FOR VERSION 3.2.0** - Currently there are problems with some Romance languages (Portuguese, Italian ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
+> **FOR VERSION 3.3.0** - Currently there are problems with some Romance languages (Portuguese, Italian ...). They won't work properly or can even crash Writemonkey due to huge memory leak. Sorry for that!
 
 
 ## Sounds
@@ -1308,11 +1384,89 @@ There are also good old typing sounds available as the *Click Clack* plugin (see
 
 WM3 plugins are premium feature only available to donors (the same as with wm2). Please donate via PayPal, and you'll get a key that unlocks plugin functionality. (*See License*).
 
-There is no plugin API documentation at this point (April 2020).
+There is no plugin API documentation at this point (January 2023).
 
 > If you are a developer and you'd like to create a plugin for Writemonkey 3, please write to *master at pomarancha dot com* for guidance.
 
 **WM2 plugins are not compatible with WM3!**
+
+### AI helper
+(new in 3.3.0)
+
+**IMPORTANT!** To use this plugin, you must first acquire your own free API key for the service. Create an account at <https://openai.com>, create API key and paste it into `plugins/ai-helper/package.json`:
+
+```
+"openAiApiKey": "your key here",
+```
+
+AI helper is a simple plugin that integrates Writemonkey with the popular AI model **GPT-3 (ChatGPT)**. You can write prompts and get answers directly in WM.
+
+Simply write your prompt in an empty line and ask AI for an answer (via command palette, or shortcut - `Ctrl+Alt+I` on Windows or `Cmd+Opt+I` on Mac). The answer will appear in a couple of seconds under your prompt as selected text.
+
+If your prompt spans multiple lines, select those lines before issuing the command.
+
+There are some advanced options available in `plugins/ai-helper/package.json` file. You can set different modes/identities:
+
+```
+"poet": {
+	"description": "Will be creative, but not necessarily accurate",
+	"prepend": "",
+	"append": "; use poetic language, be creative",
+	"settings": {
+		"model": "text-davinci-003",
+		"temperature": 0.9,
+		"top_p": 1,
+		"max_tokens": 2000,
+		"frequency_penalty": 0,
+		"presence_penalty": 0
+	}
+}
+```
+
+To use a specific AI identity, prepend your prompt with a slash and its name:
+
+	/poet Write me a song about a naughty monkey
+
+In most cases, default identity works just fine.
+
+
+### Pandoc plugin
+(new in 3.3.0)
+
+**IMPORTANT!** To use this plugin you must first install the free Pandoc universal document converter. You'll find the installation at <https://pandoc.org>.
+
+With this plugin, you can convert your markdown to almost any file format you can imagine. There are some commands predefined in `plugins/pandoc/package.json` but you can add your own according to your needs (some expertise is needed for that, but Pandoc documentation is very good and extensive).
+
+```
+{
+	"type": "export", // export or import
+	"name": "Markdown to MS Word DOCX file on Desktop",
+	"description": "MMD HEADER",
+	"command": "-s -f markdown_mmd+hard_line_breaks+mmd_title_block+strikeout+task_lists+fenced_code_blocks+inline_notes -t docx -o {desktop}/{name}-{datetime}.docx", // tricky part
+	"source": "editor", // editor, clipboard or file
+	"target": "file", // editor, clipboard or file
+	"attachGlobalOptions": false,
+	"openInApp": true
+}
+```
+
+Once you configure the plugin for your needs, importing or exporting text is just a few clicks away:
+
+Open the command palette, search for Pandoc, and then select the command from the list.
+
+You can also attach specific Pandoc instructions via the metadata block at the beginning of the WM documents. You must use YAML delimiters for this to work. For example:
+
+```
+---
+title: Primordial life
+subtitle: The silicon creatures
+author: Jason Spofford
+abstract: Primordial Life presents an environment ...
+date: March 22, 2022
+lang: en-US
+pandoc: --number-sections --toc
+...
+```
 
 ### Preview
 
@@ -1332,39 +1486,16 @@ Preview auto updates it's contents every time `Enter` is pressed or when documen
 
 > **Trick 4:** Right click anywhere in the preview pan to open context menu with additional options.
 
-> **Bug workaround:** (April 2020) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
+> **Bug workaround:** (January 2023) You can only resize preview pane by clicking and dragging top or bottom left edge of the pane.
 
 
 ### Word frequencies
-**NEW in version 3.2.0**
 
 Shows word cloud and word frequencies for the document or selection. The plugin also shows positions of the words in the document.
 
 Click the word on the list to mark the words in the document. To hide, click the empty space above the list.
 
 `package.json` file contains some general plugin options like a list of STOP WORDS (defaults to English STOP WORDS) that are ignored when creating the frequencies list, maximum number of words shown etc.
-
-
-### Visuals
-
-**REMOVED: April 2020: This plugin doesn't work at the moment (Google changed how image search engine works) and was removed from the installation.**
-
-Experimental plugin for creative writing that shows visual cues/prompts based on the current document or selection. Use it as a tool for a free-writing exercise, as an exercise in observation and writing description, as a kick-start for a new session/paragraph/sentence, as a writers block buster or just for setting the right mood. No right or wrong way.
-
-How it works:
-
-- Plugin uses Google images as a source so internet connection is required.
-- Click reload button at the bottom or hit `Ctrl+Alt+V` to reload and get a new set of images.
-- Click / double click slide box to pause / advance to the next image in the set. Right click slide box for a context menu.
-- Select some text in the current document, reload, and get images based on that part only. If nothing is selected you'll get images based on the whole document.
-- Scroll down to see more images (as thumbnails) from the same set; click to show that image.
-- If large version of the image is not accessible, low-res thumbnail is shown instead.
-- If selected text is less than 7 words (default) the search uses that exact phrase, if more, keywords are extracted from the text.
-- Switching documents will reload and fetch new set but only if slide box is not paused.
-- If document is empty (scratch) you'll get a random set of images. Use context menu on slide box to get different set.
-- Ctrl + click image to copy image URL (markdown syntax).
-- Mouse over image shows more or less intelligible description.
-- See `visuals.json` file for some settings.
 
 
 ### Click Clack
@@ -1474,4 +1605,4 @@ To donate, open Command palette and search for `Support Writemonkey via PayPal` 
 
 This document was written & composed with Writemonkey 3.
 
-💓🐒
+🐒
