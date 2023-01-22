@@ -1,3 +1,25 @@
+## Version 3.3.0 (January 2023)
+
+- `Added:` New AI helper plugin integrates GPT-3 (ChatGPT) artificial intelligence text generation in WM (*you must obtain your free API key from <openai.com>*)
+- `Added:` New Pandoc plugin - run Pandoc (a universal document converter) commands directly from WM to export/import from/to multiple document formats / Pandoc (<pandoc.org>) must be installed separately
+- `Added:` Clean command will remove redundant spaces, empty lines and tabs from the document or selection. Optionally it will also normalize all quote marks to straight quote marks
+- `Added:` Anchored reading option for fast reading. Similar to Bionic reading (<bionic-reading.com>)
+- `Added:` Automatic folding for multilevel markdown lists (similar to heading folding)
+- `Added:`Drag and drop local image files into WM
+- `Added:` Command to Convert tabbed items to markdown table
+- `Changed:` Today view in library pane substituted with Last opened view - will show a list of last opened documents
+- `Added:` Support for YAML style metadata block delimiters (`---` and `...`)
+- `Added:` Use alternative field names in metadata - `title` instead of name, and `keywords` instead of tags
+- `Added:` Open setting files in the default JSON editor via the command palette
+- `Added:` Open the current theme file in the default CSS editor via the command palette
+- `Added:` Syntax Highlighting (theme definitions) for markdown footnotes
+- `Improved:` Improved jumps list category selection
+- `Added:` New theme - Black mamba
+- `Added:` New `Search with Google` command
+- `Fixed:` Scroll position jumping up and down sometimes when typing with the typewriter scrolling on in a document with different line heights
+- `Fixed:` ClickClack plugin: characters invoked via the Alt key didn't make any noise
+- `Fixed/improved:` Many small fixes, changes and improvements all over the place
+
 ## Version 3.2.0 (April 2020)
 
 - `Improved:` Improved sentence boundaries detection and hence better sentence highlighting
