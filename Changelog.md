@@ -1,4 +1,4 @@
-Download new version from <https://writemonkey.com/wm3/>
+Download latest version from <https://writemonkey.com/wm3/>
 
 ## Version 3.3.0 (January 2023)
 
