@@ -5,7 +5,7 @@ Download latest version from <https://writemonkey.com/wm3/>
 - `Added:` New AI helper plugin integrates GPT-3 (ChatGPT) artificial intelligence text generation in WM (*you must obtain your free API key from <https://openai.com>*)
 - `Added:` New Pandoc plugin - run Pandoc (a universal document converter) commands directly from WM to export/import from/to multiple document formats / Pandoc (<https://pandoc.org>) must be installed separately
 - `Added:` Clean command will remove redundant spaces, empty lines and tabs from the document or selection. Optionally it will also normalize all quote marks to straight quote marks
-- `Added:` Anchored reading option for fast reading. Similar to Bionic reading (<bionic-reading.com>)
+- `Added:` Anchored reading option for fast reading. Similar to Bionic reading (<https://bionic-reading.com>)
 - `Added:` Automatic folding for multilevel markdown lists (similar to heading folding)
 - `Added:`Drag and drop local image files into WM
 - `Added:` Command to Convert tabbed items to markdown table
