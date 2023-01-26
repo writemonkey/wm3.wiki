@@ -814,7 +814,7 @@ Mouse related:
 - `Ctrl + 9` - Toggle fold / unfold all headings and multilevel lists (markdown)
 - `Ctrl + 8` - Toggle fold / unfold current heading or multilevel list (markdown)
 - `F5` - Toggle collapse range (paragraph or selection)
-- `F6` - Toggle segment focus (paragraph or selection)
+- `F6` - Toggle segment focus (paragraph or current sentence)
 
 ### Editing
 
