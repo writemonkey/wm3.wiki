@@ -1295,7 +1295,7 @@ This sets the due date for the document. (*Current status: due date is saved wit
 ```
 ---
 title: some title
-keywords k1 k2 k3
+keywords: k1 k2 k3
 ---
 ```
 
