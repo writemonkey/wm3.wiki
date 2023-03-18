@@ -1471,7 +1471,7 @@ The new version (March 18th, 2023) uses the `gpt-3.5-turbo` model, which is 10 t
 
 With this plugin, you can convert your markdown to almost any file format you can imagine. There are some commands predefined in `plugins/pandoc/package.json` but you can add your own according to your needs (some expertise is needed for that, but Pandoc documentation is very good and extensive).
 
-```
+```json
 {
 	"type": "export", // export or import
 	"name": "Markdown to MS Word DOCX file on Desktop",
