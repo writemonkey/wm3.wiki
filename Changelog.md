@@ -1,5 +1,7 @@
 Download latest version from <https://writemonkey.com/wm3/>
 
+**March 18th 2023** --> [Improved AI helper (ChatGPT) plugin](https://github.com/writemonkey/wm3/wiki/Documentation#ai-helper)
+
 ## Version 3.3.0 (January 2023)
 
 - `Added:` New AI helper plugin integrates GPT-3 (ChatGPT) artificial intelligence text generation in WM (*you must obtain your free API key from <https://openai.com>*)
