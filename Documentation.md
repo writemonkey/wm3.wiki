@@ -1409,7 +1409,7 @@ If your prompt spans multiple lines, select those lines before issuing the comma
 
 There are some advanced options available in `plugins/ai-helper/package.json` file. You can set different modes/identities:
 
-```
+```json
 {
 	"name": "DEFAULT Markdown",
 	"role": "You are a writing assistant.",
@@ -1610,7 +1610,7 @@ Stamina bar plugin encourages you to write more and procrastinate less. Enable o
 
 There are some setting in the `plugins/Stamina_bar/package.json` file:
 
-~~~
+~~~json
 "options": {
 	"bar_position": "right",
 	"bar_orientation": "bottom",
