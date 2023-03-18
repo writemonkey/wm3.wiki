@@ -1393,7 +1393,7 @@ There is no plugin API documentation at this point (January 2023).
 ### AI helper
 (new in 3.3.0)
 
-**March 19th, 2023:** New version of the plugin (still work in progress) is available [here](https://writemonkey.com/wm3/AI_helper2.zip).
+**March 18th, 2023:** New version of the plugin (still work in progress) is available [here](https://writemonkey.com/wm3/AI_helper2.zip).
 
 **The following description is for the new version. The WM 3.3.0 installation bundle includes an older version.**
 
@@ -1455,7 +1455,7 @@ You can combine commands:
 
 Create your own identities by modifying the `package.json` file.
 
-The new version (March 13th, 2023) uses the `gpt-3.5-turbo` model, which is 10 times cheaper but as good, if not better, than the old `text-davinci-003` model. If you already have access to the new ChatGPT 4 model, you can use that as well.
+The new version (March 18th, 2023) uses the `gpt-3.5-turbo` model, which is 10 times cheaper but as good, if not better, than the old `text-davinci-003` model. If you already have access to the new ChatGPT 4 model, you can use that as well.
 
 > Tip: To enhance your experience, use the "Segment focus" command (F6) to isolate the text provided by the AI. This will make it easier for you to review the text, make any necessary changes, and then exit Segment focus to integrate it seamlessly with your writing.
 
