@@ -1393,7 +1393,7 @@ There is no plugin API documentation at this point (January 2023).
 ### AI helper
 (new in 3.3.0)
 
-**March 18th, 2023:** New version of the plugin (still work in progress) is available [here](https://writemonkey.com/wm3/AI_helper2.zip).
+**March 18th, 2023:** New version of the plugin (still work in progress) is available [>>HERE<<](https://writemonkey.com/wm3/AI_helper2.zip).
 
 **The following description is for the new version. The WM 3.3.0 installation bundle includes an older version.**
 
