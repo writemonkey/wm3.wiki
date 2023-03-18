@@ -1395,7 +1395,7 @@ There is no plugin API documentation at this point (January 2023).
 
 **March 19th, 2023:** New version of the plugin (still work in progress) is available [here](https://writemonkey.com/wm3/AI_helper2.zip).
 
-**The following description is for the new version. The WM 3.3.0 installation bundle includes an older version. **
+**The following description is for the new version. The WM 3.3.0 installation bundle includes an older version.**
 
 **IMPORTANT!** To use this plugin, you must first acquire your own API key for the service. Create an account at <https://openai.com>, create an API key and paste it into `plugins/ai-helper/package.json`:
 
@@ -1445,7 +1445,7 @@ setting in `package.json` file.
 
 The assistant will not remember your previous conversation when you post a new prompt. However, you can make it remember by adding an ellipsis (three dots) before the prompt. For instance:
 
-	... Make your previous answer easy to understan.
+	... Make your previous answer more compact.
 
 will continue conversation. As long as you use three dots, the context of the conversation will be retained.
 
