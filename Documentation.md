@@ -1438,7 +1438,7 @@ Or that one (very meta):
 	"shortcut": "af",
 	"description": "Will automatically pose a follow up question after the answer",
 	"prepend": "",
-	"append": " Give me the answer, and then pose a question at the end that can provide further insights into the issue from a different point of view. Prepend this question with '...' and append it with '/af'",
+	"append": " Give me the answer, and then pose a question at the end that can provide further insights into the issue from a different point of view, but stay on the main topic from original question. Prepend this question with '...' and append it with '/af'",
 	"settings": {
 		"n": 1,
 		"model": "gpt-3.5-turbo",
