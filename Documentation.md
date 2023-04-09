@@ -1429,6 +1429,28 @@ There are some advanced options available in `plugins/ai-helper/package.json` fi
 }
 ```
 
+Or that one (very meta):
+
+```json
+{
+	"name": "Auto follow up chain",
+	"role": "You are a helpfull assistant.",
+	"shortcut": "af",
+	"description": "Will automatically pose a follow up question after the answer",
+	"prepend": "",
+	"append": " Give me the answer, and then pose a question at the end that can provide further insights into the issue from a different point of view. Prepend this question with '...' and append it with '/af'",
+	"settings": {
+		"n": 1,
+		"model": "gpt-3.5-turbo",
+		"temperature": 0.6,
+		"top_p": 1,
+		"max_tokens": "auto",
+		"frequency_penalty": 0,
+		"presence_penalty": 0
+	}
+}
+```
+
 To use a specific AI identity, prepend or append your prompt with a slash and its shortcut (or select it from the command palette):
 
 	/md Write me an essay about a naughty monkey
