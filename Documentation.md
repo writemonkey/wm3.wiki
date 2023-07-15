@@ -1496,9 +1496,9 @@ for each identity you want to use that model with.
 
 > Tip: To enhance your experience, use the "Segment focus" command (F6) to isolate the text provided by the AI. This will make it easier for you to review the text, make any necessary changes, and then exit Segment focus to integrate it seamlessly with your writing.
 
-> Tip 2: There is a special AI helper module in the right pane. It shows all your identities as clickable buttons and all your previous conversations. You can continue any previous conversation or copy it to a clipboard.
+> **Tip 2: There is a special AI helper module in the right pane. It shows all your identities as clickable buttons and all your previous conversations. You can continue any previous conversation or copy it to a clipboard.**
 
-> **Tip3: New version (July 23) works with the clipboard. See Summarize from clipboard identity. You can of course create other identities that utilize system clipboard.**
+> Tip3: New version (July 23) works with the clipboard. See Summarize from clipboard identity. You can of course create other identities that utilize system clipboard.
 
 
 **Disclaimer:** *The author of Writemonkey believes that AI assistants should be used as an aid to human writers, rather than as a replacement. If we become too dependent on such technologies, future generations may lose the ability to write effectively. And the Idiocracy will not just be a silly movie.*
