@@ -1394,7 +1394,7 @@ There is no plugin API documentation at this point (January 2023).
 ### AI helper
 (new in 3.3.0)
 
-**July 15th, 2023:** New version of the plugin (still work in progress) is available [>>HERE<<](https://writemonkey.com/wm3/AI_helper3.zip).
+**July 15th, 2023:** New version of the plugin (still work in progress) is available [>>HERE<<](https://writemonkey.com/wm3/AI_helper35.zip).
 
 **The following description is for the new version. The WM 3.3.0 installation bundle includes an older version.**
 
@@ -1420,7 +1420,7 @@ There are some advanced options available in `plugins/ai-helper/package.json` fi
 	"append": "",
 	"settings": {
 		"n": 1,
-		"model": "gpt-3.5-turbo",
+		"model": "gpt-4-1106-preview",
 		"temperature": 0.6,
 		"top_p": 1,
 		"max_tokens": "auto",
@@ -1478,19 +1478,8 @@ You can combine commands:
 
 Create your own identities by modifying the `package.json` file.
 
-The new version uses the `gpt-3.5-turbo` model by default, which is 10 times cheaper but as good, if not better, than the old `text-davinci-003` model. If you already have access to the new ChatGPT 4 model, you can use that as well.
+The new version uses the `gpt-4-1106-preview` model by default but you can set other models.
 
-If you have access to GPT-4, replace:
-
-```json
-"model": "gpt-3.5-turbo",
-```
-
-with:
-
-```json
-"model": "gpt-4",
-```
 
 for each identity you want to use that model with.
 
